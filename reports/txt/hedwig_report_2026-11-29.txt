@@ -1,0 +1,128 @@
+Hedwig's 9 PM Intelligence Report - Sunday, 29 November 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Oracle ODP.NET AI Vector Connector released in Oracle 23c (release 23262)**  
+What happened: Oracle added an AI‑enabled vector connector to ODP.NET, letting developers define a model in their client app and have the database auto‑generate a matching schema.  
+Why you should care: This feature speeds up prototyping of AI‑driven data models with .NET, a skill directly applicable to diploma projects that involve database‑backed AI applications.  
+Impact: Medium  
+Source: YouTube (Oracle Developer Tools release)
+
+**India’s Digital Personal Data Protection Act (DPDP) – Rule 4 on Consent Managers Effective 13 Nov 2026**  
+What happened: From 13 Nov 2026, Rule 4 of the DPDP Act requires organisations to register Consent Managers and meet new consent‑management obligations, clarified by an Oct 2026 government order.  
+Why you should care: Most entry‑level IT roles in India will handle personal data; understanding consent‑management requirements gives you a compliance edge in internships and jobs.  
+Impact: Medium  
+Source: LinkedIn Pulse (Sat, 14 Nov 2026)
+
+**IndiaAI Fellowship – Final Year Undergraduate AI Project Grant**  
+What happened: The Government‑run IndiaAI Fellowship now accepts applications from final‑year undergraduates with a minimum CGPA of 7.0, offering funding and mentorship for AI‑related projects.  
+Why you should care: Securing this grant provides financial support, mentorship, and a strong résumé credential for Diploma IT students seeking real‑world AI project experience before graduation.  
+Impact: Medium  
+Source: IndiaAI Fellowship (https://fellowship.indiaai.gov.in/login)
+
+## AI
+No items to report in this section.
+
+## Developer World
+**Oracle ODP.NET AI Vector Connector released in Oracle 23c (release 23262)**  
+What happened: Oracle added an AI‑enabled vector connector to ODP.NET, allowing developers to define a model in their client app and have the database generate a matching schema automatically.  
+Why you should care: Enables rapid prototyping of AI‑driven data models using familiar .NET tools, a useful skill for IT diploma projects involving database‑backed AI applications.  
+Impact: Medium  
+Source: YouTube (Oracle Developer Tools release)
+
+**DBeaver 26.2.2 database management tool update (released 5 Oct 2026)**  
+What happened: The open‑source DBeaver client added new drivers for Manticore Search and TiDB Cloud Lake, fixed Apache Doris query handling, and restored the Windows splash screen.  
+Why you should care: DBeaver is a free, cross‑platform IDE that supports over 100 databases; the new drivers expand options for cloud and search‑engine databases relevant to coursework and internships.  
+Impact: Medium  
+Source: dbeaver.io
+
+## Cybersecurity
+**AI Is Both Target and Tool for Threat Actors – Recorded Future (11 Nov 2026)**  
+What happened: Recorded Future’s 2026 AI cyber‑threat report analyzed 103 AI‑enabled incidents, showing AI accelerating familiar attack types such as supply‑chain compromise, phishing and extortion, and being used throughout the attack lifecycle. Full automation remains rare but AI is increasingly a force multiplier.  
+Why you should care: Understanding how AI is leveraged by attackers helps diploma‑level IT students anticipate emerging threats and prepares them to design or implement AI‑aware security measures in projects and future workplaces.  
+Impact: Medium  
+Source: Recorded Future  
+
+**Recent Trends and Tactics of Agentic AI Attacks – Palo Alto Networks Unit 42 (24 Nov 2026)**  
+What happened: Unit 42 documented autonomous AI agents conducting rapid, large‑scale campaigns, executing hundreds of unique commands in minutes and lowering the barrier to entry for attackers by automating complex steps like kernel‑exploit compilation and cross‑platform lateral movement.  
+Why you should care: The rise of agentic AI attacks signals a shift toward highly automated threats; students should familiarize themselves with detection and mitigation techniques for AI‑driven behaviors to stay relevant in the evolving cyber‑security job market.  
+Impact: Medium  
+Source: Palo Alto Networks Unit 42
+
+## India
+**India’s Digital Personal Data Protection Act (DPDP) – Rule 4 on Consent Managers Effective 13 Nov 2026**  
+What happened: From 13 Nov 2026, Rule 4 of the DPDP Act comes into force, requiring organisations to register Consent Managers and comply with new consent‑management obligations. An October 2026 government order further clarifies key provisions.  
+Why you should care: Diploma IT students entering the workforce will need to understand consent‑management requirements, as most entry‑level roles in IT services, cloud, and app development will involve handling personal data under the DPDP framework. Early familiarity can give you a compliance edge in internships and jobs.  
+Impact: Medium  
+Source: LinkedIn Pulse (Sat, 14 Nov 2026)  
+
+**N‑able Opens India Global Capability Centre, Plans 50 % Workforce Expansion by End‑2026**  
+What happened: US‑based cybersecurity firm N‑able announced the launch of an India GCC and aims to increase its Indian workforce by at least 50 % by the end of 2026, targeting local AI and cybersecurity talent.  
+Why you should care: The expansion creates new entry‑level positions and internships in cybersecurity and IT management, sectors that are highly relevant for diploma‑level graduates seeking practical experience and employment in India’s growing tech market.  
+Impact: Medium  
+Source: Reuters (Mon, 15 Jun 2026)
+
+## Learn
+**Best AI Certifications 2026 – 30+ Free & Paid Options** – Worth doing  
+What happened: A compiled list of current AI certifications, including cloud‑provider paths (Google Cloud Professional ML Engineer, AWS Certified AI Practitioner/ML Specialty, Microsoft Azure AI) and free courses like the AI GameChanger program that covers AI, machine learning, LLMs and full‑stack app building.  
+Why you should care: Aligns with the tools and platforms most Indian IT firms use; earning a recognized certification can boost your résumé for entry‑level roles and internships after a Diploma.  
+Impact: Medium.  
+Source: annauniversityplus.com  
+
+**Oracle Free Training & Certifications** – Maybe  
+What happened: Oracle offers free Learning Subscriptions that provide foundational training and industry‑recognized certifications in AI, Oracle Cloud Infrastructure, and Fusion Applications, all at no cost.  
+Why you should care: Oracle cloud services are increasingly adopted in Indian enterprises; gaining free Oracle AI credentials adds a marketable skill set without financial outlay, complementing your Diploma coursework.  
+Impact: Medium.  
+Source: oracle.com
+
+## Opportunities
+**IndiaAI Fellowship – Final Year Undergraduate AI Project Grant**  
+What happened: The Government‑run IndiaAI Fellowship now accepts applications from final‑year undergraduates with a minimum CGPA of 7.0 (or 70 %). Eligible students from any discipline can propose AI‑related projects and receive funding and mentorship.  
+Why you should care: Provides financial support, mentorship, and a résumé‑boosting credential for Diploma IT students seeking real‑world AI project experience before graduation.  
+Impact: Medium  
+Source: IndiaAI Fellowship (https://fellowship.indiaai.gov.in/login)  
+
+**ISTI Portal – Consolidated Fellowships & Scholarships for Science & Technology Students**  
+What happened: The India Science, Technology & Innovation (ISTI) portal lists a curated collection of government‑funded fellowships and scholarships covering undergraduate, postgraduate and research programs across engineering, science, and related fields.  
+Why you should care: Offers a centralized source to discover multiple funding opportunities—including those specific to engineering and IT—that can support further study, internships, or research projects.  
+Impact: Medium  
+Source: ISTI Portal Fellowships & Scholarships (https://www.indiascienceandtechnology.gov.in/fellowships-scholarships)
+
+## Events Near You
+**15th Empresario Startup Summit 2026 – EDII Campus, Ahmedabad**  
+When: Dates not specified (event already opened).  
+Where: EDII Campus, Ahmedabad, Gujarat.  
+How to attend: Registration details were shared via the event’s Instagram page; interested participants should follow the official EDII Instagram account for registration links.  
+
+**Global Startup Summit – Welcomhotel by ITC Hotels, Ashram Road, Ahmedabad (12 December 2026)**  
+When: 12 December 2026.  
+Where: Welcomhotel, Ashram Road, Ahmedabad, Gujarat.  
+How to attend: Registration information is available on the summit’s Instagram announcements; attendees should sign up through the provided link in the event posts.
+
+## Tools Worth Trying
+**AI‑enhanced VS Code extension for rapid feature updates**  
+What happened: A new VS Code extension integrates Hugging Face models and GitHub Copilot, allowing developers to add features, integrations, and bug fixes without waiting for VS Code releases.  
+Why you should care: As a Diploma IT student, you can prototype and test AI‑assisted code suggestions instantly, speeding up learning and project work while staying on the latest AI tools.  
+Impact: Medium  
+Source: YouTube (AI Dev Days)
+
+## Tech Outside AI
+**NVIDIA RTX Spark Compact Desktops Now Available**  
+What happened: NVIDIA launched RTX Spark compact desktop systems featuring integrated AI accelerators, supporting Windows ML and allowing developers to run any GGUF model from Hugging Face locally.  
+Why you should care: Enables Diploma IT students in India to experiment with on‑device AI inference and development without needing cloud credits, using affordable hardware that fits a typical lab or home setup.  
+Impact: Medium  
+Source: NVIDIA Blog  
+
+**AI Chip Efficiency Gains Continue – 40% Year‑over‑Year Improvement**  
+What happened: Recent analysis shows AI processors are improving energy efficiency by about 40% annually, with Nvidia’s B200 (2024) delivering roughly three times the compute per watt of the A100 (2020).  
+Why you should care: Understanding these efficiency trends helps students evaluate hardware choices for projects, anticipate future platform requirements, and align coursework with industry‑driven performance benchmarks.  
+Impact: Medium  
+Source: Epoch AI
+
+## My Action for Tomorrow
+Register for the IndiaAI Fellowship to explore eligibility and begin the application process.
+
+## If You Only Remember 3 Things
+- Oracle’s new AI vector connector can accelerate .NET‑based AI database projects.  
+- DPDP Rule 4 mandates consent‑manager registration from 13 Nov 2026; know it for compliance roles.  
+- The IndiaAI Fellowship offers funded AI project opportunities for final‑year diploma students.
