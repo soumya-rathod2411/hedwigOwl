@@ -1,0 +1,72 @@
+Hedwig's 9 PM Intelligence Report - Monday, 30 November 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**GitHub Open Source Grants for Indian Students**  
+What happened: GitHub launched a grants program that provides financial support to student‑led open‑source projects in India.  
+Why you should care: Funding can cover development costs, tools, or travel, enabling you to build a portfolio that improves employability after your diploma.  
+Impact: High  
+Source: opensourceforu.com  
+
+**NASSCOM Proposes 3‑Year Government‑Backed AI Scheme to Accelerate India’s Tech Industry**  
+What happened: NASSCOM released a proposal for a three‑year, government‑funded programme aimed at supporting Indian tech services firms in AI product development and commercialisation.  
+Why you should care: The scheme could create internship, training, and hiring opportunities for diploma graduates as firms expand AI capabilities.  
+Impact: Medium  
+Source: Free Press Journal  
+
+**CERT‑In issues high‑severity advisory urging WhatsApp users to update immediately**  
+What happened: CERT‑In issued an advisory (27 Nov 2026) warning of critical vulnerabilities in outdated WhatsApp versions and recommending immediate updates.  
+Why you should care: As a student likely using WhatsApp for communication, failing to update exposes personal and academic data to compromise.  
+Impact: Medium  
+Source: MorungExpress
+
+## AI
+**10 Key Features of AI Code Assistants to Expect in 2024** – DevOps.com outlines emerging capabilities of LLM‑driven coding assistants such as real‑time documentation generation, code optimization, and automated unit‑test creation. Impact: Medium. Source: DevOps.com  
+
+**Aider AI Coding Assistant Adds GPT‑4 Turbo Support and Auto‑Commit to Git** – Geeky Gadgets reports Aider now integrates GPT‑4 Turbo, handles larger codebases, and automatically commits changes with sensible messages. Impact: Medium. Source: Geeky Gadgets  
+
+## Developer World
+**Reducing DevOps Burden with Git‑based CI/CD Pipelines for APIs – WSO2 Webinar** – WSO2 released API Controller with built‑in Git support for simple API deployment and CI/CD automation. Impact: Medium. Source: YouTube  
+
+**azure-api-management-devops-pipeline (GitHub Repository)** – Open‑source Azure DevOps pipeline template automates deployment of Azure API Management APIs using ARM templates and Git triggers. Impact: Medium. Source: GitHub  
+
+## Cybersecurity
+**CERT‑In issues high‑severity advisory urging WhatsApp users to update immediately** – Advisory (27 Nov 2026) warns of critical vulnerabilities in outdated WhatsApp versions and recommends immediate updates. Impact: Medium. Source: MorungExpress  
+
+**CERT‑In names “Crafty Falcon” as new threat actor targeting Indian financial APIs** – Advisories CIAD‑2026‑0046/0058 identify Crafty Falcon exploiting exposed APIs and privileged access to steal credentials and conduct fraudulent transactions. Impact: Medium. Source: GuruCul  
+
+## India
+**NASSCOM Proposes 3‑Year Government‑Backed AI Scheme to Accelerate India’s Tech Industry** – Proposal for a three‑year, government‑funded programme supporting Indian tech services firms in AI product development and commercialisation. Impact: Medium. Source: Free Press Journal  
+
+**Government Approves 12 Electronics Component Manufacturing Scheme (ECMS) Projects Worth US$ 791.89 Million** – Ministry of Electronics and Information Technology clears 12 ECMS proposals covering component manufacturing, materials and capital‑goods production. Impact: Medium. Source: IBEF  
+
+## Learn
+**Harvard CS50’s Introduction to Programming with Python – Free 9‑Week Online Course** – Free nine‑week course covering Python fundamentals, data structures and basic algorithms. Impact: Medium. Source: Harvard University (programming courses page)  
+
+**Free Java Programming Certificate – University of Helsinki** – Free online Java Programming I & II course with certificate, covering core syntax and object‑oriented concepts. Impact: Medium. Source: YouTube – IdeaMela  
+
+## Opportunities
+**GitHub Open Source Grants for Indian Students** – Grants program offering financial support to student‑led open‑source projects in India. Impact: Medium. Source: opensourceforu.com  
+
+**GitHub Externships – Real‑World Experience for Indian College Students** – Fellowship placing students with Indian enterprises to work on live projects and open‑source contributions. Impact: Medium. Source: github.blog  
+
+## Events Near You
+No in‑person tech events, conferences, meetups, exhibitions, or summits were found for Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+
+## Tools Worth Trying
+**Sampleapp.ai 2.0 Launch – Prompt‑Based API/SDK Generation in 60 Seconds** – Platform creates ready‑to‑use API or SDK scaffolds for frameworks such as NextJS, Vite, Flask and FastAPI in under a minute via a prompt‑driven interface. Impact: Medium. Source: plushcap.com  
+
+**LibLab Raises $42 M to Offer “SDK‑as‑a‑Service” Platform** – Funding round to expand a service that automatically generates synchronized code, SDKs and documentation in multiple languages from a single API definition; core engine will be open‑source. Impact: Medium. Source: yahoo.com  
+
+## Tech Outside AI
+**SolidRun Unveils the i.MX95 Edge AI System‑on‑Module** – New i.MX95 SoM with Arm Cortex‑A55 cores, LPDDR5, and integrated eIQ Neutron NPU, maintaining the same 47 × 30 mm footprint and pinout as i.MX8 series. Impact: Medium. Source: solid‑run.com  
+
+**Arm Releases Its First In‑House AGI CPU Chip** – Production‑ready Arm AGI CPU designed for high‑performance AI inference workloads in data‑center and edge environments. Impact: Medium. Source: techcrunch.com
+
+## My Action for Tomorrow
+Apply for the GitHub Open Source Grants program to secure funding for a student‑led project that demonstrates your coding skills.
+
+## If You Only Remember 3 Things
+- GitHub grants can financially back your open‑source work; apply now.  
+- NASSCOM’s AI scheme may generate new internship and job openings for diploma students.  
+- Update WhatsApp immediately to protect against disclosed vulnerabilities.
