@@ -1,0 +1,167 @@
+Hedwig's 9 PM Intelligence Report - Tuesday, 01 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Genesys Launches Standalone AI Agent Kits for Contact Centers**  
+What happened: Genesys introduced pre‑built “Agent Kits” that let users create functional AI agents for over 50 industry use cases in as little as ten minutes, with natural‑language customization and governance controls.  
+Why you should care: Learning to deploy and fine‑tune these ready‑made agents gives a Diploma IT student practical experience with enterprise‑grade conversational AI, a skill in demand for Indian call‑center and BPO tech roles.  
+Impact: Medium  
+Source: CX Today  
+
+**Critical Integer Underflow in NGINX HTTP/2 (CVE‑2026‑123007)**  
+What happened: A critical integer underflow vulnerability in NGINX’s HTTP/2 implementation enables unauthenticated remote code execution on affected servers.  
+Why you should care: NGINX powers many Indian startups and learning labs; securing it prevents potential takeover of development and production servers used in coursework.  
+Impact: Medium  
+Source: Rapid7 Blog  
+
+**TATA Technologies InnoVent Hackathon 2026**  
+What happened: Tata Technologies launched the InnoVent Hackathon 2026, offering a cash prize of ₹3 lakh and a paid internship for winning participants. The competition focuses on projects using AI, Generative AI, IoT, Digital Twin and related emerging technologies.  
+Why you should care: As a Diploma IT student, the hackathon provides hands‑on experience with industry‑relevant tech and a chance to secure a paid internship that can boost your résumé and network.  
+Impact: Medium  
+Source: collegementor.com
+
+## AI
+**Genesys Launches Standalone AI Agent Kits for Contact Centers**  
+What happened: Genesys introduced pre‑built “Agent Kits” that let users create functional AI agents for over 50 industry use cases in as little as ten minutes, with natural‑language customization and governance controls.  
+Why you should care: Learning to deploy and fine‑tune these ready‑made agents gives a Diploma IT student practical experience with enterprise‑grade conversational AI, a skill in demand for Indian call‑center and BPO tech roles.  
+Impact: Medium  
+Source: CX Today  
+
+**Google Publishes RSI Paper on Agentic AI with Built‑In Memory**  
+What happened: Google released a research paper describing the “Recursive Self‑Improvement (RSI)” agent framework that incorporates persistent memory and autonomous iteration, enabling AI systems to continuously adapt to new tasks and datasets.  
+Why you should care: Understanding this architecture helps students grasp next‑generation AI agent design, useful for building adaptive services or contributing to open‑source projects that emulate enterprise AI workflows.  
+Impact: Medium  
+Source: 36kr  
+
+## Developer World
+**jcode: New Open‑Source Programming Agent Framework Hits GitHub Trending**  
+What happened: An AI‑driven framework called jcode, created by developer 1jehuang, was featured on GitHub Trending in early May 2026. It provides scaffolding for building autonomous or semi‑autonomous programming agents that can manage code generation, environment interaction, and task execution.  
+Why you should care: Diploma‑level IT students can experiment with jcode to understand how AI agents can augment coding workflows, a skill increasingly sought after in software development and DevOps roles. The project is open source, so you can clone, modify, and integrate it into personal projects or campus labs.  
+Impact: Medium  
+Source: AIToolly  
+
+**Database Workbench 6.8.0 Adds MySQL 9.2, PostgreSQL 17, MariaDB 11.7 Support**  
+What happened: Upscene Productions released Database Workbench 6.8.0, a multi‑DBMS GUI tool now supporting the latest database versions—including MySQL 9.2, PostgreSQL 17, and MariaDB 11.7—plus new features such as CSV import/export defaults and drag‑and‑drop table editing.  
+Why you should care: The tool offers a unified interface for managing the relational databases most commonly taught in Indian IT diplomas, helping you practice SQL, perform migrations, and visualize data without switching between disparate clients.  
+Impact: Medium  
+Source: Firebird News  
+
+## Cybersecurity
+**Critical RCE Vulnerability in Apache HTTP Server (CVE‑2026‑119618)**  
+What happened: Researchers disclosed a remote code execution flaw in Apache HTTP Server that can be exploited in cloud environments, allowing attackers to move laterally and access microservices or metadata endpoints.  
+Why you should care: Apache HTTP Server is widely used in Indian web hosting and cloud deployments; unpatched servers could compromise student projects or campus lab environments.  
+Impact: Medium  
+Source: Wiz Blog  
+
+**Critical Integer Underflow in NGINX HTTP/2 (CVE‑2026‑123007)**  
+What happened: A critical integer underflow vulnerability in NGINX’s HTTP/2 implementation enables unauthenticated remote code execution on affected servers.  
+Why you should care: NGINX powers many Indian startups and learning labs; securing it prevents potential takeover of development and production servers used in coursework.  
+Impact: Medium  
+Source: Rapid7 Blog  
+
+## India
+**IndiaAI Mission Unveils Indigenous AI Foundation Models (EKA‑1, Dhīr 2B, Dhīr 5B)**  
+What happened: The Ministry of Electronics and IT launched three homegrown AI foundation models—EKA‑1, Dhīr 2B, and Dhīr 5B—under the IndiaAI Mission, aiming to build an indigenous AI ecosystem for India‑specific applications.  
+Why you should care: Understanding these models provides insight into emerging AI technologies that Indian companies will adopt, creating opportunities for internships, project work, and future employment in AI development and deployment.  
+Impact: Medium  
+
+**DPDP Rules Trigger Surge in Cybersecurity Services and Consent Manager Registrations**  
+What happened: New Digital Personal Data Protection (DPDP) rules, effective May 2027, mandate breach‑notification, data‑access monitoring, and registration of consent managers, prompting a projected rise in demand for cybersecurity solutions and services.  
+Why you should care: The regulatory push will increase hiring for cybersecurity roles, encourage skill‑building in data protection compliance, and open pathways for freelance or campus‑based projects related to SOC setup and consent‑manager tools.  
+Impact: Medium  
+Source: Economic Times (ETDatacenters) & CaptainCompliance  
+
+## Learn
+**Harvard CS50 Introduction to Computer Science (edX) – Free Certificate Available** – Worth doing  
+What happened: Harvard’s CS50 course is offered for free on edX, providing a comprehensive 10‑12 week introduction to programming, algorithms, and computer systems, with a free certificate upon completion of required assignments.  
+Why you should care: Covers core CS concepts essential for diploma curricula, builds a strong foundation for further specialization, and the recognized certificate can enhance a résumé for internships in India.  
+Impact: Medium  
+Source: certififree.com  
+
+**freeCodeCamp Full Stack Developer Certification – Free, Project‑Based** – Worth doing  
+What happened: freeCodeCamp offers a completely free, self‑paced curriculum covering HTML, CSS, JavaScript, React, Node.js, and databases, culminating in a verified certification after completing real‑world projects.  
+Why you should care: Aligns with the practical skills demanded by Indian IT employers, provides a portfolio of projects to showcase to recruiters, and requires no tuition, making it ideal for diploma students on a budget.  
+Impact: Medium  
+Source: excendra.com  
+
+## Opportunities
+**TATA Technologies InnoVent Hackathon 2026**  
+What happened: Tata Technologies launched the InnoVent Hackathon 2026, offering a cash prize of ₹3 lakh and a paid internship for winning participants. The competition focuses on projects using AI, Generative AI, IoT, Digital Twin and related emerging technologies.  
+Why you should care: As a Diploma IT student, the hackathon provides hands‑on experience with industry‑relevant tech and a chance to secure a paid internship that can boost your résumé and network.  
+Impact: Medium  
+Source: collegementor.com  
+
+**Flipkart GRiD 8.0 – National Engineering Challenge**  
+What happened: Flipkart’s flagship student challenge, GRiD 8.0, invites engineering students nationwide to compete in tracks such as Software Development, AI Engineering and Data Science, with internships and full‑time SDE roles as prizes. Finalists are invited to Flipkart’s Bangalore headquarters for a live hackathon.  
+Why you should care: Participation gives exposure to large‑scale product development, potential placement opportunities at a leading e‑commerce firm, and mentorship from industry professionals—valuable for a Diploma IT graduate.  
+Impact: Medium  
+Source: talentd.in  
+
+## Events Near You
+**Build with AI Roadshow – Google Developer Groups GDG Cloud Ahmedabad**  
+What happened: A developer‑focused roadshow on AI, hosted by GDG Cloud Ahmedabad at GIFT City, Gandhinagar, featuring talks on cutting‑edge AI advancements and practical deployment for production.  
+Why you should care: Provides hands‑on exposure to AI tools and cloud services relevant to a Diploma IT curriculum, plus networking with ML engineers and potential mentors.  
+Impact: Medium  
+Source: gdg.community.dev  
+
+**Tech Expo Gujarat 2026 – Gujarat’s Largest AI & Technology Exposition**  
+What happened: The 9th edition of Tech Expo Gujarat, scheduled for late November 2026 in Ahmedabad (near Gandhinagar), showcases AI innovations, startups, and industry talks under the theme “Beacon of Rising Innovation & AI”.  
+Why you should care: Offers a broad view of emerging technologies, opportunities to meet recruiters and startups, and access to demo sessions that complement classroom learning.  
+Impact: Medium  
+Source: 10times.com  
+
+## Tools Worth Trying
+**Google Gemini Code Assist – Free Tier for Individual Developers**  
+What happened: Google launched a free tier of Gemini Code Assist, offering AI‑driven code completion, real‑time debugging suggestions, security vulnerability detection, and documentation generation across VS Code, JetBrains, Cloud Shell, and Android Studio.  
+Why you should care: The tool integrates tightly with Google Cloud services (Firebase, BigQuery, Cloud Run) common in Indian IT projects, giving diploma‑level students hands‑on experience with enterprise‑grade AI assistance without any subscription cost.  
+Impact: Medium  
+Source: AI Agent Brief  
+
+**Codeium – Unlimited Autocomplete for Any IDE**  
+What happened: Codeium provides an unrestricted free AI autocomplete extension for popular IDEs such as VS Code and JetBrains, delivering real‑time code suggestions and error corrections with an optional privacy‑opt‑out.  
+Why you should care: As a lightweight, fully free solution, Codeium lets students practice AI‑augmented coding on personal laptops or campus labs without data‑privacy concerns, enhancing productivity while learning multiple programming languages.  
+Impact: Medium  
+Source: insights.terabox.com  
+
+## Tech Outside AI
+**Nvidia AI Chip Export Restrictions Impact Indian Students**  
+What happened: The U.S. government approved limited shipments of Nvidia H200 AI chips to China, then halted further sales amid export controls.  
+Why you should care: Nvidia GPUs dominate AI coursework and lab projects in Indian IT colleges; export limits may affect global supply, pricing, and availability of these key training tools.  
+Impact: Medium  
+Source: The Hill  
+
+**Huawei Announces Ascend 960DT AI Accelerator for Early 2027**  
+What happened: Huawei revealed its Ascend 960DT processor, targeting performance comparable to Nvidia’s H100 class, with yearly releases planned through 2029.  
+Why you should care: The new Ascend line offers a potential alternative for AI development labs, especially for students working on projects that may involve Huawei hardware or seeking cost‑effective accelerators.  
+Impact: Medium  
+Source: EE Times  
+
+**Adobe and Google Deepen Partnership to Bring Leading AI Models and Integrated Workflows to Creatives and Enterprises**  
+What happened: Adobe announced a collaboration with Google to integrate Google’s Gemini AI models into Adobe’s Creative Cloud apps—including Photoshop, Premiere, and Acrobat—enabling AI‑powered editing features and workflow automation.  
+Why you should care: The integration provides free access to cutting‑edge generative AI tools that can be used for class projects, portfolio creation, and skill building in AI‑augmented design—valuable for a Diploma IT student seeking practical experience with industry‑standard software.  
+Impact: Low  
+
+**U.S. Commerce Department to Designate “AI National Champions” Including Nvidia, OpenAI, and Anthropic**  
+What happened: The U.S. government plans to label over two dozen AI firms, such as Nvidia, OpenAI and Anthropic, as “national champions,” granting them faster export licences, federal financing and support for overseas operations.  
+Why you should care: The designation signals strong governmental backing for these companies, likely accelerating AI research, cloud services and hardware availability that Indian students will use for coursework, internships and future employment.  
+Impact: Low  
+
+**US Tightens AI and Chip Export Controls, Impacting Asian Supply Chains**  
+What happened: The United States announced stricter export controls on advanced AI models and semiconductor equipment, requiring end‑user verification and chip‑monitoring for firms in Malaysia, Singapore, Japan, South Korea and Taiwan.  
+Why you should care: As a Diploma IT student in India, these restrictions may affect the availability and cost of hardware and cloud services you rely on for projects, and they signal a shift toward tighter compliance requirements for any work involving U.S.-origin technology.  
+Impact: Medium  
+Source: S&P Global (aninews.in)  
+
+**EU Chips Act 2.0 Proposal Aims at Technological Sovereignty**  
+What happened: The European Commission released the Chips Act 2.0 proposal, outlining three pillars to boost domestic chip design, manufacturing capacity and innovation, reducing reliance on external suppliers.  
+Why you should care: The initiative could open new avenues for internships, collaborative research, and access to EU‑funded semiconductor tools that Indian students can tap through university partnerships or remote programs.  
+Impact: Medium  
+Source: Global Policy Watch
+
+## My Action for Tomorrow
+Patch any Apache HTTP Server and NGINX installations you use for coursework or lab work to the latest security releases, and verify that the patches address CVE‑2026‑119618 and CVE‑2026‑123007.
+
+## If You Only Remember 3 Things
+- Genesys Agent Kits let you build production‑ready AI agents quickly—experiment to add conversational AI skills to your portfolio.  
+- NGINX HTTP/2 has a critical underflow bug; update immediately to avoid remote code execution risks in student projects.  
+- The Tata Technologies InnoVent Hackathon offers a ₹3 lakh prize and paid internship—enter to gain real‑world AI/IoT experience.
