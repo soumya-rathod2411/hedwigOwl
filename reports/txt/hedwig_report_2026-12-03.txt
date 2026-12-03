@@ -1,0 +1,131 @@
+Hedwig's 9 PM Intelligence Report - Thursday, 03 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**JetBrains AI Assistant integrates AI‑powered coding tools directly into IDEs**  
+What happened: JetBrains released an AI Assistant offering inline documentation, rename refactoring, commit‑message generation and multi‑file editing across eight IDEs, with a 30 % speed boost in the 2025.2 release.  
+Why you should care: The assistant works inside familiar IDEs such as IntelliJ IDEA and PyCharm, letting Diploma IT students write, debug and refactor code faster without leaving the development environment.  
+Impact: Medium  
+Source: augmentcode.com  
+
+**Semicon 2.0 Scheme Launched with ₹1.27 lakh crore Funding**  
+What happened: The Union Cabinet approved the Semicon 2.0 programme, allocating ₹1,27,500 crore to expand India’s chip design and manufacturing ecosystem; applications for three pillars are now open via the Semicon 2.0 portal.  
+Why you should care: A strengthened domestic semiconductor supply chain creates new job roles in hardware design, VLSI testing and embedded systems—areas directly relevant to the IT diploma curriculum and campus placements.  
+Impact: Medium  
+Source: Press Information Bureau (PIB)  
+
+**CERT‑In urges immediate update of WhatsApp and ASUS software**  
+What happened: India’s national cybersecurity agency, CERT‑In, issued an advisory on 27 Nov 2026 warning that outdated versions of WhatsApp and ASUS applications are vulnerable to exploitation and directed users to install the latest patches.  
+Why you should care: Most diploma‑level IT students rely on WhatsApp for communication and may use ASUS laptops; unpatched software can expose coursework, personal data and lab environments to malware.  
+Impact: Medium  
+Source: (none provided in body)
+
+## AI
+**JetBrains AI Assistant integrates AI‑powered coding tools directly into IDEs**  
+What happened: JetBrains released an AI Assistant that offers inline documentation, rename refactoring, commit message generation, and multi‑file editing across eight IDE products, with a 30 % speed boost in the 2025.2 release.  
+Why you should care: The tool works within familiar environments like IntelliJ IDEA and PyCharm, helping Diploma IT students write, debug, and refactor code faster without switching apps.  
+Impact: Medium  
+Source: augmentcode.com  
+
+**Amazon Ergo: free open‑weight AI model for coding agents**  
+What happened: Amazon unveiled Ergo, a 1.1 trillion‑parameter open‑weight model designed for enterprise software development tasks, capable for generating code, running commands, and managing files.  
+Why you should care: Students can download and run Ergo locally or on cloud instances at no cost, gaining hands‑on experience with a state‑of‑the‑art coding assistant and learning how to integrate AI models into projects.  
+Impact: Medium  
+Source: aboutamazon.com  
+
+## Developer World
+**Top 10 DevOps Automation Tools in 2026 – Control Plane**  
+What happened: Control Plane published a list of the ten most widely‑used DevOps automation platforms for 2026, covering CI/CD pipelines, infrastructure‑as‑code, monitoring and multi‑cloud deployment.  
+Why you should care: Knowing the current leading tools (e.g., Jenkins, GitHub Actions, Argo CD, Terraform) helps a Diploma IT student master the skills that employers expect for cloud and DevOps roles in India.  
+Impact: Medium  
+Source: Control Plane  
+
+**TradingAgents – Multi‑Agent LLM Framework for Financial Trading (GitHub Trending)**  
+What happened: An open‑source Python framework called TradingAgents, designed for building multi‑agent large‑language‑model (LLM) trading bots, rose to #2 on GitHub Trending with over 1,400 new stars.  
+Why you should care: The project provides hands‑on examples of integrating LLMs, APIs, and automation—useful for a student looking to explore AI‑driven applications and enhance a portfolio with modern Python code.  
+Impact: Low  
+Source: AI & Open Source News (LinkedIn)  
+
+## Cybersecurity
+**CERT‑In urges immediate update of WhatsApp and ASUS software**  
+What happened: India’s national cybersecurity agency, CERT‑In, released an advisory on 27 Nov 2026 warning that outdated versions of WhatsApp and ASUS applications are vulnerable to exploitation, and it directed users and organisations to install the latest patches from official sources.  
+Why you should care: Most diploma‑level IT students use WhatsApp for communication and may have ASUS laptops or devices; unpatched software can be a gateway for malware that could compromise coursework, personal data, or lab environments.  
+Impact: Medium  
+
+**CISA alerts on critical Java vulnerability (CVE‑2026‑114938 – “Java4Shell”)**  
+What happened: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) issued an urgent alert on 18 Nov 2026 about a critical Java flaw that allows remote code execution, urging all organisations to apply vendor patches immediately.  
+Why you should care: Java is widely used in academic projects and internship assignments; an unpatched Java runtime on your development machine can be exploited to steal code, credentials, or disrupt projects.  
+Impact: Medium  
+Source: National Information Technology Agency Facebook post; CERT‑In Instagram post.  
+
+## India
+**Semicon 2.0 Scheme Launched with ₹1.27 lakh crore Funding**  
+What happened: The Union Cabinet approved the Semicon 2.0 programme, allocating a total outlay of ₹1,27,500 crore under the India Semiconductor Mission to expand India’s chip design and manufacturing ecosystem across six strategic pillars. Applications for three pillars are now open via the Semicon 2.0 web portal.  
+Why you should care: A robust domestic semiconductor supply chain creates new job roles for hardware design, VLSI testing, and embedded systems—areas directly relevant to an IT diploma curriculum and future campus placements. Early awareness can help you align projects or internships with emerging industry needs.  
+Impact: Medium  
+Source: Press Information Bureau (PIB)  
+
+**IndiaAI Mission Releases Indigenous Foundation Models EKA‑1 and Dhir 2B/5B**  
+What happened: The Ministry of Electronics & Information Technology’s IndiaAI Mission unveiled three home‑grown AI foundation models—EKA‑1, Dhir 2B and Dhir 5B—developed by Indian startups Soket Labs and ZenteiQ AiTech Innovations. The models are offered under open‑architecture licences for research and commercial use.  
+Why you should care: Access to locally built large‑language models enables affordable AI experimentation for student projects, hackathons, and startup ideas without relying on costly foreign APIs. Familiarity with these models can give you a technical edge in internships and campus recruitments.  
+Impact: Medium  
+Source: BIIA.com  
+
+## Learn
+**10 Best Free Online Computer Science Courses with Certificates – Includes “Introduction to Computer Science” by University of London**  
+What happened: A curated list highlights free computer science courses that offer certificates, featuring the University of London’s introductory programming and computational thinking course.  
+Why you should care: Provides a reputable, certificate‑eligible entry point for diploma‑level students to build foundational coding skills without cost.  
+Impact: Medium  
+Source: vocal.media  
+
+**IBM Data Science Professional Certificate (Free Access, Paid Certificate)**  
+What happened: IBM’s professional certificate program introduces data science concepts, tools, and methodologies; the coursework is free, though a fee applies for the official certificate.  
+Why you should care: Equips IT diploma students with industry‑relevant data analysis and machine‑learning skills, enhancing employability and preparing for roles in analytics.  
+Impact: Medium  
+Source: vocal.media  
+
+## Opportunities
+**StoxraHack 2026 – India’s Student FinTech & AI Hackathon**  
+What happened: A nationwide hackathon for students focusing on financial technology and artificial intelligence, offering cash prizes totaling ₹3,15,000, certificates, internship opportunities at Stoxra, founder mentorship, and special awards for innovation, UI/UX, and social impact.  
+Why you should care: As a Diploma IT student, participating can provide hands‑on experience with fintech APIs, AI modeling, and project presentation, plus potential internships and networking with industry professionals.  
+Impact: Medium  
+Source: startupfunds.in  
+
+## Events Near You
+**DevFest Gandhinagar 2026** – One‑day tech festival organized by GDG Gandhinagar, featuring talks and hands‑on sessions on Google Cloud, Flutter, Firebase, Kubernetes, AI and open‑source development. Scheduled for 15 Dec 2026 at Mahatma Mandir, Gandhinagar. Free registration via the GDG website.  
+
+**AI Café – Ahmedabad Edition (4 Dec 2026)** – Community meetup held at House of Starts, Ahmedabad, offering informal discussions and demos on AI applications and trends. Open to the public; registration through techsnap.in.  
+
+## Tools Worth Trying
+**GitHub Copilot Free Tier for Students**  
+What happened: GitHub Copilot now offers a free tier with up to 2,000 AI‑generated code completions per month for students, supporting VS Code, JetBrains and other major IDEs.  
+Why you should care: Provides a powerful, AI‑driven autocomplete and code suggestion tool at no cost, helping Diploma IT students write code faster and learn best practices while working on assignments and projects.  
+Impact: Medium  
+Source: tembo.io  
+
+**Codeium (formerly Windsurf) Unlimited Free AI Coding Assistant**  
+What happened: Codeium launched an unlimited free plan that delivers unlimited code completions across 40+ IDEs, with support for over 70 programming languages and a built‑in chat feature.  
+Why you should care: Offers a completely free, cloud‑based AI assistant that can be integrated into the IDEs commonly used by Indian IT students, enabling continuous productivity without worrying about usage limits or subscription fees.  
+Impact: Medium  
+Source: aidewalt.com  
+
+## Tech Outside AI
+**Ambarella and Sigma Connectivity Announce Strategic Collaboration to Accelerate Edge‑AI Hardware**  
+What happened: Ambarella and Sigma Connectivity teamed up to speed development and industrialisation of computer‑vision and edge‑AI products using Ambarella’s low‑power AI SoCs that combine camera perception, AI acceleration, CPU cores and video encoding on a single chip.  
+Why you should care: The collaboration will make compact, power‑efficient AI vision modules more accessible for projects such as smart surveillance, IoT edge devices, and robotics—areas where a Diploma IT student can prototype with off‑the‑shelf development kits.  
+Impact: Medium  
+Source: Ambarella  
+
+**ARM AI Portal Releases Pre‑Optimised Edge Models for On‑Device Inference**  
+What happened: ARM launched the AI Portal, offering a library of pre‑optimised machine‑learning models (including speech translation) that run entirely on‑device on ARM‑based hardware, demonstrated at the Arm Create event in Shenzhen.  
+Why you should care: Students can download these ready‑to‑run models to accelerate development on common ARM platforms (e.g., Raspberry Pi, NVIDIA Jetson Nano, or smartphones) without needing extensive cloud resources, enabling fast prototyping of edge AI applications for coursework or internships.  
+Impact: Medium  
+Source: Developer Tech
+
+## My Action for Tomorrow
+Update WhatsApp and any ASUS devices you use to the latest versions, applying the patches recommended by CERT‑In.
+
+## If You Only Remember 3 Things
+- JetBrains AI Assistant now speeds up coding within major IDEs—use it to boost productivity.  
+- Semicon 2.0’s massive funding will drive new semiconductor jobs; align projects with hardware design trends.  
+- Apply the CERT‑In security patches for WhatsApp and ASUS software to protect your academic work.
