@@ -1,0 +1,130 @@
+Hedwig's 9 PM Intelligence Report - Sunday, 06 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**GitHub Copilot Agent Mode Update**  
+What happened: GitHub Copilot now offers an “Agent mode” that can auto‑detect and fix its own code errors, suggest terminal commands, and analyze runtime errors with self‑healing capabilities via VS Code Insiders.  
+Why you should care: The feature lets Diploma IT students prototype, debug, and iterate on code faster without leaving the editor, helping build projects for assignments and internships.  
+Impact: Medium  
+Source: Medium – Major Digest  
+
+**CERT‑In urges Chrome users in India to apply latest security patches**  
+What happened: CERT‑In issued an advisory flagging a critical Chrome flaw (CVE‑2026‑125350) that is being actively exploited, urging immediate browser updates.  
+Why you should care: As a Diploma IT student, you frequently use Chrome for research and development; an unpatched browser can compromise personal data and any projects you work on.  
+Impact: Medium  
+Source: YourStory  
+
+**Government launches CATCH 2.0, offering grants up to ₹50 lakh for AI‑driven cancer solutions**  
+What happened: The Ministry announced the CATCH 2.0 challenge, inviting Indian‑registered startups, MSMEs, research institutes and hospitals to propose AI‑based cancer detection or treatment tools. Grants of up to ₹50 lakh are available for projects that have reached Technology Readiness Level 5 or higher. Applications opened 1 December 2026 on the AIKosh platform, with a deadline in early 2027.  
+Why you should care: As a Diploma IT student, you can join a startup team or collaborate with a research lab to develop AI models for medical imaging, gaining hands‑on experience, mentorship and funding that can jump‑start a career in AI health‑tech.  
+Impact: Medium  
+Source: DD News
+
+## AI
+**GitHub Copilot Agent Mode Update**  
+What happened: GitHub Copilot now offers an “Agent mode” that can auto‑detect and fix its own code errors, suggest terminal commands, and analyze runtime errors with self‑healing capabilities via VS Code Insiders.  
+Why you should care: The feature lets Diploma IT students prototype, debug, and iterate on code faster without leaving the editor, helping build projects for assignments and internships.  
+Impact: Medium  
+Source: Medium – Major Digest  
+
+**Google AI Coding Assistant “Jules” Adds Pull‑Request Automation**  
+What happened: Google’s AI coding assistant Jules now can automatically package code changes and create pull requests, completing the full development cycle from coding to submission.  
+Why you should care: Automating PR creation streamlines collaborative coding tasks and Git workflow practice, essential skills for campus projects and entry‑level developer roles.  
+Impact: Medium  
+Source: AIBASE News  
+
+## Developer World
+**API DevOps with SwaggerHub, APIM and Azure DevOps**  
+What happened: A LinkedIn article outlines a workflow that combines SwaggerHub’s contract‑first design with Azure DevOps pipelines and Azure API Management, automating API design, versioning, testing and deployment.  
+Why you should care: Understanding this integrated toolchain lets a Diploma IT student build, document, and release APIs efficiently—skills demanded by Indian IT firms that use Azure for cloud services.  
+Impact: Medium  
+Source: LinkedIn Pulse  
+
+**DevOps Roadmap for New Engineers**  
+What happened: Code Capsules published a step‑by‑step roadmap guiding beginners to deploy a simple Flask or Node.js API, covering GitHub integration, CI/CD pipelines and basic cloud deployment.  
+Why you should care: Provides a practical, entry‑level pathway to acquire hands‑on DevOps experience, essential for internships and junior developer roles in India’s growing software services sector.  
+Impact: Medium  
+Source: Code Capsules  
+
+## Cybersecurity
+**CERT‑In urges Chrome users in India to apply latest security patches**  
+What happened: CERT‑In issued an advisory flagging a critical Chrome flaw (CVE‑2026‑125350) that is being actively exploited, urging immediate browser updates.  
+Why you should care: As a Diploma IT student, you frequently use Chrome for research and development; an unpatched browser can compromise personal data and any projects you work on.  
+Impact: Medium.  
+Source: YourStory  
+
+**CERT‑In flags high‑severity SQL injection bug in India's DIGIT platform**  
+What happened: CERT‑In released a warning (CIVN‑2026‑0570) about an unauthenticated remote code execution vulnerability in DIGIT Core v2.9, affecting government digital services.  
+Why you should care: Understanding real‑world injection flaws is essential for coursework and projects; the advisory includes remediation steps useful for lab exercises on secure coding.  
+Impact: Medium.  
+Source: TechGig  
+
+## India
+**Government launches CATCH 2.0, offering grants up to ₹50 lakh for AI‑driven cancer solutions**  
+What happened: The Ministry announced the CATCH 2.0 challenge, inviting Indian‑registered startups, MSMEs, research institutes and hospitals to propose AI‑based cancer detection or treatment tools. Grants of up to ₹50 lakh are available for projects that have reached Technology Readiness Level 5 or higher. Applications opened 1 December 2026 on the AIKosh platform, with a deadline in early 2027.  
+Why you should care: As a Diploma IT student, you can join a startup team or collaborate with a research lab to develop AI models for medical imaging, gaining hands‑on experience, mentorship and funding that can jump‑start a career in AI health‑tech.  
+Impact: Medium  
+Source: DD News  
+
+**Semiconductor Mission 2.0 expands support for Indian chip‑design startups**  
+What happened: The government’s Semiconductor Mission 2.0 (ISM 2.0) announced new measures to assure markets for India‑designed chips, including dedicated funding, mentorship and access to testing facilities for early‑stage semiconductor startups. The initiative complements recent approvals of ₹7,500 crore in projects aimed at building a domestic component ecosystem.  
+Why you should care: The program creates pathways for students with hardware or VLSI interests to secure internships, prototype funding, and industry connections, enabling practical experience in chip design—a high‑growth sector with limited local talent.  
+Impact: Medium  
+Source: Economic Times Telecom  
+
+## Learn
+**Harvard CS50’s Introduction to Programming with Python – Full University Course** – Worth doing  
+What happened: Harvard’s CS50 offers a free, university‑level Python programming course available via edX and YouTube, including lecture videos, notes, and quizzes.  
+Why you should care: Provides a rigorous foundation in Python—key for web development, data analysis, and automation—aligned with the syllabus of many Indian IT diploma programs and recognized internationally.  
+Impact: Medium  
+Source: courseit.xyz  
+
+**FreeCodeCamp 30‑Lesson Python Course (Free Programming Courses on YouTube)** – Maybe  
+What happened: freeCodeCamp.org released a 30‑lesson, 15‑hour Python curriculum on YouTube, complete with study notes and a quiz after each lesson, plus a placement test to skip known material.  
+Why you should care: Structured for self‑paced learning, covering basics to intermediate topics; ideal for diploma students needing a comprehensive, no‑cost resource that fits a typical semester schedule.  
+Impact: Medium  
+Source: courseit.xyz  
+
+## Opportunities
+**Open Source Student Contribution (GSSoC) 2026 – India**  
+What happened: The Girlscript Summer of Code (GSSoC) 2026 open‑source program is open for Indian students, offering three‑month mentorship, real‑world project work and a certificate on completion.  
+Why you should care: Participating gives a Diploma IT student hands‑on experience with major technologies (TensorFlow, Kubernetes, React, Node.js), mentorship from industry professionals, and a strong résumé entry that can improve job prospects in India’s fast‑growing open‑source ecosystem.  
+Impact: Medium  
+Source: https://gssoc.girlscript.org/open-source-india  
+
+**GitHub Campus Program – India**  
+What happened: GitHub announced a Campus program for Indian students and startups at the GitHub Satellite India virtual event, providing free access to GitHub Enterprise, learning resources, and mentorship opportunities.  
+Why you should care: The program gives a Diploma IT student free professional‑grade development tools, exclusive workshops and a network of mentors, helping you build and showcase projects that attract recruiters and potential internship offers.  
+Impact: Medium  
+Source: https://www.mybrandbook.co.in/public/index.php/news/india-emerges-as-the-fastest-growing-country-in-the-world-by-open-source-contribution-6800d3bece5c3  
+
+## Events Near You
+No in‑person tech events were found for Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+
+## Tools Worth Trying
+**Apidog – Free API Design, Debugging, Testing & Documentation Platform**  
+What happened: Apidog offers a free tier that supports up to 4 users, unlimited projects, APIs, requests, and includes API mocking with a 7‑day change history.  
+Why you should care: Allows Diploma IT students to practice full‑cycle API development locally and collaborate on class projects without any cost.  
+Impact: Medium  
+Source: agentdeals.dev  
+
+**Bruno – Open‑Source Offline API Client (MIT License)**  
+What happened: Bruno is a free, Git‑based API client that stores REST and GraphQL collections as plain files in a repository, requiring no cloud service or account.  
+Why you should care: Enables students to version‑control API test suites alongside code, facilitating reproducible development and easy sharing in coursework or internships.  
+Impact: Medium  
+Source: agentdeals.dev  
+
+## Tech Outside AI
+**China’s DeepSeek unveils low‑cost AI model and plans workforce expansion**  
+What happened: Chinese AI startup DeepSeek released a budget‑friendly large language model that has attracted industry attention and announced a plan to double its staff after raising $7.4 billion in new funding.  
+Why you should care: Understanding how low‑cost LLMs are built can help Diploma IT students master model optimization techniques and explore cost‑effective AI solutions for Indian startups.  
+Impact: Medium  
+Source: The Times of India
+
+## My Action for Tomorrow
+Install the latest Chrome update and verify the version to ensure the critical CVE‑2026‑125350 vulnerability is patched.
+
+## If You Only Remember 3 Things
+- GitHub Copilot’s new Agent mode can auto‑fix code and suggest terminal commands within VS Code Insiders.  
+- CERT‑In warns that a critical Chrome flaw is being exploited; update immediately.  
+- The CATCH 2.0 grant program offers up to ₹50 lakh for AI cancer‑tech projects, open to students joining startup or research teams.
