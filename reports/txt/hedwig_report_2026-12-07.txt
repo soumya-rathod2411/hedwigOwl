@@ -1,0 +1,146 @@
+Hedwig's 9 PM Intelligence Report - Monday, 07 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**AWS unveils “Greenlight” and releases Ergo open‑weight model**  
+What happened: At AWS re:Invent, Amazon announced Greenlight, a governance framework for managing agentic AI, and introduced Ergo, a 1.1‑trillion‑parameter open‑weight mixture‑of‑experts model for enterprise software development.  
+Why you should care: The tools give Indian IT students practical access to large‑scale AI models they can run locally, and a built‑in risk‑management suite useful for projects, internships, or campus hackathons focused on AI‑driven automation.  
+Impact: Medium  
+Source: ciodive.com  
+
+**Microsoft rolls out MAI‑Code‑2 and MAI‑Code‑2‑Flash for agentic coding**  
+What happened: Microsoft released two new first‑party models—MAI‑Code‑2 for high‑performance coding tasks and the lower‑cost MAI‑Code‑2‑Flash for general‑purpose agentic development, now generally available on GitHub with preview access via Foundry.  
+Why you should care: These models let students build AI‑assisted coding assistants, automate debugging, or integrate tool‑calling workflows without building models from scratch, aligning with diploma‑level AI and software engineering curricula.  
+Impact: Medium  
+Source: siliconangle.com  
+
+**N‑able Disables Cloud Services After “Able2Shell” Exploit Chains Disclosed**  
+What happened: N‑able released a hotfix for CVE‑2026‑18556, a critical RMM vulnerability that gave attackers unauthenticated “god‑mode” access to N‑central consoles, and subsequently disabled affected cloud services pending remediation.  
+Why you should care: Many Indian MSPs and small enterprises still use N‑central for remote management; understanding the patch process and the nature of the exploit is essential for network‑admin and support roles common in IT diplomas.  
+Impact: Medium  
+Source: Huntress
+
+## AI
+**AWS unveils “Greenlight” to rein in agentic AI risks and releases Ergo open‑weight model**  
+What happened: At AWS re:Invent, Amazon announced Greenlight, a governance framework for managing agentic AI, and introduced Ergo, a 1.1‑trillion‑parameter open‑weight mixture‑of‑experts model aimed at enterprise software development.  
+Why you should care: The tools give Indian IT students practical access to large‑scale AI models they can run locally, and a built‑in risk‑management suite useful for projects, internships, or campus hackathons focused on AI‑driven automation.  
+Impact: Medium  
+Source: ciodive.com  
+
+**Microsoft rolls out MAI‑Code‑2 and MAI‑Code‑2‑Flash for agentic coding**  
+What happened: Microsoft released two new first‑party models—MAI‑Code‑2 for high‑performance coding tasks and the lower‑cost MAI‑Code‑2‑Flash—for general‑purpose agentic development, now generally available on GitHub with preview access via Foundry.  
+Why you should care: These models let students build AI‑assisted coding assistants, automate debugging, or integrate tool‑calling workflows without building models from scratch, aligning with diploma‑level AI and software engineering curricula.  
+Impact: Medium  
+Source: siliconangle.com  
+
+## Developer World
+**Prefect: Python workflow orchestration framework**  
+What happened: Prefect, an open‑source Python library, enables developers to turn simple scripts into resilient, scheduled data pipelines with minimal code changes.  
+Why you should care: Mastering Prefect lets a Diploma IT student build reliable ETL workflows and automate tasks—skills valued in data engineering and DevOps roles.  
+Impact: Medium  
+Source: YouTube (Top Trending Open‑Source GitHub Projects This Week!)  
+
+**OpenCode: Open‑source AI programming agent**  
+What happened: Anomalyco released OpenCode, an open‑source programming agent on GitHub that assists developers by generating code snippets and automating coding tasks using large language models.  
+Why you should care: Familiarity with AI‑assisted coding tools can speed up project development and provide practical experience with emerging AI‑driven development workflows.  
+Impact: Medium  
+Source: AIToolly (OpenCode, a new open‑source programming agent)  
+
+## Cybersecurity
+**N‑able Disables Cloud Services After “Able2Shell” Exploit Chains Disclosed**  
+What happened: N‑able released a hotfix for CVE‑2026‑18556, a critical RMM vulnerability that gave attackers unauthenticated “god‑mode” access to N‑central consoles, and subsequently disabled affected cloud services pending remediation.  
+Why you should care: Many Indian MSPs and small enterprises still use N‑central for remote management; understanding the patch process and the nature of the exploit is essential for network‑admin and support roles common in IT diplomas.  
+Impact: Medium  
+Source: Huntress  
+
+**Critical Java “Java4Shell” Vulnerability (CVE‑2026‑114938) Demands Immediate Patching**  
+What happened: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) issued an urgent alert on a memory‑corruption flaw in Oracle Java’s Base64 decoder that allows remote code execution on x86‑64 JVMs.  
+Why you should care: Java remains a core language in many academic projects and Indian enterprises; unpatched JDKs on development machines or servers can be a direct attack vector for student‑run labs or internship tasks.  
+Impact: Medium  
+Source: CISA  
+
+## India
+**India’s AI Security Auditing Guidelines (2026)**  
+What happened: The Union Cabinet approved the IndiaAI Mission in March 2024, allocating ₹10,371.92 crore and outlining a “Safe & Trusted AI” pillar that mandates the creation of indigenous AI safety tools, self‑assessment mechanisms and governance frameworks for responsible AI development.  
+Why you should care: Understanding these upcoming audit requirements will help you design projects and capstone work that comply with national standards, making your skills more marketable for internships and entry‑level roles in Indian tech firms.  
+Impact: Medium.  
+Source: impriindia.com  
+
+**India’s AI Regulation Framework Nearing Completion**  
+What happened: The Ministry of Electronics and Information Technology (MeitY) announced that its AI Regulation Framework, including the India AI Governance Guidelines for safe and trusted AI innovation, is almost ready for public release.  
+Why you should care: The forthcoming regulations will shape how AI models are built, trained, and deployed in India; early awareness lets you align your learning and project work with the legal environment, avoiding future compliance hurdles.  
+Impact: Medium.  
+Source: tech2.com  
+
+## Learn
+**CS50 – Introduction to Computer Science (Harvard via edX)** – Worth doing  
+What happened: Harvard’s CS50 course is available free on edX, covering algorithms, C, Python, and web development, with a free certificate upon achieving a passing grade.  
+Why you should care: Provides a rigorous foundation in core CS concepts that align with Diploma IT curricula and is recognized internationally, enhancing both academic understanding and résumé strength.  
+Impact: Medium  
+Source: Quora  
+
+**freeCodeCamp – Full‑Stack Development Certification** – Maybe  
+What happened: freeCodeCamp offers a self‑paced, project‑based curriculum totaling about 300 hours, culminating in a free certification for each of its major tracks (e.g., Responsive Web Design, JavaScript Algorithms, Front End Libraries).  
+Why you should care: Enables hands‑on practice with widely used web technologies, builds a portfolio of real coding projects, and is accessible without cost—ideal for supplementing diploma coursework and improving job prospects.  
+Impact: Medium  
+Source: SelectYourUniversity.com  
+
+## Opportunities
+**OSF Hackathon 2026 – 48‑hour Online AI & Startup Sprint**  
+What happened: The OSF Hackathon 2026 is a free, 48‑hour virtual competition focused on artificial intelligence and startup building, open to beginners and hosted on platforms like Devfolio and Unstop.  
+Why you should care: Participating gives a Diploma IT student hands‑on AI project experience, networking with peers, and the chance to add a recognized hackathon entry to a resume for future internships.  
+Impact: Medium  
+Source: Instagram (popular/hackathons-in-india-2026)  
+
+**The Great Indian Hackathon – Oct – Dec 2026, 5‑day Android Kotlin Internship + MOOC Certification**  
+What happened: Running from October to December 2026, this hackathon offers a five‑day intensive Android Kotlin internship and a MOOC certification for participants, with a focus on practical mobile development skills.  
+Why you should care: The program equips Diploma IT students with market‑ready Android development experience and a certificate that can strengthen job applications or freelance prospects.  
+Impact: Medium  
+Source: Instagram (popular/hackathons-in-india-2026)  
+
+## Events Near You
+**Claude Code Build Day – Gandhinagar, India**  
+When: 6 December 2026, 3 PM IST  
+Where: Gandhinagar (venue details provided by organizer)  
+How to attend: Free registration; organized by Mehul Patel.  
+Why you should care: Offers hands‑on coding sessions and networking with local tech professionals, valuable for building practical skills and résumé for a Diploma IT student.  
+
+**Deeptech & Physical AI Mixer – Ahmedabad, India**  
+When: 9 December 2026, 6 PM IST  
+Where: Ahmedabad (hosted by Operators Studio & IIMA Ventures)  
+How to attend: Free and open to all; registration details on eventnews.in.  
+Why you should care: Provides exposure to emerging AI technologies and direct interaction with industry experts, aiding knowledge expansion and potential internship leads.  
+
+## Tools Worth Trying
+**GitHub Copilot offers free access for verified students**  
+What happened: GitHub Copilot provides approximately 2,000 AI‑generated code completions per month at no cost to students who verify their academic status.  
+Why you should care: The tool integrates with popular IDEs such as VS Code, helping diploma IT students write code faster, learn best practices, and complete assignments with guided suggestions.  
+Impact: Medium.  
+Source: bluehost.com  
+
+**JetBrains launches Junie, a free‑tier AI coding agent for its IDEs**  
+What happened: JetBrains introduced Junie, an AI coding assistant that delivers unlimited code completion and local AI model support for free in its 2025.1 release, compatible with IntelliJ IDEA, PyCharm and other JetBrains IDEs.  
+Why you should care: Students using JetBrains IDEs can access a powerful, no‑cost AI collaborator to improve code quality, generate boilerplate, and accelerate project development without needing separate subscriptions.  
+Impact: Medium.  
+Source: analyticsindiamag.com  
+
+## Tech Outside AI
+**Nvidia’s New China Chip Access Rules Threaten GPU Availability in Asia**  
+What happened: New U.S. export restrictions on Nvidia’s advanced B300 GPUs are forcing Nvidia and cloud providers to seek alternative buyers and re‑allocate capacity away from Chinese customers.  
+Why you should care: Reduced supply and higher prices for high‑performance GPUs may limit access to affordable AI training hardware for Indian students and hobbyists, prompting a shift to alternative platforms or older GPU models.  
+Impact: Medium.  
+Source: CNBC  
+
+**Meta Announces Production of New AI‑Specific Chips Starting September 2026**  
+What happened: Meta confirmed that its four AI‑focused chips, developed under the Meta Training and Inference Accelerator (MTIA) program, will enter mass production in September, aiming to cut GPU costs amid a component shortage.  
+Why you should care: The entry of new, potentially lower‑cost AI accelerators could provide Indian students with more hardware options for machine‑learning projects, especially if the chips become available through cloud services or local distributors.  
+Impact: Medium.  
+Source: TechCrunch
+
+## My Action for Tomorrow
+Download and install the free GitHub Copilot student account, then integrate it into your primary IDE to begin using AI‑generated code completions for upcoming assignments.
+
+## If You Only Remember 3 Things
+- AWS’s Ergo model and Greenlight framework provide a ready‑to‑use, risk‑managed AI platform for student projects.  
+- Microsoft’s MAI‑Code‑2 series enables AI‑assisted coding without building models from scratch.  
+- Patch the N‑able “Able2Shell” vulnerability on any lab or internship machines that use N‑central to maintain secure remote management.
