@@ -1,0 +1,110 @@
+Hedwig's 9 PM Intelligence Report - Wednesday, 09 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**JetBrains AI Assistant Update – Better Context, Offline Flexibility, Deeper IDE Integration**  
+What happened: JetBrains released a 2025 update to its AI Assistant, adding a more powerful Mellum model, enhanced retrieval‑augmented generation for richer context, support for additional programming languages, and offline operation capabilities within the IDE.  
+Why you should care: As a Diploma IT student using IntelliJ IDEA, PyCharm or other JetBrains IDEs, the improved AI assistant can provide more accurate code completions, refactoring suggestions, and debugging help without needing a constant internet connection—saving time on assignments and projects.  
+Impact: Medium  
+Source: JetBrains Blog  
+
+**CERT‑In flags 85 security flaws in Android 17 QPR2, urges December patch**  
+What happened: CERT‑In issued a critical‑severity advisory (CIVN‑2026‑0590) on 7 December 2026 warning that Android 17 devices with a patch level older than 1 December 2026 contain 85 vulnerabilities that could allow unauthorized access or code execution.  
+Why you should care: As a Diploma IT student, staying aware of mobile OS vulnerabilities is essential for coursework on operating‑system security and for securing any development or testing devices you use. Installing the December security update eliminates the known flaws and protects personal data and lab projects.  
+Impact: Medium  
+Source: Moneycontrol  
+
+**IndiaAI Mission Receives ₹10,372 Crore Funding to Build Secure, Inclusive AI Capabilities**  
+What happened: The government’s IndiaAI Mission, approved with an outlay of about ₹10,372 crore, is advancing AI research, talent development, and public‑service applications across the country.  
+Why you should care: As a Diploma IT student, you can access new AI‑focused scholarships, certification programs, and internship opportunities that the mission will fund, helping you build market‑ready AI skills aligned with Indian industry needs.  
+Impact: Medium  
+Source: PIB
+
+## AI
+**JetBrains AI Assistant Update – Better Context, Offline Flexibility, Deeper IDE Integration**  
+What happened: JetBrains released a 2025 update to its AI Assistant, adding a more powerful Mellum model, enhanced retrieval‑augmented generation for richer context, support for additional programming languages, and offline operation capabilities within the IDE.  
+Why you should care: As a Diploma IT student using IntelliJ IDEA, PyCharm or other JetBrains IDEs, the improved AI assistant can provide more accurate code completions, refactoring suggestions, and debugging help without needing a constant internet connection—saving time on assignments and projects.  
+Impact: Medium  
+Source: JetBrains Blog  
+
+**“10 Best AI Coding Assistant Tools” (Updated 2026) – MorSoftware**  
+What happened: MorSoftware published a curated list of the top AI coding assistants, highlighting new features such as “agent mode” in GitHub Copilot that enables autonomous multi‑step workflows like codebase analysis, automated refactoring, bug fixing, and command‑line execution.  
+Why you should care: The list gives you a comparative view of free and paid AI tools (e.g., GitHub Copilot, Tabnine, Kiro AI) that can be integrated with the editors you use for coursework, helping you choose a tool that fits your budget and learning style.  
+Impact: Medium  
+Source: MorSoftware Blog  
+
+## Developer World
+**Best DevOps Tools for Enterprise Engineering Teams (2026)**  
+What happened: Qodo’s 2026 guide reviews top DevOps tools that evaluate API behavior, data schema, configuration, and infrastructure definitions, detecting risks like breaking API contracts before CI/CD stages.  
+Why you should care: Understanding these tools helps Diploma IT students master modern DevOps pipelines and ensure reliable API deployments, a skill in high demand for Indian IT firms.  
+Impact: Medium  
+Source: qodo.ai  
+
+**Best Backend Testing Tools (2026) – Shift‑Left API**  
+What happened: A comparative 2026 article lists Shift‑Left API as an AI‑first, spec‑driven testing platform supporting OpenAPI, GraphQL, OAuth2, JWT, and deep CI/CD integration with GitHub Actions, Azure DevOps, and Jenkins.  
+Why you should care: Mastering such testing tools equips Diploma IT students to build robust backend services and integrate automated tests into CI pipelines, a core competency for entry‑level developer roles.  
+Impact: Medium  
+Source: totalshiftleft.ai  
+
+## Cybersecurity
+**CERT‑In flags 85 security flaws in Android 17 QPR2, urges December patch**  
+What happened: CERT‑In issued a critical‑severity advisory (CIVN‑2026‑0590) on 7 December 2026 warning that Android 17 devices with a patch level older than 1 December 2026 contain 85 vulnerabilities that could allow unauthorized access or code execution.  
+Why you should care: As a Diploma IT student, staying aware of mobile OS vulnerabilities is essential for coursework on operating‑system security and for securing any development or testing devices you use. Installing the December security update eliminates the known flaws and protects personal data and lab projects.  
+Impact: Medium  
+Source: Moneycontrol  
+
+**CERT‑In calls for accelerated adoption of post‑quantum cryptography (PQC)**  
+What happened: On 7 December 2026 CERT‑In released a critical‑severity advisory urging Indian organisations to begin transitioning to post‑quantum cryptographic algorithms to mitigate future threats from AI‑enhanced attacks and quantum computing.  
+Why you should care: Understanding PQC is becoming a core component of modern cybersecurity curricula. Familiarity with these upcoming standards will give you a head‑start for projects, internships, or certifications that require knowledge of next‑generation encryption.  
+Impact: Medium  
+Source: Medianama  
+
+## India
+**IndiaAI Mission Receives ₹10,372 Crore Funding to Build Secure, Inclusive AI Capabilities**  
+What happened: The government’s IndiaAI Mission, approved with an outlay of about ₹10,372 crore, is advancing AI research, talent development, and public‑service applications across the country.  
+Why you should care: As a Diploma IT student, you can access new AI‑focused scholarships, certification programs, and internship opportunities that the mission will fund, helping you build market‑ready AI skills aligned with Indian industry needs.  
+Impact: Medium  
+Source: PIB  
+
+**PM‑SETU Scheme Allocates ₹1,769 Crore for ITI Upgrades in Six States**  
+What happened: The Union Government approved eight Strategic Investment Plans under the PM‑SETU scheme, committing ₹1,769 crore to modernize Industrial Training Institutes (ITIs) with new labs, digital infrastructure, and industry‑linked curricula.  
+Why you should care: Upgraded ITIs will offer better practical training, access to newer hardware and software tools, and stronger placement links for students pursuing IT diplomas, improving employability in tech sectors.  
+Impact: Medium  
+Source: Sahi.com  
+
+## Learn
+**Harvard CS50 – Full Computer Science University Course (YouTube)**  
+What happened: Harvard’s introductory CS50 course, taught by Professor David Malan, has been posted in full on the freeCodeCamp YouTube channel, covering algorithms, data structures, web development, and programming fundamentals across several languages.  
+Why you should care: The curriculum aligns with a broad IT diploma syllabus, offering a structured, accredited foundation in computer science without any cost—ideal for supplementing classroom learning and preparing for technical interviews.  
+Impact: Medium  
+Source: freeCodeCamp YouTube  
+
+**C Programming Full Course (YouTube)**  
+What happened: A comprehensive, beginner‑friendly C programming tutorial has been released on YouTube, covering environment setup (VSCode, GCC/Clang), syntax, and hands‑on coding exercises.  
+Why you should care: Mastery of C is essential for low‑level programming, embedded systems, and understanding memory management—core topics in many Indian IT diploma programs and job assessments.  
+Impact: Medium  
+Source: YouTube  
+
+## Opportunities
+No candidate items fit this section.
+
+## Events Near You
+**GrainTech India 2026 – India’s Largest Grain Processing & Milling Technology Exhibition**  
+What happened: The exhibition will be held at Mahatma Mandir Convention and Exhibition Centre in Gandhinagar, showcasing the latest grain processing, milling, storage, packaging and food‑processing technologies, with technical conferences and networking opportunities.  
+Why you should care: Attending provides a Diploma IT student exposure to industrial automation, IoT and data‑driven solutions used in agri‑tech, valuable for projects, internships or future employment in technology‑focused roles within the food‑processing sector.  
+Impact: Medium  
+Source: Global Expo Hub  
+
+## Tools Worth Trying
+No candidate items fit this section.
+
+## Tech Outside AI
+No candidate items fit this section.
+
+## My Action for Tomorrow
+Install the December 2026 Android security patch on all personal and lab devices to mitigate the 85 newly disclosed vulnerabilities.
+
+## If You Only Remember 3 Things
+- JetBrains AI Assistant now works offline and offers richer code assistance in JetBrains IDEs.  
+- Android 17 devices need the December 2026 security update to fix 85 critical flaws.  
+- IndiaAI Mission’s ₹10,372 crore budget opens new AI scholarships and internships for students.
