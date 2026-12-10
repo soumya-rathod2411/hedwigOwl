@@ -1,0 +1,138 @@
+Hedwig's 9 PM Intelligence Report - Thursday, 10 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Zscaler Unveils New Innovations to Secure the Agentic Enterprise**  
+What happened: Zscaler launched AI‑security features that detect, monitor, and control AI agents within corporate networks, aiming to protect data from unauthorized agent activity.  
+Why you should care: Understanding these controls helps IT students grasp emerging security requirements for AI‑driven applications, a skill increasingly demanded by Indian tech firms.  
+Impact: Medium  
+Source: Yahoo Finance  
+
+**Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw**  
+What happened: Researchers identified a critical zero‑day vulnerability (CVE‑2026‑145693) in on‑premises Microsoft Exchange Server Subscription Edition that allows unauthenticated attackers to hijack Outlook Web Access sessions, read emails and send messages as the victim.  
+Why you should care: Understanding real‑world exploits and patch‑management timelines is essential for IT students preparing for entry‑level security roles, especially when many Indian enterprises still run on‑prem Exchange servers.  
+Impact: Medium  
+Source: Dark Reading  
+
+**Oracle Launches Free Certification Challenge for AI, Cloud, Data** – Worth doing  
+What happened: Oracle University announced a global four‑month challenge (July 1 – Oct 31 2025) offering 100 % free digital training and certification exams in AI, Oracle Cloud Infrastructure, Multicloud and Data Services.  
+Why you should care: The certifications are industry‑recognised, cost‑free, and cover cloud and AI skills that align with many Indian IT hiring requirements, giving Diploma IT students a solid credential without tuition fees.  
+Impact: Medium  
+Source: LinkedIn
+
+## AI
+**Zscaler Unveils New Innovations to Secure the Agentic Enterprise**  
+What happened: Zscaler launched AI‑security features that detect, monitor, and control AI agents within corporate networks, aiming to protect data from unauthorized agent activity.  
+Why you should care: Understanding these controls helps IT students grasp emerging security requirements for AI‑driven applications, a skill increasingly demanded by Indian tech firms.  
+Impact: Medium  
+Source: Yahoo Finance  
+
+**Harvard, Anthropic, and QuEra Demonstrate AI‑Designed Quantum Circuits**  
+What happened: Researchers used large language models to design quantum circuit components, achieving lower gate counts and reduced qubit requirements compared to traditional designs.  
+Why you should care: The work showcases practical AI applications in cutting‑edge computing, offering a glimpse into future domains (quantum computing, AI‑assisted design) that IT graduates may enter.  
+Impact: Medium  
+Source: PR Newswire  
+
+## Developer World
+**Microsoft launches Visual Studio Team Edition for Database Professionals**  
+What happened: Microsoft announced a role‑based edition of Visual Studio aimed at database developers and administrators, slated for release before year‑end.  
+Why you should care: The tool integrates database development into the Visual Studio environment you may already use, simplifying collaboration and code management for SQL/PL‑SQL projects—key skills for a Diploma IT curriculum.  
+Impact: Medium  
+Source: Computerwoche  
+
+**Oracle releases free SQL Developer tool**  
+What happened: Oracle made its SQL Developer IDE publicly available at no cost, providing features for writing, debugging, and managing SQL and PL/SQL code.  
+Why you should care: As a widely used, free IDE for Oracle databases, it offers hands‑on experience with database development without additional licensing, aligning with coursework and internship requirements.  
+Impact: Medium  
+Source: ADTmag  
+
+## Cybersecurity
+**Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw**  
+What happened: Researchers identified a critical zero‑day vulnerability (CVE‑2026‑145693) in on‑premises Microsoft Exchange Server Subscription Edition that allows unauthenticated attackers to hijack Outlook Web Access sessions, read emails and send messages as the victim.  
+Why you should care: Understanding real‑world exploits and patch‑management timelines is essential for IT students preparing for entry‑level security roles, especially when many Indian enterprises still run on‑prem Exchange servers.  
+Impact: Medium  
+Source: Dark Reading  
+
+**AI Raises the Speed of Attacks**  
+What happened: New reports highlight that threat actors are leveraging generative AI to automate phishing content, voice cloning, and rapid malware mutation, reducing attack development time from days to minutes.  
+Why you should care: Familiarity with AI‑assisted attack techniques equips diploma students to recognize emerging threats, improve incident response skills, and prepare for roles in security operations centers where AI tools are increasingly deployed.  
+Impact: Medium  
+Source: SystemsDigest  
+
+## India
+**AI Compute Voucher Model Faces Limited Uptake, Says MeitY Secretary**  
+What happened: The Ministry of Electronics and Information Technology reported that its AI compute voucher scheme has seen limited adoption, citing the need for assured demand to attract investment and guarantee capacity availability.  
+Why you should care: Understanding government support mechanisms for AI infrastructure helps IT students identify potential funding sources and align project timelines with policy shifts.  
+Impact: Medium  
+Source: The Hindu  
+
+**DPDP Act Compliance Checklist Highlights New Obligations for Data Handlers**  
+What happened: Recent guidance outlines practical steps for Indian firms to meet the Digital Personal Data Protection Act, 2023 and its 2025 Rules, covering consent, breach notification, and data subject rights effective May 2027.  
+Why you should care: Familiarity with these compliance requirements is essential for IT students working on software projects that process personal data, ensuring future employability and legal readiness.  
+Impact: Medium  
+Source: ksandk.com  
+
+## Learn
+**Oracle Launches Free Certification Challenge for AI, Cloud, Data** – Worth doing  
+What happened: Oracle University announced a global four‑month challenge (July 1 – Oct 31 2025) offering 100 % free digital training and certification exams in AI, Oracle Cloud Infrastructure, Multicloud and Data Services.  
+Why you should care: The certifications are industry‑recognised, cost‑free, and cover cloud and AI skills that align with many Indian IT hiring requirements, giving Diploma IT students a solid credential without tuition fees.  
+Impact: Medium  
+Source: LinkedIn  
+
+**Microsoft Free Certification Path 2026 – Cloud, Security & AI** – Maybe  
+What happened: Microsoft released a self‑paced program providing free training and exam vouchers for multiple tracks, including Azure AI Cloud Developer Associate, Fabric Analytics Engineer, and Azure Solutions Architect Expert.  
+Why you should care: These certifications validate cloud and AI competencies on the globally‑used Azure platform, enhancing employability in India’s growing cloud services sector while incurring no cost.  
+Impact: Medium  
+Source: YouTube (100% FREE Microsoft Certification Path 2026)  
+
+## Opportunities
+**Summer Internship Hackathon 2026 – HackIndia**  
+What happened: HackIndia announced a summer hackathon targeting full‑stack and AI‑native developers, offering participants the chance to work on real projects and secure internships.  
+Why you should care: As a Diploma IT student, you can gain hands‑on experience building full‑stack applications, enhance your portfolio, and potentially land an internship without needing a formal degree.  
+Impact: Medium  
+Source: HackIndia  
+
+**StoxraHack 2026 – India’s Student FinTech & AI Trading Hackathon**  
+What happened: StoxraHack invites students to develop fintech and AI trading solutions, offering certificates and internship placements for successful participants.  
+Why you should care: The event provides exposure to financial technology and AI, sectors with growing job opportunities, and includes internship offers that can bridge the gap between diploma studies and industry roles.  
+Impact: Medium  
+Source: Unstop  
+
+## Events Near You
+**Grow with Gujarat – Tech Meet 2026** – 12 September 2026, Million Minds Tech City, Ahmedabad. Registration via event website; open to students and professionals.  
+
+**EFY Expo Gujarat (3–5 December 2026)** – Helipad Exhibition Centre, Gate 3, Gandhinagar. Attendance by ticket purchase on Eventbrite; includes startup showcases, workshops, and career fairs.  
+
+## Tools Worth Trying
+**Amazon Q Developer – Free Tier AI Coding Assistant from AWS**  
+What happened: Amazon launched a free tier of its Q Developer AI coding assistant, offering inline code suggestions, documentation lookup, and AWS service integration at no cost.  
+Why you should care: As a Diploma IT student in India, you can leverage AWS’s extensive free resources without exposing code to external servers, gaining hands‑on experience with cloud‑native development and improving productivity on assignments.  
+Impact: Medium  
+Source: toolcenter.ai  
+
+**CodeStream – Free VS Code Extension for Collaborative Development**  
+What happened: CodeStream released an open‑source extension for VS Code and Visual Studio that integrates issue tracking, code comments, and peer reviews directly within the editor.  
+Why you should care: The tool streamlines team projects and internship tasks by allowing you to discuss code, link to tickets, and share snippets without leaving the IDE, which is valuable for campus group work and remote collaborations.  
+Impact: Medium  
+Source: digitalogy.co  
+
+## Tech Outside AI
+**China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products**  
+What happened: Chinese chipmaker Hygon announced the upcoming release of its DCU‑4G GPU, positioned as a competitor to mainstream international GPUs, with accompanying supernode clusters slated for launch later this month.  
+Why you should care: Understanding emerging domestic GPU alternatives can help IT diploma students grasp hardware options beyond Nvidia and AMD, useful for coursework on system architecture and for future projects that may leverage locally‑sourced AI accelerators.  
+Impact: Medium  
+Source: South China Morning Post  
+
+**Best AI Accelerator Hardware & Systems Suppliers 2026**  
+What happened: A market guide published in November 2026 reviews leading AI accelerator providers, comparing criteria such as workload fit, memory, interconnect design, power efficiency, software maturity, and total cost.  
+Why you should care: The guide offers a concise comparison of GPUs, ASICs, and other AI accelerators, enabling students to select appropriate hardware for lab experiments, capstone projects, or internships focused on AI model deployment.  
+Impact: Medium  
+Source: rfp.wiki
+
+## My Action for Tomorrow
+Enroll in the Oracle free certification challenge and schedule the first training module to begin before the July 1 start date.
+
+## If You Only Remember 3 Things
+- AI‑security controls are now a key competency for emerging IT roles.  
+- The Exchange zero‑day highlights the need for prompt patch management in on‑prem environments.  
+- Free, industry‑recognised certifications from Oracle can boost employability without cost.
