@@ -1,0 +1,116 @@
+Hedwig's 9 PM Intelligence Report - Friday, 11 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Gemini Code Assist adds Agent Mode and IDE enhancements (June 2025)**
+What happened: Google released Gemini Code Assist 1.0 with “Agent Mode,” an AI pair‑programmer that can scan an entire codebase and suggest or implement new features, plus tighter IDE integration for context control and faster chat responses.  
+Why you should care: As a Diploma IT student, you can use Gemini Code Assist in VS Code or Android Studio to accelerate project work, understand large codebases, and get instant code suggestions without costly subscriptions.  
+Impact: Medium  
+Source: blog.google  
+
+**DPDP and CERT‑In Compliance Timeline — Key Requirements for IT Projects**
+What happened: The Digital Personal Data Protection (DPDP) Act mandates six‑hour reporting of specified cyber incidents, 180‑day log retention on Indian servers, and clock synchronization with NIC/NPL time servers, effective from June 2022.  
+Why you should care: Diploma IT students building apps or handling data must design systems that meet these compliance checkpoints now to avoid future penalties and to be job‑ready for the upcoming enforcement on 13 May 2027.  
+Impact: Medium  
+Source: zuberpartners.com  
+
+**Free Azure AI-900 Certification Course (Scholarhat)**
+What happened: Scholarhat offers a free, self‑paced Azure AI Fundamentals (AI‑900) certification training covering AI basics, machine learning on Azure, Azure AI services, computer vision and more through video modules.  
+Why you should care: The AI‑900 certification is recognized by Microsoft and can strengthen your résumé for entry‑level cloud and AI roles, a valuable credential for IT diploma graduates in India.  
+Impact: Medium  
+Source: scholarhat.com
+
+## AI
+**Gemini Code Assist adds Agent Mode and IDE enhancements (June 2025)**  
+What happened: Google released Gemini Code Assist 1.0 updates introducing “Agent Mode,” an AI pair‑programmer that can scan an entire codebase and suggest or implement new features, plus tighter IDE integration for context control and faster chat responses.  
+Why you should care: As a Diploma IT student, you can use Gemini Code Assist in VS Code or Android Studio to accelerate project work, understand large codebases, and get instant code suggestions without costly subscriptions.  
+Impact: Medium  
+Source: blog.google  
+
+**Cline AI Coding Assistant now supports Claude 4 and MCP integration (July 2025)**  
+What happened: The Cline VS Code extension was upgraded to run the Claude 4 model and added MCP (multi‑context programming) integration, delivering real‑time feedback, multi‑AI mode switching, and enhanced code completion.  
+Why you should care: This free, open‑source assistant offers advanced AI‑driven code reviews and suggestions, helping you debug assignments and build projects more efficiently on a tight student budget.  
+Impact: Medium  
+Source: wain.tokyo  
+
+## Developer World
+No relevant items for this section.
+
+## Cybersecurity
+**GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold**  
+What happened: Google’s Threat Intelligence Group reports that threat actors are now deploying autonomous multi‑agent frameworks and automated vulnerability‑exploitation pipelines, marking a rapid escalation in AI‑driven cyber attacks.  
+Why you should care: Understanding these emerging tactics is essential for a Diploma IT student focusing on cybersecurity, as it highlights new threat vectors you’ll need to defend against and may influence curriculum topics like AI security and automated defense tools.  
+Impact: Medium  
+Source: cloud.google.com  
+
+**India asks CERT‑In to assess emerging cybersecurity vulnerabilities**  
+What happened: The Indian government has directed CERT‑In to evaluate newly discovered critical flaws in widely used languages such as Java and PHP, and to accelerate patching for high‑severity vulnerabilities affecting sectors like healthcare.  
+Why you should care: The directive underscores the importance of staying current with vulnerability assessments and patch management—core skills for any IT graduate seeking roles in security operations or incident response in India.  
+Impact: Medium  
+Source: storyboard18.com  
+
+## India
+**DPDP and CERT‑In Compliance Timeline — Key Requirements for IT Projects**  
+What happened: The Digital Personal Data Protection (DPDP) Act mandates six‑hour reporting of specified cyber incidents, 180‑day log retention on Indian servers, and clock synchronization with NIC/NPL time servers, effective from June 2022.  
+Why you should care: Diploma IT students building apps or handling data must design systems that meet these compliance checkpoints now to avoid future penalties and to be job‑ready for the upcoming enforcement on 13 May 2027.  
+Impact: Medium  
+Source: zuberpartners.com  
+
+**India’s New Data‑Privacy Rules Drive Cybersecurity Job Surge**  
+What happened: India will enforce its DPDP rules on 13 May 2027, prompting companies to urgently hire cybersecurity specialists and managed security service providers.  
+Why you should care: The tightening privacy regime creates immediate demand for entry‑level security talent, offering internship and placement opportunities for IT diploma graduates seeking a career in cyber‑security.  
+Impact: Medium  
+Source: India Today  
+
+## Learn
+**Free Azure AI-900 Certification Course (Scholarhat)**  
+What happened: Scholarhat offers a free, self‑paced Azure AI Fundamentals (AI‑900) certification training covering AI basics, machine learning on Azure, Azure AI services, computer vision and more through video modules.  
+Why you should care: The AI‑900 certification is recognized by Microsoft and can strengthen your résumé for entry‑level cloud and AI roles, a valuable credential for IT diploma graduates in India.  
+Impact: Medium  
+Source: scholarhat.com  
+
+**Google Cloud Generative AI Leader Exam Video Course (ExamSens_ai)**  
+What happened: ExamSens_ai provides a free video lecture series that prepares candidates for the Google Cloud Generative AI Leader certification exam, covering core concepts of generative AI on Google Cloud.  
+Why you should care: Gaining expertise and certification in Google Cloud’s generative AI platform broadens your cloud skill set and enhances job prospects in AI‑focused roles, complementing typical diploma curricula.  
+Impact: Medium  
+Source: YouTube (ExamSens_ai)  
+
+## Opportunities
+**BTech Scholarships – Central Government (AICTE PG, GPAT, GATE)**  
+What happened: The AICTE offers scholarships for B.Tech students who qualify in CEED, GATE or GPAT, with applications open from June to August and amounts up to INR 12,400 per month.  
+Why you should care: Reduces tuition and living costs while you complete your diploma‑level engineering studies, and strengthens your résumé for future job applications.  
+Impact: Low  
+Source: zollege.in  
+
+**Corporate Research Fellowships for Indian Students**  
+What happened: Major tech firms (e.g., Google) provide research fellowships covering fields such as machine learning, NLP, computer vision, quantum computing, algorithms, privacy and security for Indian students enrolled in PhD programs.  
+Why you should care: Even as a diploma student, early exposure to these fellowships can guide your skill development and give you a target for advanced study or internships.  
+Impact: Low  
+Source: karangupta.com  
+
+## Events Near You
+No in‑person tech events found in Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+
+## Tools Worth Trying
+No suitable items for this section.
+
+## Tech Outside AI
+**Palantir partners with Thinking Machines Lab to streamline AI model fine‑tuning**  
+What happened: Palantir announced a partnership with Thinking Machines Lab that gives commercial customers an end‑to‑end workflow for training, fine‑tuning, and owning their own AI models.  
+Why you should care: The joint solution lets small‑to‑mid‑size firms access enterprise‑grade model management without heavy upfront investment—relevant for diploma‑level projects, internships, or freelance gigs that require custom AI without building infrastructure from scratch.  
+Impact: Medium  
+Source: Yahoo Finance  
+
+**Google teams up with Blue Origin for “Project Suncatcher” – AI infrastructure in space**  
+What happened: Google disclosed a collaboration with Blue Origin to launch its “Project Suncatcher” mission, aiming to place AI compute resources in orbit to expand processing capacity beyond Earth.  
+Why you should care: The initiative signals future demand for edge‑AI and satellite‑based services; understanding this emerging hardware platform can give you a head‑start on specialized cloud‑AI roles and research topics that may appear in campus labs or internships.  
+Impact: Medium  
+Source: Tech Buzz
+
+## My Action for Tomorrow
+Enroll in the free Azure AI‑900 certification course on Scholarhat and begin the first module.
+
+## If You Only Remember 3 Things
+- Gemini Code Assist’s new Agent Mode can speed up coding tasks in your IDE.  
+- DPDP compliance requirements will be enforced on 13 May 2027; build projects with six‑hour incident reporting and log retention now.  
+- The free Azure AI‑900 course provides a Microsoft‑recognised credential to boost your cloud‑AI job prospects.
