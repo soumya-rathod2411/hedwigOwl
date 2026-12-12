@@ -1,0 +1,130 @@
+Hedwig's 9 PM Intelligence Report - Saturday, 12 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Microsoft IIS “NemesIIS” (CVE‑2026‑142748) exploited within hours of disclosure**  
+What happened: Researchers reported a critical, unauthenticated remote code execution vulnerability in Microsoft Internet Information Services (IIS) and .NET Framework that was actively exploited less than 24 hours after Microsoft released a patch.  
+Why you should care: IIS is widely used for hosting web applications in college projects and internships; the rapid exploitation means any unpatched server can be compromised, leading to loss of code, data breaches, or downtime during labs.  
+Impact: Medium  
+Source: Cybersecurity Dive  
+
+**CERT‑In advisory flags 85 flaws in Android 17 QPR2**  
+What happened: The Indian Computer Emergency Response Team issued an advisory warning that Android 17 QPR2 contains 85 security vulnerabilities across system components, some of which could allow unauthorized access or code execution.  
+Why you should care: Most Android devices used for development, testing, and coursework run this version; unpatched flaws can be exploited to compromise apps you build or data you store, affecting labs and project work.  
+Impact: Medium  
+Source: JioNews (Facebook)  
+
+**GitHub India Externship**  
+What happened: GitHub launched an externship program in India, offering students short‑term fellowships with companies to work on real‑world projects and gain enterprise‑grade development experience.  
+Why you should care: Provides hands‑on exposure to professional workflows, mentorship from industry engineers, and a résumé boost valuable for securing internships or entry‑level IT jobs after your diploma.  
+Impact: Medium  
+Source: dev.to
+
+## AI
+**Google’s Jules AI Coding Assistant Gains Persistent Memory and File Selector Features**  
+What happened: Google announced an upcoming update to its Jules AI coding assistant that adds repository‑specific persistent memory and a new file selector, allowing the tool to retain context across sessions and reference files more accurately.  
+Why you should care: For a Diploma IT student, Jules can now serve as a more reliable coding partner that remembers project structures and dependencies, reducing the time spent re‑explaining code context and helping you focus on learning and building applications.  
+Impact: Medium  
+Source: OpenTools  
+
+**Gemini Code Assist 2.5 Launches with Enhanced Chat, Personalization, and IDE Extensions**  
+What happened: Google released Gemini Code Assist 2.5, featuring improved chat interaction, higher‑quality code generation, custom command support, and better context management, available as extensions for Visual Studio Code and JetBrains IDEs.  
+Why you should care: The upgraded assistant can auto‑complete snippets, refactor code, and adapt to your coding style, providing hands‑on assistance during coursework and projects, and integrates directly into the IDEs you likely use.  
+Impact: Medium  
+Source: Google Blog  
+
+## Developer World
+**Zeabur – AI‑powered DevOps platform for unified app deployment**  
+What happened: Zeabur launched an AI DevOps agent that lets developers deploy front‑end frameworks (e.g., Next.js), back‑ends (e.g., FastAPI) and databases (PostgreSQL, Redis) from a single project without managing separate providers.  
+Why you should care: A Diploma IT student can prototype full‑stack applications quickly, practice cloud deployment, and focus on coding rather than infrastructure—skills directly relevant to campus projects and junior developer roles.  
+Impact: Medium  
+Source: skywork.ai  
+
+**GitHub Trending October 2026 – Supabase and FastAPI dominate**  
+What happened: In October 2026 the GitHub Trending list highlighted Supabase (113 K stars) as the leading open‑source backend‑as‑a‑service and FastAPI (high star count) for async‑first Python APIs, both cited as core tools for modern web and AI applications.  
+Why you should care: Mastering Supabase gives you a ready‑made backend (auth, DB, real‑time) without costly cloud services; learning FastAPI equips you to build high‑performance Python APIs—both are valuable for internship projects and entry‑level jobs.  
+Impact: Medium  
+Source: coddykit.com  
+
+## Cybersecurity
+**CERT‑In advisory flags 85 flaws in Android 17 QPR2**  
+What happened: The Indian Computer Emergency Response Team issued an advisory warning that Android 17 QPR2 contains 85 security vulnerabilities across system components, some of which could allow unauthorized access or code execution.  
+Why you should care: Most Android devices used for development, testing, and coursework run this version; unpatched flaws can be exploited to compromise apps you build or data you store, affecting labs and project work.  
+Impact: Medium  
+Source: JioNews (Facebook)  
+
+**Microsoft IIS “NemesIIS” (CVE‑2026‑142748) exploited within hours of disclosure**  
+What happened: Researchers reported a critical, unauthenticated remote code execution vulnerability in Microsoft Internet Information Services (IIS) and .NET Framework that was actively exploited less than 24 hours after Microsoft released a patch.  
+Why you should care: IIS is widely used for hosting web applications in college projects and internships; the rapid exploitation means any unpatched server can be compromised, leading to loss of code, data breaches, or downtime during labs.  
+Impact: Medium  
+Source: Cybersecurity Dive  
+
+## India
+**India to Unveil Major AI Regulation Papers Soon**  
+What happened: The Ministry of Electronics and Information Technology (MeitY) announced that final‑stage AI regulation papers will be released shortly, alongside the launch of the indigenous Chariot‑1 foundation models.  
+Why you should care: Understanding upcoming AI regulations will help Diploma IT students anticipate compliance requirements for projects, internships, or startups involving AI and machine learning in India.  
+Impact: Medium.  
+Source: Economic Times Telecom.  
+
+## Learn
+**Free Computer Science Certifications – Sanfoundry**  
+What happened: Sanfoundry now offers free online certifications covering core computing topics such as programming, databases, operating systems, software engineering, AI, cybersecurity, and cloud computing. Learners can earn a Certificate of Merit by completing the required assessments.  
+Why you should care: These certifications provide verifiable proof of skill that can strengthen a Diploma IT student’s résumé and help meet internship or job requirements without any cost.  
+Impact: Medium  
+Source: Sanfoundry  
+
+**2022 Free Online Computer Courses with Certificate (World Scholars Hub)**  
+What happened: A curated list of free online courses that award completion certificates, including Harvard’s CS50 Introduction to Computer Science, Google IT Automation with Python Professional Certificate, IBM Data Science Professional Certificate, and several others covering iOS development, machine learning, and full‑stack web development.  
+Why you should care: Access to globally recognized, certificate‑granting courses lets Diploma IT students acquire industry‑relevant knowledge and credentials without tuition fees, directly supporting curriculum gaps and enhancing employability.  
+Impact: Medium  
+Source: World Scholars Hub  
+
+## Opportunities
+**GitHub India Externship**  
+What happened: GitHub launched an externship program in India, offering students short‑term fellowships with companies to work on real‑world projects and gain enterprise‑grade development experience.  
+Why you should care: Provides hands‑on exposure to professional workflows, mentorship from industry engineers, and a résumé boost valuable for securing internships or entry‑level IT jobs after your diploma.  
+Impact: Medium  
+Source: dev.to  
+
+**ISRO Bharatiya Antariksh Hackathon 2026**  
+What happened: The Indian Space Research Organisation announced a national hackathon focused on space‑technology challenges, offering mentorship from ISRO scientists and the chance for top participants to earn internships.  
+Why you should care: Aligns with emerging tech domains like satellite data processing and AI for space applications; participation can differentiate your profile and open pathways to research‑oriented roles in the government sector.  
+Impact: Medium  
+Source: notopedia.com  
+
+## Events Near You
+No in‑person tech events were found for Gandhinagar, Ahmedabad, or GIFT City, Gujarat within the provided data.
+
+## Tools Worth Trying
+**AWS Q Developer AI Coding Assistant (Free Tier)**  
+What happened: Amazon launched “Q Developer,” an AI‑powered coding assistant that offers inline code suggestions, chat‑based debugging, and automatic code generation, with a free‑tier that includes unlimited usage for basic features.  
+Why you should care: The tool integrates directly with popular IDEs (VS Code, JetBrains) and AWS services, helping Diploma‑level IT students write, test, and deploy code faster without extra cost—useful for projects and lab assignments.  
+Impact: Medium  
+Source: VentureBeat  
+
+**Amazon Kiro Cloud IDE (Free Tier)**  
+What happened: Amazon introduced “Kiro,” a cloud‑native integrated development environment that provides a full Linux workspace, terminal, and pre‑installed SDKs, with a free tier of 50 credits per month (≈2 weeks of heavy use) and a 30‑day trial of 500 credits for new users.  
+Why you should care: Kiro lets students code from any device with no local setup, supports Python and Node.js, and offers seamless AWS integration—ideal for coursework that requires cloud deployment or remote collaboration.  
+Impact: Medium  
+Source: DEV Community  
+
+## Tech Outside AI
+**What is an Arm Processor: Definition, Examples, and Common Uses**  
+What happened: A guide outlines how Arm‑based SoCs integrate CPUs with GPUs or NPUs to run AI inference locally, highlighting applications in edge AI, machine vision, robotics and autonomous machines.  
+Why you should care: Understanding Arm architecture helps you design low‑power, AI‑enabled embedded projects—a common requirement in Indian IT diploma labs and internships.  
+Impact: Medium  
+Source: aaeon.com  
+
+**Chinese Smugglers Turn to Europe as Nvidia Ends Shipments to Southeast Asia**  
+What happened: Nvidia has halted AI GPU shipments to several Southeast Asian countries, prompting illicit channels to source the chips via Europe to supply China, raising concerns over global GPU availability.  
+Why you should care: Supply constraints may affect the cost and accessibility of high‑performance GPUs for student projects and labs in India, influencing component selection and budgeting.  
+Impact: Medium  
+Source: tomshardware.com
+
+## My Action for Tomorrow
+Register for the GitHub India Externship program to secure a place in the upcoming application round.
+
+## If You Only Remember 3 Things
+- Patch any IIS servers immediately; the NemesIIS vulnerability is being exploited in the wild.  
+- Update Android development devices away from version 17 QPR2 to avoid known security flaws.  
+- Apply to the GitHub India Externship for practical experience and a stronger résumé.

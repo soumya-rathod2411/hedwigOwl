@@ -411,5 +411,12 @@
     "txt": "hedwig_report_2026-12-11.txt",
     "generated_at": "2026-12-11T09:57:49.013332+05:30",
     "preview": "Gemini Code Assist adds Agent\u202fMode and IDE enhancements (June\u202f2025)**"
+  },
+  {
+    "date": "2026-12-12",
+    "pdf": "hedwig_report_2026-12-12.pdf",
+    "txt": "hedwig_report_2026-12-12.txt",
+    "generated_at": "2026-12-12T09:45:54.341696+05:30",
+    "preview": "Microsoft IIS \u201cNemesIIS\u201d (CVE\u20112026\u2011142748) exploited within hours of disclosure**"
   }
 ]
