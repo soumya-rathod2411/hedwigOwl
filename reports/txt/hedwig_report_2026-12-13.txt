@@ -1,0 +1,149 @@
+Hedwig's 9 PM Intelligence Report - Sunday, 13 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Critical Unauthenticated RCE Vulnerabilities in Microsoft IIS and ASP.NET (CVE‑2026‑142748, CVE‑2026‑105519)**  
+What happened: Active exploitation of NemesIIS was reported, targeting Microsoft IIS servers running classic ASP.NET on the .NET Framework, allowing pre‑authentication remote code execution via the ASP.NET dynamic compilation process.  
+Why you should care: Diploma IT students often manage web‑application servers in labs or internships; unpatched IIS machines can be compromised, leading to data loss and reputational damage. Understanding the vulnerability and patching process is essential for basic server hardening skills.  
+Impact: Medium  
+Source: Unit42 (Palo Alto Networks)  
+
+**IndiaAI Mission launches Cancer AI & Technology Challenge (CATCH) 2.0**  
+What happened: The Ministry of Electronics and Information Technology announced CATCH 2.0, a nationwide AI competition focused on developing practical AI solutions for cancer detection, diagnosis and treatment.  
+Why you should care: Participating gives Diploma IT students hands‑on experience with real‑world medical AI problems, opportunities to collaborate with researchers, and potential prize money or internship offers from industry partners.  
+Impact: Medium  
+What to do: Register on the IndiaAI portal, form a team of up to five members, and submit a prototype solution by the announced deadline.  
+Source: aikosh.indiaai.gov.in  
+
+**Government of India & Google Launch FREE AI Certification Programme**  
+What happened: The Government of India, in partnership with Google, released a free AI certification course for 2026, covering fundamentals of machine learning, generative AI, and hands‑on cloud tools.  
+Why you should care: The program is government‑endorsed, free, and aligns with the AI curriculum many Indian IT diploma courses are adding; it provides a recognized certificate that can strengthen your resume and prepare you for AI‑related roles.  
+Impact: Medium  
+Source: YouTube – Infinity info
+
+## AI
+**How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore**  
+What happened: Jamf detailed its architecture for an agentic AI assistant that runs on Amazon Bedrock, highlighting secure model hosting, no prompt storage, and integration with AWS IAM controls.  
+Why you should care: Understanding Bedrock’s security model and deployment workflow helps Diploma IT students learn enterprise‑grade AI service integration on AWS—a platform widely used in Indian IT projects.  
+Impact: Medium  
+Source: AWS Blog  
+
+**OpenAI’s AI‑generated math paper unexpectedly solves a harder problem**  
+What happened: An AI‑generated research paper from OpenAI, released in early December 2026, was found to contain a solution to a significantly more difficult computer‑science problem that the authors had not recognized.  
+Why you should care: The incident illustrates both the potential and the pitfalls of relying on generative AI for technical work, underscoring the need for critical review skills—essential for IT students handling AI‑assisted code or research.  
+Impact: Medium  
+Source: New Scientist  
+
+## Developer World
+**Oracle SQL Developer 3.0 Released – New Usability Features and Support for Oracle Data Mining & Spatial**  
+What happened: Oracle announced version 3.0 of its free graphical IDE for database development, adding easier migration tools, enhanced DBA utilities, and support for Oracle Data Mining and Oracle Spatial.  
+Why you should care: Diploma IT students often work with Oracle databases in coursework and internships; the new features streamline schema design, data analysis, and spatial queries, reducing the learning curve for enterprise projects.  
+Impact: Medium  
+Source: Database Trends and Applications  
+
+**MongoDB Database Tools 100.9.5 Released – SBOM, Dependency Scanning, and Security Enhancements**  
+What happened: MongoDB released version 100.9.5 of its command‑line database tools, introducing third‑party dependency vulnerability scanning, static analysis, and a Software Bill of Materials (SBOM) for each release.  
+Why you should care: The tools are essential for managing MongoDB clusters in development labs; the added security checks help students adopt best practices for secure data handling and compliance, aligning with industry standards.  
+Impact: Medium  
+Source: MongoDB Community Hub  
+
+## Cybersecurity
+**Critical Unauthenticated RCE Vulnerabilities in Microsoft IIS and ASP.NET (CVE‑2026‑142748, CVE‑2026‑105519)**  
+What happened: Active exploitation of NemesIIS was reported across multiple security labs, targeting Microsoft IIS servers that run classic ASP.NET on the .NET Framework. The flaws allow pre‑authentication remote code execution via the ASP.NET dynamic compilation process.  
+Why you should care: Diploma IT students often manage web‑application servers in college labs or internships; unpatched IIS machines can be compromised, leading to loss of data and reputation. Understanding the vulnerability and patching process is essential for basic server hardening skills.  
+Impact: Medium.  
+Source: Unit42 (Palo Alto Networks)  
+
+**AI‑Powered Cyberattack Techniques – Emerging Threat Landscape**  
+What happened: Recent research outlines how attacker‑controlled AI agents automate complex stages of cyber‑attacks, including exploit development, credential harvesting, and lateral movement, lowering the technical barrier for malicious activity.  
+Why you should care: Knowledge of AI‑augmented attack methods equips IT diploma students to anticipate new threat vectors, design better defensive scripts, and stay current for campus cybersecurity clubs or entry‑level security roles.  
+Impact: Medium.  
+Source: Palo Alto Networks – Autonomous AI Agent Threat Campaigns.  
+
+## India
+**IndiaAI Mission launches Cancer AI & Technology Challenge (CATCH) 2.0**  
+What happened: The Ministry of Electronics and Information Technology announced CATCH 2.0, a nationwide AI competition focused on developing practical AI solutions for cancer detection, diagnosis and treatment.  
+Why you should care: Participating gives Diploma IT students hands‑on experience with real‑world medical AI problems, opportunities to collaborate with researchers, and potential prize money or internship offers from industry partners.  
+Impact: Medium.  
+What to do: Register on the IndiaAI portal, form a team of up to five members, and submit a prototype solution by the announced deadline.  
+Source: aikosh.indiaai.gov.in  
+
+**OneTrust webinar on India’s Digital Personal Data Protection Act (DPDPA) readiness**  
+What happened: OneTrust is hosting a live webinar titled “India DPDPA Readiness: What to Watch Now,” covering key compliance requirements, consent management, and cross‑border data transfer implications under the new DPDPA.  
+Why you should care: Understanding DPDPA is essential for any IT graduate who will handle personal data in apps or services, helping you design compliant systems and avoid legal pitfalls early in your career.  
+Impact: Medium.  
+What to do: Register for the webinar on the OneTrust website and review the accompanying on‑demand resources to learn best practices for privacy‑by‑design.  
+Source: onetrust.com  
+
+## Learn
+**Government of India & Google Launch FREE AI Certification Programme**  
+What happened: The Government of India, in partnership with Google, released a free AI certification course for 2026, covering fundamentals of machine learning, generative AI, and hands‑on cloud tools.  
+Why you should care: The program is government‑endorsed, free, and aligns with the AI curriculum many Indian IT diploma courses are adding; it provides a recognized certificate that can strengthen your resume and prepare you for AI‑related roles.  
+Impact: Medium  
+Source: YouTube – Infinity info  
+
+**Stanford University – Computer Science 101 (Free to audit, certificate available)**  
+What happened: Stanford’s “Computer Science 101” course, taught by Nick Parlante, is available for free audit online with an optional paid certificate; it covers basic computer concepts, web fundamentals, and introductory programming.  
+Why you should care: As a core foundation for any IT diploma, the course offers high‑quality instruction from a top university, helping you master essential concepts that underpin later networking, software development, and systems courses.  
+Impact: Medium  
+Source: Scholarshipscholar.com  
+
+## Opportunities
+**Smart India Hackathon 2026‑27 Opens Registrations Nationwide**  
+What happened: The official Smart India Hackathon portal has opened its registration for the 2026‑27 cycle, inviting students to solve real‑world problems submitted by government and industry partners.  
+Why you should care: Participation provides hands‑on experience in product thinking, adds a nationally recognised achievement to your résumé, and can lead to internships or job offers from sponsoring organisations.  
+Impact: Medium  
+Source: HU Roorkee blog  
+
+**AICTE Pragati Scholarship for Female B.Tech Students**  
+What happened: AICTE has announced the Pragati scholarship, offering financial assistance of up to ₹2 lakhs to eligible female undergraduate engineering students across India.  
+Why you should care: Reduces tuition burden and enhances your academic profile, making you a more competitive candidate for internships and campus placements.  
+Impact: Medium  
+Source: Facebook video by Amarnadh Bommala  
+
+## Events Near You
+**Claude Code Build Day – Free Tech Event at GIFT City, Gandhinagar (6 Dec 2026)**  
+What happened: A free, day‑long coding and development workshop organized by the Claude Community and Mehul Patel, running from 3 PM to 9 PM at Gujarat International Finance Tec‑City.  
+Why you should care: Provides hands‑on experience with current development tools and networking with local tech professionals—valuable for building practical skills and résumé content for a Diploma IT student.  
+Impact: Low  
+Source: ahmedabad2go.in  
+
+**Bharat Startup Summit Gujarat – FROEXPO 2026 (28 Nov 2026)**  
+What happened: A large‑scale startup and technology summit at Mahatma Mandir Convention & Exhibition Centre, Gandhinagar, featuring over 5,000 delegates, 1,500 thought leaders, and multiple sessions on emerging tech trends.  
+Why you should care: Offers exposure to industry trends, potential internship leads, and mentorship opportunities relevant to IT students seeking entry‑level roles or project ideas.  
+Impact: Low  
+Source: bharatstartup.in  
+
+## Tools Worth Trying
+**Best AI Coding Assistant & IDE for Local LLMs 2026 – Windsurf (Codeium)**  
+What happened: Windsurf (formerly Codeium) now offers a free tier and a $15 / month plan that runs local large language models via Ollama, integrating with VS Code and its own Windsurf IDE. The tool is closed‑source but supports early‑adopter workflows that keep code and data on‑premises.  
+Why you should care: A Diploma IT student can experiment with AI‑assisted coding without incurring cloud costs or exposing proprietary code, useful for projects and coursework that require offline development environments.  
+Impact: Medium  
+Source: promptquorum.com  
+
+**GitHub Copilot vs Cursor – New AI‑Driven IDE Landscape**  
+What happened: A recent comparison notes that GitHub Copilot remains a cloud‑only AI extension for existing IDEs, while Cursor introduces a completely new AI‑centric IDE. Both are positioned as the leading AI coding tools in 2026, each with distinct integration approaches.  
+Why you should care: Understanding the trade‑offs helps students choose between enhancing their current IDE (Copilot) or adopting a dedicated AI IDE (Cursor), influencing learning curves and productivity in assignments and internships.  
+Impact: Medium  
+Source: lidarmonitor.kapernikov.com  
+
+## Tech Outside AI
+**Google expands TPU ecosystem with new hardware, features, and tools**  
+What happened: Google announced a suite of updates to its Tensor Processing Units (TPUs), adding new accelerator models, storage integrations, and open‑source software tools for AI workloads.  
+Why you should care: Understanding the latest TPU capabilities helps IT students grasp emerging cloud‑based AI hardware, useful for coursework on cloud computing, AI model deployment, and for building projects that can leverage Google Cloud’s free tier credits.  
+Impact: Medium  
+Source: cloud.google.com  
+
+**Custom AI chips gaining traction among major tech firms**  
+What happened: Industry analysis reports that companies like Google, Amazon, Microsoft and Meta are increasingly designing their own AI accelerators, moving beyond off‑the‑shelf GPUs for specialized workloads.  
+Why you should care: Familiarity with the concept of custom AI silicon prepares students for future job roles in hardware‑software co‑design, and informs project decisions when choosing between commercial GPUs and bespoke accelerators.  
+Impact: Medium  
+Source: yieldWerx.com
+
+## My Action for Tomorrow
+Enroll in the free AI certification programme on the Government of India & Google portal and begin the first module.
+
+## If You Only Remember 3 Things
+- Patch IIS servers immediately to mitigate active RCE exploits.  
+- Join CATCH 2.0 for practical AI experience and potential internships.  
+- Complete the government‑backed AI certification to boost employability.

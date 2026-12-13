@@ -418,5 +418,12 @@
     "txt": "hedwig_report_2026-12-12.txt",
     "generated_at": "2026-12-12T09:45:54.341696+05:30",
     "preview": "Microsoft IIS \u201cNemesIIS\u201d (CVE\u20112026\u2011142748) exploited within hours of disclosure**"
+  },
+  {
+    "date": "2026-12-13",
+    "pdf": "hedwig_report_2026-12-13.pdf",
+    "txt": "hedwig_report_2026-12-13.txt",
+    "generated_at": "2026-12-13T08:30:52.822532+05:30",
+    "preview": "Critical Unauthenticated RCE Vulnerabilities in Microsoft IIS and ASP.NET (CVE\u20112026\u2011142748, CVE\u20112026\u2011105519)**"
   }
 ]
