@@ -1,0 +1,128 @@
+Hedwig's 9 PM Intelligence Report - Monday, 14 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**OpenAI rolls out major update to Codex, enabling real‑time computer interaction**  
+What happened: OpenAI released an update to its Codex AI coding assistant that can now click, type, navigate apps and execute tasks on a user’s computer in real time.  
+Why you should care: The feature lets students automate repetitive coding chores, test scripts, and prototype projects faster without leaving the editor, saving valuable time during lab work and assignments.  
+Impact: Medium  
+Source: Instagram (Artificial Intelligence Insider)
+
+**GitHub Externships – Paid Fellowship Programs for Indian Student Developers**  
+What happened: GitHub launched the GitHub Externships program in India, offering short‑term, paid fellowships that place students with partner companies to work on real‑world open‑source projects.  
+Why you should care: As a Diploma IT student, you can gain enterprise‑level experience, earn a stipend, and strengthen your résumé while contributing to widely used open‑source codebases.  
+Impact: Medium  
+Source: cxotoday.com
+
+**India announces $10 billion AI investment**  
+What happened: The Indian government revealed a $10 billion funding plan to accelerate artificial‑intelligence research, development and commercial deployment across the country.  
+Why you should care: The large capital injection is expected to spur new AI startups, internships and hiring drives, creating entry‑level opportunities for IT diploma graduates and expanding the ecosystem of AI tools they can learn on.  
+Impact: Medium  
+Source: Instagram – The Bharat Project.
+
+## AI
+**OpenAI rolls out major update to Codex, enabling real‑time computer interaction**  
+What happened: OpenAI released an update to its Codex AI coding assistant that can now click, type, navigate apps and execute tasks on a user’s computer in real time.  
+Why you should care: The feature lets students automate repetitive coding chores, test scripts, and prototype projects faster without leaving the editor, saving valuable time during lab work and assignments.  
+Impact: Medium  
+Source: Instagram (Artificial Intelligence Insider)
+
+**Aliyun Qoder CN AI Coding Assistant reaches VS Code 2.0 with memory‑enhanced conversations**  
+What happened: The Qoder CN series for VS Code was updated to version 2.0, adding longer conversation memory, faster partial file modifications and more concise code explanations.  
+Why you should care: Extended memory lets the assistant keep context across multiple edit sessions, helping diploma‑level students write, debug and refactor code more efficiently within the familiar VS Code environment.  
+Impact: Medium  
+Source: Aliyun Help Center (Qoder CN update log)
+
+## Developer World
+**MongoDB Database Tools 100.13.0 Released**  
+What happened: MongoDB announced version 100.13.0 of its Database Tools, adding support for MongoDB Server 8.2.0 and fixing several security vulnerabilities.  
+Why you should care: The tools (mongodump, mongorestore, mongoexport, etc.) are essential for data backup, migration, and troubleshooting in any project that uses MongoDB, a common NoSQL database in Indian IT curricula and internships.  
+Impact: Medium  
+Source: MongoDB Community Hub  
+
+**Oracle Launches Graphical Database Development Tool**  
+What happened: Oracle released a graphical development environment for Oracle databases, initially offered in early‑release form and already downloaded 76,000 times worldwide.  
+Why you should care: The visual tool simplifies schema design, query building, and debugging for Oracle DB, allowing Diploma IT students to work more efficiently with a database technology widely used in Indian enterprises.  
+Impact: Medium  
+Source: Computerwoche  
+
+## Cybersecurity
+**CERT‑In Advisory Urges Immediate Patch of July 2025 Microsoft Updates**  
+What happened: CERT‑In released an advisory warning of multiple vulnerabilities across Microsoft products and instructed users to apply the latest security patches released in July 2025.  
+Why you should care: Keeping systems patched is a fundamental cybersecurity practice; understanding the advisory process and patch management is essential for coursework and future IT roles in India.  
+Impact: Medium.  
+Source: Indian Computer Emergency Response Team (CERT‑In)
+
+## India
+**India announces $10 billion AI investment**  
+What happened: The Indian government revealed a $10 billion funding plan to accelerate artificial‑intelligence research, development and commercial deployment across the country.  
+Why you should care: The large capital injection is expected to spur new AI startups, internships and hiring drives, creating entry‑level opportunities for IT diploma graduates and expanding the ecosystem of AI tools they can learn on.  
+Impact: Medium.  
+Source: Instagram – The Bharat Project.
+
+## Learn
+**AI Cloud Fundamentals – Nebius Academy** – Worth doing  
+What happened: Nebius Academy launched a free, self‑paced 16‑hour “AI Cloud Fundamentals” course covering AI cloud concepts, infrastructure selection, theory, videos and hands‑on labs.  
+Why you should care: The syllabus aligns with cloud‑practitioner roles and DevOps tasks common in IT diploma curricula, giving you practical cloud‑AI skills and a free certificate to strengthen your résumé.  
+Impact: Medium  
+Source: Nebius Academy  
+
+**Google Cloud Free Generative AI Course 2026** – Worth doing  
+What happened: Google Cloud released a free, certificate‑eligible generative AI course for 2026, targeting students and professionals to build AI literacy and promote Google Cloud tool adoption.  
+Why you should care: Access to official Google Cloud training equips you with in‑demand Gen AI knowledge, supports project work in your diploma program, and adds a recognized credential without cost.  
+Impact: Medium  
+Source: TechGig
+
+## Opportunities
+**GitHub Externships – Paid Fellowship Programs for Indian Student Developers**  
+What happened: GitHub launched the GitHub Externships program in India, offering short‑term, paid fellowships that place students with partner companies to work on real‑world open‑source projects.  
+Why you should care: As a Diploma IT student, you can gain enterprise‑level experience, earn a stipend, and strengthen your résumé while contributing to widely used open‑source codebases.  
+Impact: Medium  
+Source: cxotoday.com  
+
+**GitHub Open Source Grants – Funding for Student‑Led Open‑Source Projects**  
+What happened: GitHub introduced the Open Source Grants program in India, providing financial support to student teams to develop and maintain open‑source software.  
+Why you should care: Securing a grant can fund project resources, cover tool subscriptions, or support community events, helping you build a portfolio that showcases practical skills to future employers.  
+Impact: Medium  
+Source: opensourceforu.com
+
+## Events Near You
+**15th Empresario Startup Summit – Ahmedabad (13–15 March 2026)**  
+What happened: A three‑day startup conference will be held at the Entrepreneurship Development Institute of India, Gujarat, featuring panels, pitch sessions and networking for entrepreneurs and tech professionals.  
+Why you should care: Attending offers a diploma‑level IT student exposure to industry trends, potential internships, and connections with startup founders and recruiters active in the Gujarat tech ecosystem.  
+Impact: Medium  
+Source: Instagram post by StartupNews.fyi
+
+## Tools Worth Trying
+**CodeStream IDE Extension Boosts Team Collaboration**  
+What happened: CodeStream, a free open‑source extension for VS Code, Visual Studio and JetBrains IDEs, integrates pull‑request handling, issue tracking (GitHub, Bitbucket, GitLab, Jira, Trello, Asana, etc.) and in‑IDE code discussions.  
+Why you should care: Enables Diploma IT students in India to collaborate on class projects and internships without leaving the editor, speeding up code reviews and reducing context‑switching.  
+Impact: Medium  
+Source: DEV Community (themeselection)
+
+## Tech Outside AI
+**Micron to Launch 36 GB HBM4 Chip for AI Data Centres**  
+What happened: Micron announced a July 2025 launch of a 36 GB HBM4 memory chip with 12 layers, targeting bandwidth‑constrained AI workloads in data centres.  
+Why you should care: Understanding emerging AI hardware trends helps IT diploma students grasp the memory requirements of modern AI accelerators, informing future project design and job readiness.  
+Impact: Low.  
+Source: GMI Insights.
+
+**FCC proposes “Cyber Trust Mark” IoT security labeling program**  
+What happened: The U.S. Federal Communications Commission announced a proposal for a Cyber Trust Mark that would label internet‑of‑things devices with information on their security features and introduce “ad‑hoc surveillance” to monitor systemic vulnerabilities.  
+Why you should care: Understanding emerging IoT security standards helps Diploma IT students grasp compliance requirements, design safer embedded systems, and prepare for industry certifications.  
+Impact: Medium  
+Source: Cybersecurity Dive  
+
+**PwC Global Semiconductor Outlook 2026‑30 predicts 27% annual market growth**  
+What happened: PwC released a forecast that global semiconductor revenue will reach $2.69 trillion by 2030, driven by a 27% annual growth rate and expanding investment in 300‑mm wafer fabrication equipment.  
+Why you should care: The rapid expansion of the semiconductor sector signals strong demand for hardware design, firmware development, and testing skills—areas relevant to IT curricula and future job opportunities.  
+Impact: Medium  
+Source: PwC
+
+## My Action for Tomorrow
+Submit an application for the GitHub Externships program to secure a paid fellowship and gain real‑world open‑source experience.
+
+## If You Only Remember 3 Things
+- OpenAI Codex can now control your computer in real time, streamlining coding tasks.  
+- GitHub Externships offer paid, industry‑aligned fellowships for Indian diploma students.  
+- The Indian government’s $10 billion AI fund will drive new AI startup opportunities and internships.

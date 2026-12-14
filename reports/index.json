@@ -425,5 +425,12 @@
     "txt": "hedwig_report_2026-12-13.txt",
     "generated_at": "2026-12-13T08:30:52.822532+05:30",
     "preview": "Critical Unauthenticated RCE Vulnerabilities in Microsoft IIS and ASP.NET (CVE\u20112026\u2011142748, CVE\u20112026\u2011105519)**"
+  },
+  {
+    "date": "2026-12-14",
+    "pdf": "hedwig_report_2026-12-14.pdf",
+    "txt": "hedwig_report_2026-12-14.txt",
+    "generated_at": "2026-12-14T08:01:20.067907+05:30",
+    "preview": "OpenAI rolls out major update to Codex, enabling real\u2011time computer interaction**"
   }
 ]
