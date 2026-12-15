@@ -1,0 +1,136 @@
+Hedwig's 9 PM Intelligence Report - Tuesday, 15 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**CERT‑In issues critical security advisory for Google Chrome desktop users**  
+What happened: India’s CERT‑In released a “critical” severity advisory on 10 December 2026 highlighting unpatched vulnerabilities in three recent Chrome desktop versions that could enable remote code execution and data theft.  
+Why you should care: Most IT diploma labs and campus Wi‑Fi portals run Chrome; an unpatched browser can compromise project files, exam credentials, and personal data. Updating Chrome immediately removes the threat.  
+Impact: Medium  
+Source: Times of India  
+
+**Google launches new Gemini agent with expanded AI capabilities**  
+What happened: Google announced the Gemini agent, an AI assistant capable of handling everyday tasks across 190+ countries, initially rolling out in the U.S., Canada, Australia, and South Korea with plans for global expansion.  
+Why you should care: Gemini provides a free, conversational AI tool that can assist with coding queries, research, and project planning—valuable resources for a Diploma IT student seeking quick, reliable help without subscription fees.  
+Impact: Medium  
+Source: blog.google  
+
+**Smart India Hackathon 2026**  
+What happened: The Ministry of Education and AICTE are hosting the nationwide Smart India Hackathon 2026, inviting students to solve real‑world problems posed by government departments and industry partners.  
+Why you should care: Participation offers exposure to government‑level projects, networking with industry mentors, and potential recruitment opportunities for diploma‑level IT students.  
+Impact: Medium  
+Source: Internshala
+
+## AI
+**Google launches new Gemini agent with expanded AI capabilities**  
+What happened: Google announced the Gemini agent, an AI assistant that can handle everyday tasks across 190+ countries, initially rolling out in the U.S., Canada, Australia, and South Korea with plans for global expansion.  
+Why you should care: The Gemini agent offers a free, conversational AI tool that can assist with coding queries, research, and project planning—resources valuable for a Diploma IT student seeking quick, reliable help without subscription fees.  
+Impact: Medium  
+Source: blog.google  
+
+**Amazon unveils 1.1 trillion‑parameter model on Bedrock**  
+What happened: Amazon released a 1.1 trillion‑parameter AI model on its Bedrock platform, featuring a 1 million‑token context window and high throughput of over 400 output tokens per second.  
+Why you should care: The model provides a powerful, scalable backend for building advanced AI applications, and students can access it via AWS free‑tier credits or university programs, enabling hands‑on experimentation with large‑scale language models.  
+Impact: Medium  
+Source: YouTube (Amazon)  
+
+## Developer World
+**FastAPI gains traction as a high‑performance Python web framework for building APIs**  
+What happened: FastAPI, built on Starlette, is highlighted as a top trending open‑source project, offering asynchronous programming, automatic data validation, and fast execution for API development.  
+Why you should care: Learning FastAPI gives you hands‑on experience with a modern, industry‑adopted framework that’s in demand for backend development and micro‑services, aligning with the curriculum of many IT diploma programs.  
+Impact: Medium  
+Source: ByteGoblin.io  
+
+**jcode – a new open‑source programming‑agent framework trending on GitHub**  
+What happened: The jcode framework, created by developer 1jehuang, has emerged as a trending project on GitHub, providing tools for building AI‑driven programming agents.  
+Why you should care: Familiarity with jcode introduces you to AI‑assisted coding workflows and emerging automation techniques, expanding your skill set beyond traditional development and preparing you for future AI‑integrated development roles.  
+Impact: Medium  
+Source: AIToolly  
+
+## Cybersecurity
+**CERT‑In issues critical security advisory for Google Chrome desktop users**  
+What happened: India’s cybersecurity agency CERT‑In released a “critical” severity advisory on 10 December 2026 detailing multiple unpatched vulnerabilities affecting three recent versions of Google Chrome for desktop. The flaws could allow remote code execution and data theft.  
+Why you should care: Most IT coursework, labs and campus Wi‑Fi portals run Chrome; unpatched browsers expose personal devices and any development work to hijacking, which can jeopardize project files and exam credentials. Updating immediately mitigates the risk.  
+Impact: Medium  
+Source: Times of India  
+
+**CERT‑In warns WhatsApp users of critical security flaws, urges immediate update**  
+What happened: On 27 November 2026 CERT‑In published a high‑severity advisory reporting several vulnerabilities in outdated WhatsApp versions that could be exploited to intercept messages and install malware. The agency recommends all users upgrade to the latest release without delay.  
+Why you should care: WhatsApp is the primary instant‑messaging tool for peer collaboration and faculty communication; compromised accounts can lead to loss of confidential project discussions, assignment leaks, and personal data exposure. Prompt updating safeguards both academic and personal communication.  
+Impact: Medium  
+Source: AP7AM  
+
+## India
+**MeitY launches Chariot‑1 indigenous AI foundation models under IndiaAI Mission**  
+What happened: The Ministry of Electronics and Information Technology unveiled Chariot‑1, a suite of locally developed AI foundation models aimed at boosting India’s AI ecosystem.  
+Why you should care: Access to these models can provide a free, domestically supported alternative for projects, research, and coursework, helping you build AI skills without relying on foreign platforms.  
+Impact: Medium  
+Source: tele.net.in  
+
+**MeitY prepares final AI regulation papers, to be released soon**  
+What happened: The MeitY secretary announced that draft regulations governing AI use and ethics are in the final stages and will be published shortly.  
+Why you should care: Understanding forthcoming compliance requirements will be essential for any AI‑related development or internship, ensuring your projects align with national standards and avoid future legal issues.  
+Impact: Medium  
+Source: economictimes.indiatimes.com  
+
+## Learn
+**Harvard’s CS50 – Introduction to Computer Science (Free on edX)**  
+What happened: Harvard’s flagship CS50 course is offered for free on edX, covering fundamentals of programming, algorithms, and web development, with an optional free certificate upon meeting assessment criteria.  
+Why you should care: Provides a structured, college‑level foundation in core CS concepts essential for any IT diploma curriculum, and the certificate can strengthen a résumé for internships in India.  
+Impact: Medium  
+Source: excendra.com  
+
+**freeCodeCamp – Free Certifications in Web Development, Data Visualization, and JavaScript Algorithms (Free)**  
+What happened: freeCodeCamp offers self‑paced, project‑based certifications across multiple web‑development tracks, all at no cost and recognized by many employers.  
+Why you should care: Completes hands‑on coding projects that align with typical diploma assignments, helping you build a portfolio and earn verifiable credentials for job applications.  
+Impact: Medium  
+Source: excendra.com  
+
+## Opportunities
+**Smart India Hackathon 2026**  
+What happened: The Ministry of Education and AICTE are hosting the nationwide Smart India Hackathon 2026, inviting students to solve real‑world problems posed by government departments and industry partners.  
+Why you should care: Participation provides exposure to government‑level projects, networking with industry mentors, and potential recruitment opportunities for diploma‑level IT students.  
+Impact: Medium  
+Source: Internshala  
+
+**Tata Technologies InnoVent Hackathon 2026**  
+What happened: Tata Technologies launched the InnoVent Hackathon 2026, offering cash prizes up to ₹3 lakh and paid internship slots for winning teams tackling technology‑driven challenges.  
+Why you should care: Winning can secure a paid internship at a leading Indian tech firm, adding practical experience and a strong resume point for a diploma IT graduate.  
+Impact: Medium  
+Source: CollegeMentor  
+
+## Events Near You
+No in‑person tech events found for Gandhinagar, Ahmedabad, or GIFT City with a specific date.
+
+## Tools Worth Trying
+**Claude Code Now Free – AI‑Powered Coding Assistant**  
+What happened: Anthropic has made its Claude Code model free to use, removing previous paywalls and offering unlimited access via the Claude API and web interface.  
+Why you should care: As a Diploma IT student, you can leverage Claude Code for instant code generation, debugging assistance, and learning new programming concepts without incurring costs, accelerating project work and exam preparation.  
+Impact: Medium  
+Source: The Tech Girl YouTube.  
+
+## Tech Outside AI
+**Ambarella and Sigma Connectivity Announce Strategic Collaboration to Accelerate Edge AI Product Development**  
+What happened: Ambarella partnered with Sigma Connectivity to combine Ambarella’s low‑power edge AI silicon and Cooper™ Developer Platform with Sigma’s design, engineering, validation and industrialization services, aiming to speed up the creation of computer‑vision and edge‑AI devices.  
+Why you should care: The partnership offers a ready‑to‑use hardware platform that Diploma IT students can explore for projects in IoT, robotics, or smart‑camera systems, providing access to reference designs and development kits without building silicon from scratch.  
+Impact: Medium  
+Source: Ambarella Inc. news release  
+
+**Amazon Unveils Trainium3SR AI Inference Chip and New Graviton5 Instances**  
+What happened: Amazon announced the Trainium3SR chip—a SRAM‑based AI inference processor designed for higher speed and lower power—and introduced six new Graviton5 CPU instances along with Nitro v7 enhancements for its cloud services.  
+Why you should care: Students can experiment with cutting‑edge AI inference workloads on AWS using the new Trainium‑based instances, gaining hands‑on experience with cloud‑native hardware acceleration that aligns with industry trends.  
+Impact: Medium  
+Source: Amazon Web Services news article  
+
+**Nvidia, OpenAI, Microsoft Form AI Agent Interoperability Consortium**  
+What happened: Nvidia, Microsoft and OpenAI announced a partnership to create standards that allow different AI agents to share data and work together on multi‑step tasks.  
+Why you should care: Understanding emerging AI interoperability standards can guide project work and help you choose compatible tools for assignments or internships in India’s growing AI sector.  
+Impact: Medium.  
+Source: Yahoo Finance (Reuters).
+
+## My Action for Tomorrow
+Update Google Chrome on all personal and lab machines to the latest version and verify the update completed successfully.
+
+## If You Only Remember 3 Things
+- Apply the Chrome security patch immediately to avoid remote code execution risks.  
+- Use Google’s free Gemini agent for coding assistance and project research.  
+- Register for the Smart India Hackathon 2026 to gain practical experience and industry exposure.

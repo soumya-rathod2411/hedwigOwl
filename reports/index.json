@@ -432,5 +432,12 @@
     "txt": "hedwig_report_2026-12-14.txt",
     "generated_at": "2026-12-14T08:01:20.067907+05:30",
     "preview": "OpenAI rolls out major update to Codex, enabling real\u2011time computer interaction**"
+  },
+  {
+    "date": "2026-12-15",
+    "pdf": "hedwig_report_2026-12-15.pdf",
+    "txt": "hedwig_report_2026-12-15.txt",
+    "generated_at": "2026-12-15T14:13:49.243162+05:30",
+    "preview": "CERT\u2011In issues critical security advisory for Google Chrome desktop users**"
   }
 ]
