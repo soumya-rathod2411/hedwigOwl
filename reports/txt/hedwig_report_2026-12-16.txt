@@ -1,0 +1,139 @@
+Hedwig's 9 PM Intelligence Report - Wednesday, 16 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance**  
+What happened: Microsoft reported active exploitation of two critical flaws – CVE‑2026‑142748 in ASP.NET on .NET Framework and CVE‑2026‑105519 in Internet Information Services (IIS) – and published mitigation steps through Microsoft Defender.  
+Why you should care: Understanding these vulnerabilities and the recommended defenses is essential for any IT diploma student working with .NET web applications or Windows server environments, especially for coursework, lab projects, or entry‑level support roles in India.  
+Impact: Critical  
+Source: Microsoft Security Blog  
+
+**Gemini Live launches free agentic AI upgrade in India**  
+What happened: Google’s Gemini Live AI service introduced a free “agentic” upgrade for Indian users, enabling autonomous task execution and goal‑driven interactions.  
+Why you should care: The upgrade provides Diploma IT students with a powerful, no‑cost AI assistant for coding help, project automation, and learning reinforcement, directly accessible on Android and web platforms.  
+Impact: Medium  
+Source: Daily AI Tools YouTube  
+
+**StoxraHack 2026 — India’s Student FinTech & AI Trading Hackathon**  
+What happened: A nationwide online hackathon focusing on FinTech, AI, and trading technologies, offering a prize pool of over ₹3.15 lakh and internship opportunities with industry partners.  
+Why you should care: Provides a practical platform to apply programming and data‑analysis skills, enhance your résumé, and secure a paid internship—valuable for a Diploma IT student seeking real‑world experience.  
+Impact: Medium  
+Source: startupgrantsindia.com
+
+## AI
+**Google Research unveils “Co‑Scientist” agentic tool for accelerated scientific discovery**  
+What happened: Google Research announced an agentic AI system called Co‑Scientist, designed to automate hypothesis generation and experimental verification, compressing years of research into weeks.  
+Why you should care: The tool can assist IT students in rapid prototyping, data analysis, and research projects, offering a free‑to‑use platform that integrates with common development environments.  
+Impact: Medium  
+Source: research.google  
+
+**Gemini Live launches free agentic AI upgrade in India**  
+What happened: Google’s Gemini Live AI service introduced a free “agentic” upgrade for Indian users, enabling autonomous task execution and goal‑driven interactions.  
+Why you should care: The upgrade provides Diploma IT students with a powerful, no‑cost AI assistant for coding help, project automation, and learning reinforcement, directly accessible on Android and web platforms.  
+Impact: Medium  
+Source: Daily AI Tools YouTube  
+
+## Developer World
+**jcode: New Programming Agent Framework Hits GitHub Trending**  
+What happened: An open‑source framework called jcode, created by developer 1jehuang, has risen to the GitHub Trending list as a tool for building AI‑driven programming agents.  
+Why you should care: The framework simplifies integration of large language models into coding assistants, letting Diploma‑level IT students experiment with AI‑augmented development without building infrastructure from scratch.  
+Impact: Medium  
+Source: AIToolly  
+
+**Database Workbench 5 Released as Multi‑DBMS Development Tool**  
+What happened: Firebird News announced the launch of Database Workbench 5, the latest major version of a cross‑platform IDE that supports MySQL, MariaDB, PostgreSQL, Firebird, InterBase and SQLite.  
+Why you should care: The updated UI and enhanced schema‑design, query‑building and debugging features provide a unified environment for the database projects common in IT diploma curricula and internship tasks.  
+Impact: Medium  
+Source: Firebird News  
+
+## Cybersecurity
+**Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance**  
+What happened: Microsoft reported active exploitation of two critical flaws – CVE‑2026‑142748 in ASP.NET on .NET Framework and CVE‑2026‑105519 in Internet Information Services (IIS) – and published mitigation steps through Microsoft Defender.  
+Why you should care: Understanding these vulnerabilities and the recommended defenses is essential for any IT diploma student working with .NET web applications or Windows server environments, especially for coursework, lab projects, or entry‑level support roles in India.  
+Impact: Medium  
+Source: Microsoft Security Blog  
+
+## India
+**India’s Digital Personal Data Protection Act (DPDPA) – New Compliance Requirements for Tech Partners**  
+What happened: Recent articles detail how the DDPPA obliges banks, NBFCs, and payment firms to ensure their fintech and technology partners comply with strict data handling rules, including consent for legacy data use and mandated data retention practices.  
+Why you should care: As an IT diploma student, understanding these regulations is essential for developing compliant software solutions and preparing for roles in fintech, banking IT, or any data‑focused projects in India.  
+Impact: Medium.  
+
+**India Tightens Scrutiny on Foreign Satellite Operators as Jio Expands Space Ambitions**  
+What happened: The Indian government is increasing regulatory oversight of foreign satellite services, citing national security and data sovereignty concerns, while domestic player Jio advances its own satellite initiatives.  
+Why you should care: Knowledge of emerging satellite and space‑tech policies is valuable for IT students interested in telecommunications, IoT, or cloud infrastructure, highlighting future career and project opportunities in India’s growing space sector.  
+Impact: Medium.  
+Source: RCR Wireless News; Law.asia  
+
+## Learn
+**Google launches free AI and Cloud courses with certificates for 2026**  
+What happened: Google’s Skills platform now offers over 3,000 free AI, machine‑learning and Google Cloud courses, each with a badge or certificate on completion.  
+Why you should care: The diploma curriculum often lacks hands‑on AI/Cloud labs; earning Google‑verified credentials can boost your resume and meet industry expectations for practical AI skills.  
+Impact: Medium  
+Source: TechGig  
+
+**Tata Group releases a 15‑day free AI Prompt‑Engineering course (2026)**  
+What happened: Tata’s new online program teaches prompt‑engineering techniques for large language models, delivers a certificate after 15 days of self‑paced study, and is open to all diploma engineering students.  
+Why you should care: Prompt‑engineering is a rapidly growing skill for AI‑driven product development; the short, free certification adds a concrete achievement to your portfolio without cost.  
+Impact: Medium  
+Source: YouTube – Career Sunil  
+
+## Opportunities
+**StoxraHack 2026 — India’s Student FinTech & AI Trading Hackathon**  
+What happened: A nationwide online hackathon focusing on FinTech, AI, and trading technologies, offering a prize pool of over ₹3.15 lakh and internship opportunities with industry partners.  
+Why you should care: Provides a practical platform to apply programming and data‑analysis skills, enhance your résumé, and secure a paid internship—valuable for a Diploma IT student seeking real‑world experience.  
+Impact: Medium  
+Source: startupgrantsindia.com  
+
+**Digital India Fellowship – Ministry of Electronics & IT (MeitY)**  
+What happened: The flagship fellowship places tech‑savvy students in government projects such as UPI, DigiLocker, and AI‑driven governance tools, offering a monthly stipend and hands‑on experience with large‑scale public digital infrastructure.  
+Why you should care: Direct exposure to national‑level tech initiatives builds industry‑relevant experience, networking with senior engineers, and a strong credential for future employment in the Indian IT sector.  
+Impact: Medium  
+Source: studenttechprojects.in  
+
+## Events Near You
+**Learn AI with Global Developers Community – Build with AI in GIFT CITY**  
+What happened: AICamp, in collaboration with Google for Developers, GDG Gandhinagar and SmartSense, is hosting a one‑day event in GIFT CITY featuring tech talks on AI, GenAI, LLMs and agents, plus hands‑on code labs and workshops.  
+Why you should care: The session offers practical exposure to current AI tools and platforms directly relevant to IT coursework and future projects, and provides networking with industry practitioners in Gujarat.  
+Impact: Medium.  
+Source: AICamp.ai  
+
+## Tools Worth Trying
+**GitHub Copilot Free Tier Launches for VS Code and JetBrains**  
+What happened: GitHub released a free tier of its AI coding assistant, Copilot, offering a monthly allowance of code completions and chat messages at no cost, with limited agentic edit capabilities.  
+Why you should care: As a Diploma IT student in India, you can integrate Copilot into VS Code or JetBrains IDEs to accelerate coding practice and project work without any subscription fee.  
+Impact: Medium  
+Source: klymentiev.com  
+
+## Tech Outside AI
+**Hygon launches DCU 4G AI accelerator to rival Nvidia GPUs**  
+What happened: Chinese chipmaker Hygon announced its new DCU 4G AI accelerator, aiming to provide a domestic alternative to Nvidia’s GPUs amid US export restrictions.  
+Why you should care: Understanding emerging local AI hardware helps you stay informed about potential platforms for future projects and job opportunities in India’s growing AI ecosystem.  
+Impact: Medium  
+Source: SCMP  
+
+**Huawei’s Ascend 950DT accelerator used by DeepSeek for AI training**  
+What happened: DeepSeek trained its latest V4.1 Flash model on Huawei’s Ascend 950DT accelerator, reporting a 3.57× speed‑up over its previous version.  
+Why you should care: The Ascend 950DT showcases high‑bandwidth memory and FP4 compute that could become relevant for cost‑effective AI workloads, valuable knowledge for hardware‑focused IT studies.  
+Impact: Medium  
+Source: Tom’s Hardware  
+
+**AWS Quick: One AI workspace for work, starting on your PC**  
+What happened: AWS announced a new AI‑enabled workspace that runs on personal computers, featuring hybrid inference for better token efficiency, a proactive assistant, voice mode and integration with HP hardware.  
+Why you should care: The tool lets IT diploma students experiment with enterprise‑grade generative AI locally, practice building AI‑augmented applications, and understand cost‑effective deployment models without needing cloud credits.  
+Impact: Medium  
+Source: AWS (aboutamazon.com)  
+
+**Anthropic releases joint statement on transition to post‑quantum cryptography**  
+What happened: Anthropic, together with industry partners, published a statement outlining commitments to adopt post‑quantum cryptographic standards and to support related research.  
+Why you should care: Understanding post‑quantum security is becoming essential for software development curricula; the statement provides a credible source of current industry direction and potential project topics for coursework or internships.  
+Impact: Medium  
+Source: Anthropic
+
+## My Action for Tomorrow
+Register for the StoxraHack 2026 hackathon and begin preparing a FinTech‑oriented AI project prototype.
+
+## If You Only Remember 3 Things
+- Patch ASP.NET and IIS immediately; follow Microsoft’s mitigation guidance.  
+- Activate Gemini Live’s free agentic upgrade for AI‑assisted coding and project work.  
+- Join StoxraHack 2026 to gain hands‑on FinTech/AI experience and compete for internships.

@@ -439,5 +439,12 @@
     "txt": "hedwig_report_2026-12-15.txt",
     "generated_at": "2026-12-15T14:13:49.243162+05:30",
     "preview": "CERT\u2011In issues critical security advisory for Google Chrome desktop users**"
+  },
+  {
+    "date": "2026-12-16",
+    "pdf": "hedwig_report_2026-12-16.pdf",
+    "txt": "hedwig_report_2026-12-16.txt",
+    "generated_at": "2026-12-16T10:35:22.299000+05:30",
+    "preview": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance**"
   }
 ]
