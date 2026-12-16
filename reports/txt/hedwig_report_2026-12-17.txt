@@ -1,0 +1,68 @@
+Hedwig's 9 PM Intelligence Report - Thursday, 17 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Microsoft unveils new Copilot platform integrating chat, code, autonomous agents and Cowork**  
+What happened: Microsoft announced a unified Copilot experience that combines conversational AI, code generation, autonomous agents and collaborative Cowork tools for developers and partners.  
+Why you should care: The platform offers a single entry point for AI‑assisted development, potentially reducing tool‑switching time and improving productivity for Diploma IT students working on projects or internships.  
+Impact: Medium.  
+Source: YouTube (Frontier Transformation: AI Business Solutions Partner Opportunity)
+
+**Visa launches Intelligent Commerce suite for AI agents**  
+What happened: Visa introduced its Intelligent Commerce (VIC) portfolio, enabling AI agents, merchants and developers to process secure transactions through APIs and AI‑driven tools.  
+Why you should care: Understanding VIC APIs can give students practical exposure to fintech integration, a growing employment sector in India.  
+Impact: Medium.  
+Source: Visa (Intelligent Commerce)
+
+**India’s DPDP Act Rule 4 Takes Effect, Raising Demand for Consent‑Management Solutions**  
+What happened: On 13 November 2026 Rule 4 of the Data Protection and Digital Privacy Act became enforceable, requiring organisations to implement robust consent‑management systems for personal data collection, sharing and processing.  
+Why you should care: Compliance requirements create immediate demand for developers skilled in consent‑management implementation, opening short‑term freelance or internship opportunities.  
+Impact: Medium.  
+Source: LinkedIn post by Arya Tripathy.
+
+## AI
+Microsoft unveils new Copilot platform integrating chat, code, autonomous agents and Cowork – Microsoft announced a unified Copilot experience that combines conversational AI, code generation, autonomous agents and collaborative Cowork tools for developers and partners. Impact: Medium. Source: YouTube (Frontier Transformation: AI Business Solutions Partner Opportunity)
+
+Visa launches Intelligent Commerce suite for AI agents – Visa introduced its Intelligent Commerce (VIC) portfolio, enabling AI agents, merchants and developers to process secure transactions through APIs and AI‑driven tools. Impact: Medium. Source: Visa (Intelligent Commerce)
+
+## Developer World
+Microsoft releases Visual Studio 2005 Team Edition for Database Professionals – Microsoft launched Visual Studio 2005 Team Edition for Database Professionals, a role‑based IDE extension aimed at improving collaboration between database developers, administrators, and application development teams. Impact: Medium. Source: Computerworld
+
+MongoDB Database Tools 100.9.0 now supports Server 7.0 – MongoDB released version 100.9.0 of its Database Tools, adding compatibility with MongoDB Server 7.0 and updating the build to Go 1.20.10. Impact: Medium. Source: MongoDB Community Hub
+
+## Cybersecurity
+Top Cybersecurity Trends of 2025 – GTT published a report outlining key 2025 trends, highlighting human error and phishing as leading causes of data breaches, with attacks often succeeding in under a minute after a malicious click. Impact: Medium. Source: GTT
+
+AI‑Enabled Attacks Compromise US Government Websites – CNN reported that Chinese‑speaking hackers used an AI tool to breach over 80 US government sites within hours, demonstrating the accelerating speed and sophistication of AI‑assisted cyber attacks. Impact: Medium. Source: CNN
+
+## India
+India’s DPDP Act Rule 4 Takes Effect, Raising Demand for Consent‑Management Solutions – On 13 November 2026 Rule 4 of the Data Protection and Digital Privacy Act (DPDP) became enforceable, mandating that organisations implement robust consent‑management systems for personal data collection, sharing and processing. Impact: Medium. Source: LinkedIn post by Arya Tripathy.
+
+## Learn
+Microsoft launches free certification courses on Generative AI and Azure Cloud – Microsoft announced free certification programs covering Generative AI concepts, prompt engineering, and Azure cloud services, available online with official credentials upon completion. Impact: Medium. Source: ByteGoblin.io
+
+## Opportunities
+Google Generation Scholarship – Asia Pacific (2026‑27) – Google announced its Generation Scholarship for the 2026‑27 academic year, targeting women in computer science and related technical fields across the Asia‑Pacific region, including India. The award provides tuition assistance and a cash stipend. Impact: Medium. Source: FindMyCollege
+
+IISc Bangalore Fellowship for International Research Students – The Indian Institute of Science (IISc) Bangalore opened its fellowship program for foreign‑national PhD and M.Tech (Research) candidates, covering tuition, hostel, mess and living expenses, with a start date in August and no application fee. Impact: Low. Source: Global Admissions
+
+## Events Near You
+Ahmedabad Startup Meetup – 22 Oct 2026 – Local meetup for entrepreneurs and tech enthusiasts in Ahmedabad, featuring networking sessions and short talks on startup trends. Registration details not specified. Impact: Low. Source: Jamao
+
+Startup Conclave 2026 – 10‑11 Dec 2026, Mahatma Mandir, Gandhinagar – Two‑day business conference focused on “From Innovation to Investment Market Access and Global Scale,” with panels, pitch sessions, and B2B registration. Impact: Low. Source: Ahmedabad2Go
+
+## Tools Worth Trying
+CodiumAI VS Code Extension – CodiumAI released an AI‑powered extension for Visual Studio Code that generates function code from natural‑language prompts, supporting Python, JavaScript, TypeScript, Java, Go and more. Impact: Medium. Source: freecodecamp.org
+
+Error Lens VS Code Extension – The Error Lens extension enhances VS Code by highlighting syntax and runtime errors directly in the code editor, making problems immediately visible. Impact: Medium. Source: freecodecamp.org
+
+## Tech Outside AI
+No relevant items.
+
+## My Action for Tomorrow
+Register for Microsoft’s free Generative AI and Azure Cloud certification program to gain credentials relevant to the new Copilot platform and AI‑driven fintech tools.
+
+## If You Only Remember 3 Things
+- Microsoft’s new Copilot platform consolidates AI development tools, streamlining project workflows.  
+- Visa’s Intelligent Commerce suite offers API‑based fintech integration opportunities for students.  
+- DPDP Act Rule 4 now mandates consent‑management, driving demand for compliant data‑handling solutions.
