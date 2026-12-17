@@ -18,6 +18,7 @@ import sys
 import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
+import hedwig_db  # saves each finished report to Supabase (does nothing if not configured)
 from openai import OpenAI
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import inch
@@ -588,6 +589,13 @@ try:
         pass
     print(f"Raw data archived to: {archive_filename}")
     print(f"{filename} reset for the next collection cycle.")
+
+    # Also keep a copy in Supabase (PDF + raw data + report text). This never
+    # raises -- if Supabase is unreachable the report is still safe in the repo.
+    hedwig_db.save_report(
+        today, new_entry["generated_at"], pdf_filename,
+        report_text, new_entry["preview"], archive_filename
+    )
 
 except Exception as e:
     print(f"Failed to finalize report: {e}")
