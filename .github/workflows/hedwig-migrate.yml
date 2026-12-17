@@ -1,0 +1,34 @@
+name: Hedwig Migrate (one-time)
+
+# ONE-TIME helper: copies every existing report (PDF, text, raw JSON) from this
+# repo into Supabase. Manual button only -- it never runs on a schedule.
+# Safe to press again: it overwrites instead of duplicating.
+# Once the migration has succeeded you can delete this file.
+on:
+  workflow_dispatch:
+
+# This job only READS the repo; it needs no write access to it.
+permissions:
+  contents: read
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests==2.32.3
+
+      - name: Copy reports to Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: python migrate_to_supabase.py
