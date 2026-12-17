@@ -2,67 +2,121 @@ Hedwig's 9 PM Intelligence Report - Thursday, 17 December 2026
 ============================================================
 
 ## 3 Things I Absolutely Should Know Today
-**Microsoft unveils new Copilot platform integrating chat, code, autonomous agents and Cowork**  
-What happened: Microsoft announced a unified Copilot experience that combines conversational AI, code generation, autonomous agents and collaborative Cowork tools for developers and partners.  
-Why you should care: The platform offers a single entry point for AI‑assisted development, potentially reducing tool‑switching time and improving productivity for Diploma IT students working on projects or internships.  
-Impact: Medium.  
-Source: YouTube (Frontier Transformation: AI Business Solutions Partner Opportunity)
+**OpenAI Launches Codex for ChatGPT Mobile Users**  
+What happened: OpenAI released a preview of its Codex AI coding assistant for ChatGPT on Android and iPhone, enabling code writing, editing, and execution directly from mobile devices.  
+Why you should care: Allows Diploma IT students to practice coding, debug snippets, and experiment with new languages while commuting or without a laptop, increasing study flexibility.  
+Impact: Medium  
+Source: Techno Developers Group (Facebook)
 
-**Visa launches Intelligent Commerce suite for AI agents**  
-What happened: Visa introduced its Intelligent Commerce (VIC) portfolio, enabling AI agents, merchants and developers to process secure transactions through APIs and AI‑driven tools.  
-Why you should care: Understanding VIC APIs can give students practical exposure to fintech integration, a growing employment sector in India.  
-Impact: Medium.  
-Source: Visa (Intelligent Commerce)
+**Google Summer of Code 2024 opens applications for student developers**  
+What happened: Google Summer of Code is accepting applications for its paid summer internship program that places students with open‑source organizations worldwide.  
+Why you should care: Participation provides hands‑on experience with real‑world codebases, mentorship from industry professionals, and a stipend that enhances a diploma student’s résumé and employability.  
+Impact: Medium  
+Source: Times of India
 
-**India’s DPDP Act Rule 4 Takes Effect, Raising Demand for Consent‑Management Solutions**  
-What happened: On 13 November 2026 Rule 4 of the Data Protection and Digital Privacy Act became enforceable, requiring organisations to implement robust consent‑management systems for personal data collection, sharing and processing.  
-Why you should care: Compliance requirements create immediate demand for developers skilled in consent‑management implementation, opening short‑term freelance or internship opportunities.  
-Impact: Medium.  
-Source: LinkedIn post by Arya Tripathy.
+**CERT‑In Publishes Advisory on Multiple Microsoft Product Vulnerabilities**  
+What happened: India’s Computer Emergency Response Team released an advisory detailing several security flaws across Microsoft software and urged immediate patching.  
+Why you should care: Unpatched Microsoft tools commonly used in coursework can expose personal devices and lab environments to attacks, risking loss of learning data and future job prospects.  
+Impact: Medium  
+Source: CERT-In (Facebook post)
 
 ## AI
-Microsoft unveils new Copilot platform integrating chat, code, autonomous agents and Cowork – Microsoft announced a unified Copilot experience that combines conversational AI, code generation, autonomous agents and collaborative Cowork tools for developers and partners. Impact: Medium. Source: YouTube (Frontier Transformation: AI Business Solutions Partner Opportunity)
+**OpenAI Launches Codex for ChatGPT Mobile Users**  
+What happened: OpenAI released a preview of its Codex AI coding assistant for ChatGPT on Android and iPhone, letting users write, edit, and run code directly from their phones, with features like multi‑task handling and project start‑up.  
+Why you should care: As a Diploma IT student, you can practice coding on the go—review assignments, debug snippets, and experiment with new languages without needing a laptop, useful for commuting or limited PC access.  
+Impact: Medium  
+Source: Techno Developers Group (Facebook)  
 
-Visa launches Intelligent Commerce suite for AI agents – Visa introduced its Intelligent Commerce (VIC) portfolio, enabling AI agents, merchants and developers to process secure transactions through APIs and AI‑driven tools. Impact: Medium. Source: Visa (Intelligent Commerce)
+**Google Adds New Features to Gemini Code Assist**  
+What happened: Google upgraded Gemini Code Assist with the Gemini 2.5 Pro model, improving code suggestion relevance, context awareness, and adding personalization options for code transformation tasks.  
+Why you should care: The enhanced assistant can help you generate accurate code snippets, understand project context, and accelerate learning of programming concepts, complementing classroom labs and project work.  
+Impact: Medium  
+Source: Gadgets360  
 
 ## Developer World
-Microsoft releases Visual Studio 2005 Team Edition for Database Professionals – Microsoft launched Visual Studio 2005 Team Edition for Database Professionals, a role‑based IDE extension aimed at improving collaboration between database developers, administrators, and application development teams. Impact: Medium. Source: Computerworld
+**Simplifying API Service Deployments with the Code Deployment Tool in IBM API Connect**  
+What happened: IBM released a Code Deployment Tool that pulls API service code directly from GitHub, removing manual packaging and aligning deployments with source‑control workflows.  
+Why you should care: The tool integrates with CI/CD pipelines and supports multi‑developer collaboration, matching the practices taught in most IT diploma programs and preparing you for enterprise API projects.  
+Impact: Medium  
+Source: IBM Community  
 
-MongoDB Database Tools 100.9.0 now supports Server 7.0 – MongoDB released version 100.9.0 of its Database Tools, adding compatibility with MongoDB Server 7.0 and updating the build to Go 1.20.10. Impact: Medium. Source: MongoDB Community Hub
+**Automate API Management Configuration Deployments with APIOps CLI (Azure)**  
+What happened: Microsoft published guidance and a CLI for APIOps, applying GitOps principles to Azure API Management to extract, review, and promote API configurations via a Git‑based workflow.  
+Why you should care: Learning APIOps equips you with skills in modern DevOps automation for APIs, useful for internships and entry‑level roles that require managing API lifecycles on Azure.  
+Impact: Medium  
+Source: Microsoft Learn  
 
 ## Cybersecurity
-Top Cybersecurity Trends of 2025 – GTT published a report outlining key 2025 trends, highlighting human error and phishing as leading causes of data breaches, with attacks often succeeding in under a minute after a malicious click. Impact: Medium. Source: GTT
+**CERT-In Publishes Advisory on Multiple Microsoft Product Vulnerabilities**  
+What happened: India’s Computer Emergency Response Team (CERT-In) released an advisory detailing several security flaws across Microsoft software, urging immediate patching and mitigation.  
+Why you should care: Diploma IT students often use Microsoft tools for coursework and projects; unpatched vulnerabilities can expose personal devices and lab environments to attacks, compromising learning data and future employment credentials.  
+Impact: Medium  
+Source: CERT-In (Facebook post)  
 
-AI‑Enabled Attacks Compromise US Government Websites – CNN reported that Chinese‑speaking hackers used an AI tool to breach over 80 US government sites within hours, demonstrating the accelerating speed and sophistication of AI‑assisted cyber attacks. Impact: Medium. Source: CNN
+**NSA Recommends Immediate Shift to Post‑Quantum Cryptography**  
+What happened: The U.S. National Security Agency issued a directive for organizations to begin transitioning to post‑quantum cryptographic algorithms to safeguard data against future quantum attacks.  
+Why you should care: Understanding post‑quantum cryptography is becoming essential for modern cybersecurity curricula and can give Indian IT students a competitive edge in emerging security roles.  
+Impact: Medium  
+Source: NSA (Press Release)  
 
 ## India
-India’s DPDP Act Rule 4 Takes Effect, Raising Demand for Consent‑Management Solutions – On 13 November 2026 Rule 4 of the Data Protection and Digital Privacy Act (DPDP) became enforceable, mandating that organisations implement robust consent‑management systems for personal data collection, sharing and processing. Impact: Medium. Source: LinkedIn post by Arya Tripathy.
+**India‑Finland Joint Innovation Call 2026 Launched**  
+What happened: The Technology Development Board announced a joint innovation call with Finland’s Business Finland, under a DST‑Business Finland agreement, to fund collaborative technology projects.  
+Why you should care: Offers Indian IT students and early‑stage innovators a chance to access international funding and mentorship for AI, IoT, or software development projects, enhancing resumes and research exposure.  
+Impact: Medium.  
+Source: Technology Development Board  
+
+**UK‑India AI Student Collaboration Scheme Announced**  
+What happened: British AI innovators and Indian tech firms launched a joint scheme to place UK and Indian students on collaborative AI projects, coinciding with the UK AI Minister’s visit to India.  
+Why you should care: Provides diploma‑level IT students opportunities to work on real‑world AI applications, gain cross‑border experience, and build industry‑relevant skills.  
+Impact: Medium.  
+Source: UK Government News  
 
 ## Learn
-Microsoft launches free certification courses on Generative AI and Azure Cloud – Microsoft announced free certification programs covering Generative AI concepts, prompt engineering, and Azure cloud services, available online with official credentials upon completion. Impact: Medium. Source: ByteGoblin.io
+**Harvard CS50 – Introduction to Computer Science (Free on YouTube via freeCodeCamp)** – Worth doing  
+What happened: The full Harvard CS50 curriculum, covering fundamentals like C, Python, web development, and algorithms, is available for free on the freeCodeCamp YouTube channel.  
+Why you should care: Provides a comprehensive, university‑level foundation that matches a formal CS degree, ideal for a Diploma IT student who needs solid theory and practical projects without tuition fees.  
+Impact: Medium  
+
+**Stanford “Code in Place” – Free Python Programming Certification (Free on YouTube)** – Worth doing  
+What happened: Stanford University launched the “Code in Place” Python certification course, offering beginner‑to‑intermediate Python instruction, exercises, and a certificate, all delivered through free YouTube videos.  
+Why you should care: Python is a core language for web, data science, and automation; gaining a recognized certificate from Stanford enhances your resume and prepares you for entry‑level developer roles.  
+Impact: Medium  
 
 ## Opportunities
-Google Generation Scholarship – Asia Pacific (2026‑27) – Google announced its Generation Scholarship for the 2026‑27 academic year, targeting women in computer science and related technical fields across the Asia‑Pacific region, including India. The award provides tuition assistance and a cash stipend. Impact: Medium. Source: FindMyCollege
-
-IISc Bangalore Fellowship for International Research Students – The Indian Institute of Science (IISc) Bangalore opened its fellowship program for foreign‑national PhD and M.Tech (Research) candidates, covering tuition, hostel, mess and living expenses, with a start date in August and no application fee. Impact: Low. Source: Global Admissions
+**Google Summer of Code 2024 opens applications for student developers**  
+What happened: Google Summer of Code (GSoC) is inviting applications for its annual program that places students with open‑source organizations for a paid summer internship. Over 6,000 students worldwide, including many from India, have participated since 2005.  
+Why you should care: As a Diploma IT student, a GSoC placement provides hands‑on experience with real‑world codebases, mentorship from industry professionals, and a stipend that can support your studies. Successful participation looks strong on a résumé and can lead to future job or freelance opportunities.  
+Impact: Medium  
+Source: Times of India  
 
 ## Events Near You
-Ahmedabad Startup Meetup – 22 Oct 2026 – Local meetup for entrepreneurs and tech enthusiasts in Ahmedabad, featuring networking sessions and short talks on startup trends. Registration details not specified. Impact: Low. Source: Jamao
-
-Startup Conclave 2026 – 10‑11 Dec 2026, Mahatma Mandir, Gandhinagar – Two‑day business conference focused on “From Innovation to Investment Market Access and Global Scale,” with panels, pitch sessions, and B2B registration. Impact: Low. Source: Ahmedabad2Go
+No in‑person tech events were found for Gandhinagar, Ahmedabad, or GIFT City, Gujarat at this time.
 
 ## Tools Worth Trying
-CodiumAI VS Code Extension – CodiumAI released an AI‑powered extension for Visual Studio Code that generates function code from natural‑language prompts, supporting Python, JavaScript, TypeScript, Java, Go and more. Impact: Medium. Source: freecodecamp.org
+**Free SDK Hub by liblab simplifies API integration**  
+What happened: liblab launched “liblab hub,” a platform offering free, ready‑to‑use SDKs for many popular APIs, allowing developers to add third‑party services with minimal code.  
+Why you should care: As a Diploma IT student building projects or prototypes, you can cut integration time and focus on core functionality, saving hours of learning API specifics.  
+Impact: Medium  
+Source: thenewstack.io  
 
-Error Lens VS Code Extension – The Error Lens extension enhances VS Code by highlighting syntax and runtime errors directly in the code editor, making problems immediately visible. Impact: Medium. Source: freecodecamp.org
+**Graph8 Revenue Infrastructure API and MCP SDK now available**  
+What happened: Graph8 released a developer platform that includes an API key generation portal, a Managed Cloud Platform (MCP) server, and SDKs for rapid access to revenue‑related services. Sign‑up requires only a Google or Microsoft account, no credit card.  
+Why you should care: The free test keys let you experiment with real‑world revenue APIs (e.g., payments, subscriptions) directly from your code, useful for capstone projects or internships requiring backend integration.  
+Impact: Medium  
+Source: graph8.com  
 
 ## Tech Outside AI
-No relevant items.
+**Arm Enters AI Chip Manufacturing With $15 B Revenue Target**  
+What happened: Arm announced its first direct AI chip production, targeting $15 billion in revenue by 2031 and citing early customers like Meta, OpenAI and SAP.  
+Why you should care: Understanding Arm’s shift to manufacturing informs hardware design choices and future job opportunities in AI chip development, a growing field for Indian IT graduates.  
+Impact: Medium.  
+Source: THE D*AI*LY BRIEF (beri.net)
 
 ## My Action for Tomorrow
-Register for Microsoft’s free Generative AI and Azure Cloud certification program to gain credentials relevant to the new Copilot platform and AI‑driven fintech tools.
+Apply for the Google Summer of Code 2024 program before the deadline.
 
 ## If You Only Remember 3 Things
-- Microsoft’s new Copilot platform consolidates AI development tools, streamlining project workflows.  
-- Visa’s Intelligent Commerce suite offers API‑based fintech integration opportunities for students.  
-- DPDP Act Rule 4 now mandates consent‑management, driving demand for compliant data‑handling solutions.
+- OpenAI’s Codex brings mobile coding capabilities to ChatGPT users.  
+- GSoC 2024 offers paid, real‑world development experience for diploma students.  
+- Patch Microsoft software immediately per CERT‑In advisory to protect your work.
