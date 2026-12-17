@@ -105,6 +105,10 @@ jobs:
         if: steps.guard.outputs.skip != 'true'
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          # Optional: if both are set, each finished report is also saved to
+          # Supabase. If they are missing, this step is simply skipped.
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: python hedwig_reporter.py
 
       - name: Commit and push the new report
