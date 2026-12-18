@@ -1,0 +1,140 @@
+Hedwig's 9 PM Intelligence Report - Friday, 18 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**PHP Releases Critical Security Updates Fixing 15 Vulnerabilities**  
+What happened: The PHP development team issued its December security patch, addressing 15 bugs including two critical remote‑code‑execution flaws (CVE‑2026‑151113 and CVE‑2026‑150630) with a CVSS score of 9.2.  
+Why you should care: PHP underpins many web‑development projects taught in Indian IT diploma curricula; unpatched installations can be compromised, leading to data loss or service disruption in student labs and internship tasks.  
+Impact: Medium  
+Source: SecurityWeek  
+
+**Cisco Warns of Actively Exploited CVSS 10.0 RCE Flaw in ASA/FTD VPN Appliances**  
+What happened: Cisco disclosed that CVE‑2026‑131524, a critical remote‑code‑execution vulnerability in the VPN web server of its ASA and FTD firewalls, is being exploited in the wild, allowing unauthenticated attackers to execute code as root.  
+Why you should care: Network‑security modules and VPN configurations are core topics in the diploma syllabus; understanding this flaw and applying the vendor’s patches is essential for securing campus labs and future workplace environments.  
+Impact: Medium  
+Source: The Hacker News  
+
+**IndiaAI Mission unveils three indigenous foundation models – EKA‑1, Dhīr 2B and Dhīr 5B**  
+What happened: Under the IndiaAI Mission, MeitY announced the release of three home‑grown AI foundation models developed by Indian firms Soket Labs and ZenteiQ AITech.  
+Why you should care: These models are freely available for research and commercial use, giving IT students a domestic alternative to foreign AI services for coursework, projects and startups, and providing hands‑on experience with large language models.  
+Impact: Medium  
+Source: Economic Times Government
+
+## AI
+**NVIDIA Nemotron 3.5 Decision Model Now Available**  
+What happened: NVIDIA released the open‑source Nemotron 3.5 Decision, an 8‑billion‑parameter model designed to make fast, accurate selections from a predefined option set, useful for security checks and routine decision‑making in AI agents.  
+Why you should care: The model can be run locally on a single NVIDIA Hopper GPU, letting students experiment with agentic AI without expensive cloud fees and learn how to embed safety checks into chatbot or automation projects.  
+Impact: Medium  
+Source: NVIDIA Technical Blog  
+
+**Google Gemini Helium AI Model Launches to Cut Coding Costs**  
+What happened: Google introduced Gemini Helium, an AI model aimed at reducing the compute expense of code generation, and made it available in India alongside a free‑to‑use Gemini app for macOS.  
+Why you should care: Diploma IT students can access Gemini Helium to prototype code‑assisted development, lowering hardware requirements and speeding up learning of programming concepts and project builds.  
+Impact: Medium  
+Source: CNBC.
+
+## Developer World
+**GitHub Trending (Non‑AI) Repository List**  
+What happened: A community‑maintained GitHub repo — `github-trending-without-ai` — aggregates open‑source projects that have gained traction in the last week and filters out those mentioning AI.  
+Why you should care: Enables a Diploma IT student to discover popular, real‑world tools and libraries (e.g., Go frameworks, VS Code extensions) without the noise of AI‑centric hype, helping to choose relevant projects for practice or portfolio work.  
+Impact: Medium  
+Source: GitHub (pritam-patil/github-trending-without-ai)  
+
+**GitHub Weekly Trending Repository Tracker**  
+What happened: The `github-weekly-trending` repository automatically compiles the top 100 GitHub repos by weekly star increase, categorised by language and project type, and updates via GitHub Actions.  
+Why you should care: Provides a concise, language‑specific snapshot of fast‑growing open‑source projects (e.g., Rust inference engine, JavaScript AI agents), allowing students to focus on emerging technologies and contribute to active codebases.  
+Impact: Medium  
+Source: GitHub (YunhaoDou/github-weekly-trending)
+
+## Cybersecurity
+**PHP Releases Critical Security Updates Fixing 15 Vulnerabilities**  
+What happened: The PHP development team issued its December security patch, addressing 15 bugs including two critical remote‑code‑execution flaws (CVE‑2026‑151113 and CVE‑2026‑150630) with a CVSS score of 9.2.  
+Why you should care: PHP underpins many web‑development projects taught in Indian IT diploma curricula; unpatched installations can be compromised, leading to data loss or service disruption in student labs and internship tasks.  
+Impact: Medium  
+Source: SecurityWeek  
+
+**Cisco Warns of Actively Exploited CVSS 10.0 RCE Flaw in ASA/FTD VPN Appliances**  
+What happened: Cisco disclosed that CVE‑2026‑131524, a critical remote‑code‑execution vulnerability in the VPN web server of its ASA and FTD firewalls, is being exploited in the wild, allowing unauthenticated attackers to execute code as root.  
+Why you should care: Network‑security modules and VPN configurations are core topics in the diploma syllabus; understanding this flaw and applying the vendor’s patches is essential for securing campus labs and future workplace environments.  
+Impact: Medium  
+Source: The Hacker News
+
+## India
+**India’s MeitY seeks proposals for 10,000 GPUs to power the IndiaAI Mission**  
+What happened: The Ministry of Electronics and Information Technology (MeitY) issued a request for proposals to supply 10,000 GPUs for the IndiaAI Mission, targeting ministries, research institutions, startups and industry.  
+Why you should care: Access to high‑performance GPU clusters will enable students and small firms to experiment with large‑scale machine‑learning projects, a valuable skill set for IT diplomas and future employment.  
+Impact: Medium  
+Source: Medianama  
+
+**IndiaAI Mission unveils three indigenous foundation models – EKA‑1, Dhīr 2B and Dhīr 5B**  
+What happened: Under the IndiaAI Mission, MeitY announced the release of three home‑grown AI foundation models developed by Indian firms Soket Labs and ZenteiQ AITech.  
+Why you should care: These models are freely available for research and commercial use, giving IT students a domestic alternative to foreign AI services for coursework, projects and startups, and providing hands‑on experience with large language models.  
+Impact: Medium  
+Source: Economic Times Government
+
+## Learn
+**Harvard CS50x – Introduction to Computer Science (Free Online)**  
+What happened: Harvard University offers its introductory computer science course, CS50x, online for free at cs50.harvard.edu/x, including video lectures, problem sets, and a certificate of completion.  
+Why you should care: Provides a comprehensive foundation in programming, algorithms, and web development that aligns with the core curriculum of a Diploma in IT, and the certificate adds credibility to a student’s résumé.  
+Impact: Medium  
+Source: Day Huge Films  
+
+**Free Machine Learning Course with Certificate – Cambridge International Qualifications**  
+What happened: A free online machine learning course, certified by Cambridge International Qualifications, is available, covering fundamental concepts and practical implementation.  
+Why you should care: Equips IT diploma students with in‑demand AI skills and a recognized certificate, enhancing employability in emerging tech roles.  
+Impact: Medium  
+Source: MyCollegeGYD
+
+## Opportunities
+**Kobie LaunchPad 2026 AI Hackathon**  
+What happened: Kobie LaunchPad 2026 is a university‑level AI hackathon open to engineering, computer science and data science students across India, running from May through July 2026. Teams of 2–3 compete in Machine Learning, Generative AI and Cloud Engineering tracks, with mentorship, cash prizes and potential internship offers from Kobie.  
+Why you should care: Participation gives a Diploma IT student hands‑on experience with cutting‑edge AI tools, industry mentorship and a direct pathway to a paid internship—valuable credentials for campus placements and future job applications.  
+Impact: Medium  
+Source: kobie.com  
+
+**Flipkart Hackathon – Cash Prizes and Tech Internships**  
+What happened: Flipkart is hosting a nationwide hackathon that offers cash prizes and guaranteed tech internship interviews for participants who build functional prototypes during the event. The competition is marketed as a fast‑track to securing a role at the e‑commerce giant.  
+Why you should care: Winning or even completing the Flipkart hackathon adds a high‑visibility project to a student’s portfolio, provides cash rewards, and opens doors to a tech internship that can lead to full‑time employment, directly enhancing employability after the diploma.  
+Impact: Medium  
+Source: unstop.com
+
+## Events Near You
+**Containers: The Illusion of Isolation – Cloud Native Meetup**  
+What happened: A meetup on container technology titled “Containers: The Illusion of Isolation” is scheduled for Saturday, 5 December 2026, 10 AM‑1 PM IST at smartSense Consulting Solutions, GIFT City, Gandhinagar.  
+Why you should care: Understanding container isolation is essential for modern IT infrastructure work; attending will give a Diploma IT student hands‑on insights, networking with local cloud‑native professionals, and exposure to industry practices in Gujarat.  
+Impact: Low  
+Source: LinkedIn (CNCG Ahmedabad)
+
+## Tools Worth Trying
+**GitHub launches free tier of Copilot AI coding assistant**  
+What happened: GitHub introduced a no‑cost tier for its Copilot AI assistant, offering code completions, chat‑based help, and integration with popular IDEs.  
+Why you should care: Provides a readily accessible AI pair‑programmer for students learning programming, without any subscription fee, useful for coursework and projects.  
+Impact: Medium.  
+Source: techbloat.com  
+
+**Amazon Q Developer – AWS’s AI coding assistant with free tier**  
+What happened: AWS released Amazon Q Developer, an AI‑powered coding tool that includes security scanning and deep integration with AWS services, accompanied by a generous free tier.  
+Why you should care: Enables students to practice cloud‑native development on AWS platforms while benefiting from AI‑driven code suggestions and security checks, all at no cost.  
+Impact: Medium.  
+Source: devtoollab.com
+
+## Tech Outside AI
+**Nvidia launches Open Agent Safety Platform**  
+What happened: Nvidia introduced an “Open Agent Safety Platform,” described as a browser‑like containment system that restricts AI agents to only the resources they need, aiming to prevent models from escaping sandboxed environments.  
+Why you should care: Understanding AI safety tooling is becoming a core skill for IT graduates; the platform offers a practical example of sandboxing and access control that can be explored in labs or projects.  
+Impact: Medium  
+Source: CNBC  
+
+**Nvidia unveils Vera Rubin seven‑chip AI platform**  
+What happened: Nvidia announced Vera Rubin, a seven‑chip AI accelerator system built with support from OpenAI, Anthropic and Meta, slated for deployment across major cloud providers and OEM partners.  
+Why you should care: Exposure to cutting‑edge AI hardware architectures like Vera Rubin prepares students for emerging roles in AI infrastructure, model deployment, and performance optimization in Indian tech firms.  
+Impact: Medium  
+Source: VentureBeat
+
+## My Action for Tomorrow
+Install the December PHP security patch on all lab and personal development environments and verify that the critical CVE‑2026‑151113 and CVE‑2026‑150630 vulnerabilities are resolved.
+
+## If You Only Remember 3 Things
+- Apply PHP’s December security updates to prevent high‑severity RCE attacks.  
+- Patch Cisco ASA/FTD VPN appliances immediately to block an actively exploited CVSS 10.0 flaw.  
+- Explore the free IndiaAI foundation models for campus projects and portfolio development.
