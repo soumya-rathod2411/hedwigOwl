@@ -460,5 +460,12 @@
     "txt": "hedwig_report_2026-12-18.txt",
     "generated_at": "2026-12-18T22:19:39.961450+05:30",
     "preview": "PHP Releases Critical Security Updates Fixing 15 Vulnerabilities**"
+  },
+  {
+    "date": "2026-12-19",
+    "pdf": "hedwig_report_2026-12-19.pdf",
+    "txt": "hedwig_report_2026-12-19.txt",
+    "generated_at": "2026-12-19T21:27:09.611798+05:30",
+    "preview": "Oracle Database Developer Portal for Database Tools Launched on OCI**"
   }
 ]

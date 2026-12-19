@@ -1,0 +1,114 @@
+Hedwig's 9 PM Intelligence Report - Saturday, 19 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Oracle Database Developer Portal for Database Tools Launched on OCI**  
+What happened: Oracle introduced a centralized Database Developer Portal within its OCI Database Tools service, allowing developers to provision databases, manage connections, and launch development tools from a single interface.  
+Why you should care: Provides a cloud‑based, integrated environment for learning and practicing database development without needing on‑prem hardware, useful for hands‑on projects in a Diploma IT curriculum.  
+Impact: Medium  
+Source: Oracle Docs  
+
+**AI‑Powered Hacking Tool “Artex” Sparks Surge in Cyber‑Attacks**  
+What happened: Recent reports from BBC and Wall Street Journal detail a new AI‑driven hacking platform named Artex that is enabling a sharp rise in global cyber‑attacks, overwhelming security teams.  
+Why you should care: Understanding emerging threats like Artex is essential for a Diploma IT student in India to grasp current cybersecurity challenges and to prepare for defensive strategies in future coursework or jobs.  
+Impact: Medium  
+Source: BBC; Wall Street Journal.  
+
+**MeitY Launches Official DPBI Portal for Consent Manager Registration under DPDP Act**  
+What happened: The Ministry of Electronics and Information Technology (MeitY) has launched the online portal of the Data Protection Board of India (dpbi.gov.in) to operationalise the Consent Manager registration framework mandated by the Digital Personal Data Protection (DPDP) Act, 2023.  
+Why you should care: As a Diploma IT student, understanding the consent‑manager ecosystem is essential for building compliant apps and services, especially if you handle personal data in India. Early familiarity with the portal’s registration process can give you a practical edge in internships or freelance projects.  
+Impact: Medium  
+Source: Legal 500
+
+## AI
+No items.
+
+## Developer World
+**Oracle Database Developer Portal for Database Tools Launched on OCI**  
+What happened: Oracle introduced a centralized Database Developer Portal within its OCI Database Tools service, allowing developers to provision databases, manage connections, and launch development tools from a single interface.  
+Why you should care: Provides a cloud‑based, integrated environment for learning and practicing database development without needing on‑prem hardware, useful for hands‑on projects in a Diploma IT curriculum.  
+Impact: Medium  
+Source: Oracle Docs  
+
+**Redgate SQL Clone Version 1 Released**  
+What happened: Redgate launched SQL Clone, a tool that creates lightweight, isolated copies of databases instantly, enabling developers to work on personal copies without affecting shared environments.  
+Why you should care: Allows you to experiment with database schema changes and queries safely, a practical asset for coursework and project work that involves Oracle or SQL Server databases.  
+Impact: Medium  
+Source: Redgate Blog  
+
+## Cybersecurity
+**AI‑Powered Hacking Tool “Artex” Sparks Surge in Cyber‑Attacks**  
+What happened: Recent reports from BBC and Wall Street Journal detail a new AI‑driven hacking platform named Artex that is enabling a sharp rise in global cyber‑attacks, overwhelming security teams.  
+Why you should care: Understanding emerging threats like Artex is essential for a Diploma IT student in India to grasp current cybersecurity challenges and to prepare for defensive strategies in future coursework or jobs.  
+Impact: Medium.  
+Source: BBC; Wall Street Journal.
+
+## India
+**MeitY Launches Official DPBI Portal for Consent Manager Registration under DPDP Act**  
+What happened: The Ministry of Electronics and Information Technology (MeitY) has launched the online portal of the Data Protection Board of India (dpbi.gov.in) to operationalise the Consent Manager registration framework mandated by the Digital Personal Data Protection (DPDP) Act, 2023.  
+Why you should care: As a Diploma IT student, understanding the consent‑manager ecosystem is essential for building compliant apps and services, especially if you handle personal data in India. Early familiarity with the portal’s registration process can give you a practical edge in internships or freelance projects.  
+Impact: Medium  
+Source: Legal 500  
+
+**Competition Commission of India’s Order on WhatsApp’s 2021 Privacy Policy**  
+What happened: The Competition Commission of India (CCI) issued an order on 18 November 2024 addressing WhatsApp’s 2021 privacy policy, which was criticized for “take‑it‑or‑leave‑it” consent and lack of an effective opt‑out, enabling cross‑platform data sharing.  
+Why you should care: The ruling highlights regulatory scrutiny of data‑sharing practices in popular messaging apps, underscoring the importance of implementing clear consent mechanisms and privacy‑by‑design in any software you develop.  
+Impact: Medium  
+Source: Dentons  
+
+## Learn
+**Free Google Cloud AI Training with Certificate (2026)**  
+What happened: A free, instructor‑led Google Cloud AI course offering hands‑on labs and a certification upon completion has been launched, targeting beginners and intermediate learners.  
+Why you should care: Gaining Google Cloud AI credentials enhances employability for IT diploma graduates in India, especially for roles in cloud services, machine learning, and data analytics that many local firms are hiring for.  
+Impact: Medium  
+Source: coursebhai.com  
+
+## Opportunities
+**Kishore Vaigyanik Protsahan Yojana (KVPY) Fellowships – Government of India**  
+What happened: The Department of Science and Technology offers KVPY fellowships to BE/B.Tech/B.Arch students in their 1st or 2nd year with at least 60 % (50 % for SC/ST) in Class X and XII. Fellowship amounts range from ₹4,000 to ₹70,000 per month.  
+Why you should care: Provides regular financial support while you complete your diploma or early‑year engineering degree, easing tuition and living expenses and enhancing your CV for future higher‑education or job applications.  
+Impact: Medium  
+Source: Maps of India  
+
+**IndiaAI FutureSkills Fellowship – AI‑focused program for B.Tech/M.Tech students**  
+What happened: The IndiaAI FutureSkills initiative launches a fellowship for top‑performing B.Tech and M.Tech students to work on real‑world AI projects, with training, mentorship, and a stipend (details pending).  
+Why you should care: Offers hands‑on AI experience, a fast‑growing skill set highly demanded by Indian tech firms, and a credential that can differentiate you in the job market or for postgraduate studies.  
+Impact: Medium  
+Source: The Global Scholarship  
+
+## Events Near You
+No events found in Gandhinagar, Ahmedabad, or GIFT City, Gujarat with a specific date or timeframe.
+
+## Tools Worth Trying
+**Wallaby Extension Pack for VS Code**  
+What happened: The Wallaby Extension Pack bundles Wallaby.js and Quokka.js, enabling instant test execution and real‑time feedback for JavaScript/TypeScript code directly in VS Code.  
+Why you should care: Allows a Diploma IT student to write and run unit tests on the fly, speeding up learning of test‑driven development and improving code quality without leaving the editor.  
+Impact: Medium  
+Source: Visual Studio Marketplace  
+
+**CodiumAI IDE Extension**  
+What happened: CodiumAI released an IDE extension that uses AI to generate meaningful unit tests and suggest edge‑case scenarios for your code across popular IDEs like VS Code and JetBrains.  
+Why you should care: Provides automated test generation, helping students quickly understand testing concepts and produce higher‑coverage test suites for assignments and projects.  
+Impact: Medium  
+Source: DEV Community  
+
+## Tech Outside AI
+**Intel Launches Hardware‑Aware AutoML Tools for Model Optimization**  
+What happened: Intel released an open‑source suite that automates mixed‑precision quantization and neural‑architecture search tuned to specific CPUs and accelerators, promising faster AI inference with lower power use.  
+Why you should care: The tools let students prototype and optimize deep‑learning models on locally available hardware (e.g., Intel CPUs, integrated GPUs), enabling hands‑on projects without costly cloud resources.  
+Impact: Medium  
+Source: Intel  
+
+**OpenAI Partners with Etched to Automate Inference Kernel Generation**  
+What happened: OpenAI announced a collaboration with Etched that automatically creates and optimizes inference kernels for new silicon, removing the need for manual low‑level programming.  
+Why you should care: This service allows students to run large language models on emerging hardware platforms without deep expertise in kernel engineering, facilitating experimentation and coursework on AI deployment.  
+Impact: Medium  
+Source: OpenAI
+
+## My Action for Tomorrow
+Register on the MeitY DPBI portal (dpbi.gov.in) and explore the Consent Manager registration workflow to gain practical familiarity with Indian data‑protection compliance.
+
+## If You Only Remember 3 Things
+- Oracle’s new OCI Database Developer Portal offers a cloud‑native sandbox for database development.  
+- The AI‑driven hacking platform Artex highlights rising cybersecurity threats you must study.  
+- MeitY’s DPBI portal is now live; learning its consent‑manager process is valuable for compliant app development.
