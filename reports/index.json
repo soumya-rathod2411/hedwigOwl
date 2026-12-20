@@ -467,5 +467,12 @@
     "txt": "hedwig_report_2026-12-19.txt",
     "generated_at": "2026-12-19T21:27:09.611798+05:30",
     "preview": "Oracle Database Developer Portal for Database Tools Launched on OCI**"
+  },
+  {
+    "date": "2026-12-20",
+    "pdf": "hedwig_report_2026-12-20.pdf",
+    "txt": "hedwig_report_2026-12-20.txt",
+    "generated_at": "2026-12-20T21:42:37.352223+05:30",
+    "preview": "Google Gemini Code Assist launches Agent Mode and IDE enhancements**"
   }
 ]

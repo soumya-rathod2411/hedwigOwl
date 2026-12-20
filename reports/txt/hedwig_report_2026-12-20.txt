@@ -1,0 +1,118 @@
+Hedwig's 9 PM Intelligence Report - Sunday, 20 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Google Gemini Code Assist launches Agent Mode and IDE enhancements**  
+What happened: Google added “Agent Mode” to Gemini Code Assist, enabling multi‑file task handling, plus IDE features such as .aiexclude files, terminal‑output attachment, and clickable filenames in the chat UI.  
+Why you should care: The upgrades let Diploma IT students automate larger code changes and debug faster, keeping project context clean for coursework, capstone projects, and internships.  
+Impact: Medium  
+Source: Google Cloud (via Facebook video link)
+
+**India launches “Semicon 2.0” web portal under the Semicon India Programme**  
+What happened: The Ministry of Electronics & IT unveiled the Semicon 2.0 portal, covering Pillars 2‑4 of the Semicon India Programme and announced 12 approved applicants for semiconductor and electronics projects.  
+Why you should care: The portal streamlines access to government incentives, subsidies and approvals for semiconductor design, fabrication and testing—key areas for IT graduates seeking internships, project funding or employment in India’s emerging hardware ecosystem.  
+Impact: Medium  
+Source: Press Information Bureau (PIB)
+
+**GitHub India Hackathon Grant Program expands to Indian students**  
+What happened: GitHub extended its Hackathon Grant program, offering financial support and resources for student‑led hackathons across India, together with continued access to the Student Developer Pack.  
+Why you should care: Diploma IT students can apply for grant funding to run or join campus hackathons, gaining mentorship, cloud credits and industry exposure that enhance project portfolios and employability.  
+Impact: Medium  
+Source: GitHub Blog
+
+## AI
+**Google Gemini Code Assist Launches Agent Mode and IDE Enhancements**  
+What happened: Google announced major updates to Gemini Code Assist, adding “Agent Mode” that can handle multi‑file tasks and a set of IDE features such as .aiexclude files, terminal‑output attachment, and clickable filenames in the chat UI.  
+Why you should care: The new capabilities let Diploma IT students automate larger code changes, debug faster, and keep project context clean—useful for coursework, capstone projects, and internships where rapid prototyping is needed.  
+Impact: Medium  
+Source: Google Cloud (via Facebook video link)
+
+**Google AI Coding Assistant “Jules” Gains Pull‑Request Creation Feature**  
+What happened: Google’s AI coding assistant Jules now supports creating pull requests directly from its interface, enabling a full development cycle from code generation to submission.  
+Why you should care: Students can practice real‑world version‑control workflows within a single tool, reducing the learning curve for Git and preparing them for collaborative software projects and industry placements.  
+Impact: Medium  
+Source: AIBase news article
+
+## Developer World
+**Goptimise: AI No‑Code Backend & API Builder**  
+What happened: Goptimise launched a platform that lets users generate full back‑ends and CRUD APIs with minimal clicks, without writing code or managing servers.  
+Why you should care: As a Diploma IT student, you can prototype projects, build portfolio apps, and demonstrate end‑to‑end development skills without deep DevOps knowledge, saving time for coursework and internships.  
+Impact: Medium  
+Source: toolmage.com  
+
+**12 API Deployment Tools for DevOps Teams (2027)**  
+What happened: A recent blog post listed and compared twelve tools for deploying APIs, covering version control of service code and OpenAPI contracts, with mentions of Spectral, oasdiff, GitHub Actions, Helm, Terraform, and Argo CD.  
+Why you should care: Understanding these tools equips you to set up CI/CD pipelines for API projects, a skill increasingly required in Indian IT roles and internships.  
+Impact: Medium  
+Source: devopstraininginstitute.com
+
+## Cybersecurity
+**CERT‑In advisory flags multiple vulnerabilities in Oracle products**  
+What happened: CERT‑In released an advisory on its website detailing several newly disclosed security flaws affecting Oracle software.  
+Why you should care: Understanding these vulnerabilities helps Diploma IT students focus on enterprise‑level security issues common in Indian IT environments and prepares them for related coursework or certifications.  
+Impact: Medium  
+Source: CERT‑In (Facebook post)
+
+## India
+**India launches “Semicon 2.0” web portal under the Semicon India Programme**  
+What happened: The Union Ministry of Electronics & Information Technology unveiled the Semicon 2.0 portal, covering Pillars 2, 3 and 4 of the Semicon India Programme, and announced 12 approved applicants for semiconductor and electronics projects.  
+Why you should care: The portal streamlines access to government incentives, subsidies and approvals for semiconductor design, fabrication and testing—key sectors for IT graduates seeking internships, project funding or employment in India’s emerging hardware ecosystem.  
+Impact: Medium  
+Source: Press Information Bureau (PIB)
+
+## Learn
+**Harvard CS50’s Introduction to Programming with Python – Full University Course** – Worth doing  
+What happened: A free, 30‑lesson online course built from freeCodeCamp’s 15‑hour YouTube video series, covering Python fundamentals, data structures, and basic algorithms, with notes and quizzes for each lesson.  
+Why you should care: Aligns with the core programming syllabus of the Diploma IT curriculum and provides a recognized Harvard credential that can strengthen campus interviews and resume entries.  
+Impact: Medium  
+Source: CourseIt  
+
+**freeCodeCamp YouTube Channel – Full‑Length Programming Courses** – Maybe  
+What happened: The freeCodeCamp YouTube channel publishes extensive, university‑quality programming courses (e.g., Python, JavaScript, data structures) that are freely accessible and include practical coding challenges.  
+Why you should care: Offers a broad library of self‑paced tutorials that supplement classroom learning, enabling you to practice coding, prepare for technical tests, and build a portfolio without any cost.  
+Impact: Medium  
+Source: freeCodeCamp (referenced in multiple sources)
+
+## Opportunities
+**GitHub India Hackathon Grant Program expands to Indian students**  
+What happened: GitHub announced an extension of its Hackathon Grant program, offering financial support and resources for student‑led hackathons across India, alongside continued access to the Student Developer Pack.  
+Why you should care: As a Diploma IT student, you can apply for grant funding to run or join campus hackathons, gaining mentorship, cloud credits, and exposure to industry networks that enhance your project portfolio.  
+Impact: Medium  
+Source: GitHub Blog  
+
+**GitHub Campus Program receives ₹1 crore grant for Indian open‑source community**  
+What happened: Microsoft’s GitHub launched a ₹1 crore grant in partnership with NASSCOM university initiatives, expanding the Campus Program and Student Developer Pack to Indian students, educators, and institutes.  
+Why you should care: The grant provides free access to development tools, cloud credits, and mentorship, enabling you to contribute to open‑source projects, build real‑world applications, and strengthen your resume.  
+Impact: Medium  
+Source: Live Mint
+
+## Events Near You
+No in‑person tech events were found for Gandhinagar, Ahmedabad, or GIFT City, Gujarat at this time.
+
+## Tools Worth Trying
+**LibLab launches “SDK‑as‑a‑Service” platform**  
+What happened: LibLab announced a $42 million funding round to roll out its SDK‑as‑a‑service platform, which offers tools for building, documenting, and managing SDKs with built‑in authentication, error handling, and security features.  
+Why you should care: The platform automates SDK generation and keeps code, API specs, and documentation synchronized, saving time for students building Java, Python, or Node.js client libraries in coursework or personal projects.  
+Impact: Medium.  
+Source: Yahoo Finance (sg.style.yahoo.com)
+
+## Tech Outside AI
+**Arm expands Arm Flexible Access and Arm Total Access portfolios with new Arm Cortex‑M42 to accelerate edge AI innovation**  
+What happened: Arm announced the Cortex‑M42 processor, targeting cost‑ and area‑sensitive edge devices with built‑in machine‑learning and signal‑processing capabilities, and broadened its Flexible and Total Access licensing programs.  
+Why you should care: Understanding the capabilities of low‑power AI‑enabled microcontrollers is valuable for coursework on embedded systems, IoT projects, and firmware development, which are core topics in a Diploma IT curriculum.  
+Impact: Medium  
+Source: Arm Newsroom  
+
+**Arm AGI CPU: 136‑core processor positioned as a general‑purpose data‑center CPU tuned for AI workloads**  
+What happened: Arm unveiled a 136‑core AGI CPU aimed at competing with x86 in data‑center servers, attracting customers such as OpenAI, Cerebras and Cloudflare. The chip is marketed as a versatile processor for both AI and traditional workloads.  
+Why you should care: Awareness of emerging server‑grade architectures helps students grasp future hardware trends, informs project decisions involving cloud or AI compute, and can guide preparation for industry certifications.  
+Impact: Medium  
+Source: Shattered.io
+
+## My Action for Tomorrow
+Register for the GitHub India Hackathon Grant Program and submit a brief proposal for a campus‑level hackathon focused on a project that utilizes Gemini Code Assist’s new Agent Mode.
+
+## If You Only Remember 3 Things
+- Gemini Code Assist’s Agent Mode now handles multi‑file tasks, boosting coding efficiency.  
+- The Semicon 2.0 portal centralises semiconductor incentives, easing access for Indian IT students.  
+- GitHub’s Hackathon Grant offers funding and tools to run or join student hackathons nationwide.
