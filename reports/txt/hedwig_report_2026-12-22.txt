@@ -2,110 +2,139 @@ Hedwig's 9 PM Intelligence Report - Tuesday, 22 December 2026
 ============================================================
 
 ## 3 Things I Absolutely Should Know Today
-**Critical Keycloak Flaw Reportedly Exploited to Hijack Accounts**  
-What happened: A critical‑severity vulnerability (CVE‑2026‑127227, CVSS 9.6) in Keycloak’s identity‑brokering feature was disclosed on 15 Dec 2026 and is already being exploited to take over user accounts.  
-Why you should care: Many Indian enterprises and educational portals use Keycloak for single sign‑on; understanding the flaw and applying the Red Hat patch is essential for maintaining secure authentication services in your projects or internships.  
-Impact: High  
-Source: BleepingComputer  
-
-**Critical Ping Identity Vulnerability Exploited in the Wild**  
-What happened: CISA warned that a critical‑severity vulnerability (CVE‑2026‑133146, CVSS 9.5) in Ping Identity’s PingAM access‑management server is actively being exploited. The flaw affects authentication, SSO and federation services.  
-Why you should care: PingAM is widely deployed in corporate IAM solutions; knowing the risk and updating to the vendor’s fix will protect any lab or campus projects that integrate with SSO or federation mechanisms.  
-Impact: High  
-Source: SecurityWeek  
-
-**MeitY launches three indigenous AI models – EKA‑1, Dhīr 2B and 5B under the IndiaAI Mission**  
-What happened: The Ministry of Electronics and Information Technology (MeitY) unveiled three home‑grown AI foundation models—EKA‑1 (banking focus), Dhīr 2B and a 5‑billion‑parameter model—as part of the IndiaAI Mission’s push for sovereign AI capability.  
-Why you should care: These models are publicly available for research and development, offering Diploma IT students in India access to large‑scale language models for projects, hackathons, or internships without reliance on foreign APIs. Understanding the mission’s open‑architecture policy can also guide future career paths in AI research and government‑backed tech initiatives.  
+**Google releases Gemma 4 open models with advanced reasoning and agentic workflow capabilities**  
+What happened: Google announced the open‑source Gemma 4 models under an Apache 2.0 license, adding advanced reasoning, agentic workflow features, and EmbeddingGemma 2 for on‑device multimodal search.  
+Why you should care: The models can be fine‑tuned and run locally, giving Diploma IT students in India free, state‑of‑the‑art generative AI for projects, coursework, and research without incurring cloud expenses.  
 Impact: Medium  
-Source: Economic Times (government.economictimes.indiatimes.com)
+Source: blog.google  
+
+**Digital Personal Data Protection (DPDP) Act Compliance Deadline Stays Firm**  
+What happened: The Indian government confirmed it will not extend the compliance deadline for the DPDP Act, urging businesses to accelerate data‑protection measures.  
+Why you should care: Mastering DPDP compliance basics is essential for internships and entry‑level roles, enabling students to contribute to privacy initiatives and avoid legal issues in projects.  
+Impact: Medium  
+Source: CNBC‑TV18 (via YouTube)  
+
+**OpenAI Codex IDE Extension Launched for VS Code and Forks**  
+What happened: OpenAI released a new extension for its Codex AI model that integrates into VS Code, Cursor, and related IDE forks, providing real‑time code generation, auto‑completion, and debugging assistance.  
+Why you should care: The tool can speed up coding tasks, help troubleshoot errors, and supply instant examples, supporting Diploma IT students in producing projects and practicing programming efficiently.  
+Impact: Medium  
+Source: StartupHub.ai
 
 ## AI
-**OpenAI releases GPT‑5.6 Sol, a token‑efficient model for agentic coding**  
-What happened: OpenAI launched GPT‑5.6 Sol, claiming a 54 % improvement in token efficiency for agentic coding tasks and making the model broadly available after an initial limited rollout.  
-Why you should care: The model’s higher efficiency reduces compute costs and response latency when building AI‑assisted development tools, a practical advantage for students working on code‑generation projects or campus hackathons with limited resources.  
+**Google releases Gemma 4 open models with advanced reasoning and agentic workflow capabilities**  
+What happened: Google announced the open‑source Gemma 4 models under an Apache 2.0 license, offering advanced reasoning and agentic workflow features, plus EmbeddingGemma 2 for on‑device multimodal search.  
+Why you should care: The models can be fine‑tuned and deployed locally, giving Diploma IT students in India free access to state‑of‑the‑art generative AI for projects, coursework, and research without cloud costs.  
 Impact: Medium  
-Source: CNBC  
-
-**Anthropic unveils Claude Opus 5.6 and Claude Sonnet 5.6 with top agentic‑coding benchmarks**  
-What happened: Anthropic announced its latest Claude Opus 5.6 and Claude Sonnet 5.6 models, reporting agentic‑coding benchmark scores of 57.6 % and 52.1 % respectively—outperforming contemporaries such as GPT‑6.3 Astra and Gemini 4 Neon.  
-Why you should care: These models set new performance baselines for AI‑driven code assistance, offering students access to state‑of‑the‑art tools for learning advanced programming concepts, automating repetitive tasks, and preparing for industry‑level AI development.  
-Impact: Medium  
-Source: Anthropic.
+Source: blog.google  
 
 ## Developer World
-**TradingAgents – Multi‑Agent LLM Framework for Financial Trading**  
-What happened: An open‑source Python framework called TradingAgents, designed to build multi‑agent large language model (LLM) applications for financial trading, rose to #2 on GitHub Trending with over 1.4 k new stars. It is released under the Apache‑2.0 license.  
-Why you should care: The project provides ready‑made components for integrating LLMs with market data APIs, order execution, and strategy simulation—valuable hands‑on material for a Diploma IT student learning Python, AI, and fintech concepts.  
-Impact: Medium  
-Source: LinkedIn (AI & Open Source News)
+**Database Workbench 2022 Release – New Complete Database Development Tool**  
+What happened: Upscene Productions launched the latest edition of Database Workbench, a comprehensive GUI tool for designing, developing, and managing databases across multiple platforms.  
+Why you should care: Enables Diploma IT students in India to practice SQL, model schemas, and perform cross‑DB queries without needing separate tools for each DBMS, streamlining lab work and project development.  
+Impact: Low  
+Source: press.abc-directory.com  
 
-**Auto‑Ontology – Python Framework for Semantic Graph Reasoning**  
-What happened: NVIDIA released Auto‑Ontology, a Python library that constructs graph‑based reasoning layers over data, enabling deterministic query generation and more explainable AI for LLM and agent workflows.  
-Why you should care: The library introduces practical techniques for building knowledge graphs and semantic search, aligning with coursework in data structures, databases, and AI, and can be used in academic projects or internships.  
-Impact: Medium  
-Source: GitHub (NVIDIA)
+**MongoDB Database Tools 100.9.4 – Updated CLI Utilities**  
+What happened: MongoDB released version 100.9.4 of its Database Tools, updating the minimum Go runtime to 1.20.12 and providing the latest command‑line utilities for import, export, and data migration.  
+Why you should care: These tools let students efficiently move data between MongoDB instances and other formats, a common task in coursework and internships involving NoSQL databases.  
+Impact: Low  
+Source: mongodb.com  
 
 ## Cybersecurity
-**Critical Keycloak Flaw Reportedly Exploited to Hijack Accounts**  
-What happened: A critical‑severity vulnerability (CVE‑2026‑127227, CVSS 9.6) in Keycloak’s identity‑brokering feature was disclosed on 15 Dec 2026 and is already being exploited to take over user accounts.  
-Why you should care: Many Indian enterprises and educational portals use Keycloak for single sign‑on; understanding the flaw and applying the Red Hat patch is essential for maintaining secure authentication services in your projects or internships.  
-Impact: High  
-Source: BleepingComputer  
+**Beyond Artex: AI attack tools are fast, but not always stealthy**  
+What happened: New AI‑driven offensive frameworks (AOFs) such as Artex are being marketed to accelerate cyber attacks, lowering the skill barrier for attackers.  
+Why you should care: Understanding these tools helps a Diploma IT student anticipate emerging threats, improve secure coding practices, and prepare for future workplace security requirements.  
+Impact: Medium.  
+Source: TechTarget  
 
-**Critical Ping Identity Vulnerability Exploited in the Wild**  
-What happened: CISA warned that a critical‑severity vulnerability (CVE‑2026‑133146, CVSS 9.5) in Ping Identity’s PingAM access‑management server is actively being exploited. The flaw affects authentication, SSO and federation services.  
-Why you should care: PingAM is widely deployed in corporate IAM solutions; knowing the risk and updating to the vendor’s fix will protect any lab or campus projects that integrate with SSO or federation mechanisms.  
-Impact: High  
-Source: SecurityWeek
+**Lessons from the front lines: Defending against AI‑powered cyber attacks**  
+What happened: Cloudflare reports a surge in AI‑enabled attacks, including nation‑state use of agentic offensive frameworks to compromise targets, and shares early mitigation strategies.  
+Why you should care: The article offers practical defence tactics that can be applied in lab projects and internships, giving students hands‑on insight into modern cyber‑defence.  
+Impact: Medium.  
+Source: Cloudflare Blog  
 
 ## India
-**MeitY launches three indigenous AI models – EKA‑1, Dhīr 2B and 5B under the IndiaAI Mission**  
-What happened: The Ministry of Electronics and Information Technology (MeitY) unveiled three home‑grown AI foundation models—EKA‑1 (banking focus), Dhīr 2B and a 5‑billion‑parameter model—as part of the IndiaAI Mission’s push for sovereign AI capability.  
-Why you should care: These models are publicly available for research and development, offering Diploma IT students in India access to large‑scale language models for projects, hackathons, or internships without reliance on foreign APIs. Understanding the mission’s open‑architecture policy can also guide future career paths in AI research and government‑backed tech initiatives.  
-Impact: Medium.  
-Source: Economic Times (government.economictimes.indiatimes.com)
+**India’s AI Rulebook: No Standalone Law Yet, Existing Laws Applied**  
+What happened: India currently regulates AI through existing technology, criminal and data protection statutes, with ministries issuing guidance, and signals that dedicated AI legislation may be introduced later.  
+Why you should care: Understanding the regulatory backdrop helps IT students anticipate compliance requirements for AI projects, internships, or startups, and prepares them for future legal expectations in the Indian tech sector.  
+Impact: Medium  
+Source: Freshfields  
+
+**Digital Personal Data Protection (DPDP) Act Compliance Deadline Stays Firm**  
+What happened: The Indian government has confirmed it will not extend the compliance deadline for the DPDP Act, prompting businesses to accelerate their data protection measures.  
+Why you should care: As a Diploma IT student, mastering DPDP compliance basics is essential for internships and entry‑level roles, ensuring you can contribute to data privacy initiatives and avoid legal pitfalls in projects.  
+Impact: Medium  
+Source: CNBC‑TV18 (via YouTube)  
 
 ## Learn
-**20 Free Online Certifications Across Cloud, Cybersecurity, Development, Data & AI**  
-What happened: A YouTube tutorial lists twenty completely free, 100 % online certification programs covering cloud & networking, cybersecurity, software development, data science and artificial intelligence.  
-Why you should care: Completing any of these recognized certificates can strengthen a Diploma IT student’s resume, improve job prospects in India’s fast‑growing tech sector, and provide practical skills without any financial outlay.  
+**Free AI With Cloud Course – Learn AI Model Deployment on AWS, Azure & Google Cloud**  
+What happened: Learntube.ai launched a free, self‑paced online course covering data management, natural language processing and computer vision, with 20 hours of instruction across 11 modules that teach deployment of AI models on the three major cloud platforms.  
+Why you should care: The curriculum aligns with skills demanded in entry‑level cloud‑AI roles, giving Diploma IT students practical, vendor‑agnostic experience without any cost.  
 Impact: Medium  
-Source: Mr. Kister (YouTube)
+Source: learntube.ai  
+
+**Google Cloud Free Certification + Swag Kit – Agentic AI Architect Program**  
+What happened: Google Cloud announced a free certification program for aspiring AI architects, offering online training, an exam at no charge, and a swag kit for participants who pass.  
+Why you should care: Earning a Google‑recognized credential enhances employability in Indian IT firms that increasingly adopt Google Cloud services, and the free format removes financial barriers for diploma students.  
+Impact: Medium  
+Source: YouTube – CareerVerse Abhi  
 
 ## Opportunities
-**Hackathons become fresh‑grad hiring hot‑spot in India**  
-What happened: Major corporate hackathons, such as Adobe’s India Hackathon with 260,000 registrations, are offering pre‑placement interviews to top participants and internship stipends up to ₹1,00,000 per month.  
-Why you should care: As a Diploma IT student, performing well can give you direct access to high‑paying tech roles and valuable industry experience without a traditional campus placement.  
+**IIT Gandhinagar Early‑Career Fellowship (ECF)**  
+What happened: IIT Gandhinagar launched an Early‑Career Fellowship that provides young researchers with full access to campus research infrastructure, mentorship, and a modest stipend for a one‑year project.  
+Why you should care: The fellowship targets recent B.Tech graduates and diploma‑level students seeking hands‑on research experience, offering a pathway to publish papers and build a professional network within a premier institute.  
 Impact: Medium  
-Source: India Today  
+Source: collegevidya.com  
 
-**ISRO Indian Space Hackathon 2026 offers internships**  
-What happened: The Indian Space Research Organisation launched a nationwide hackathon for UG, PG and PhD students, with winners receiving internships on space‑technology problem statements.  
-Why you should care: Winning provides hands‑on experience with cutting‑edge aerospace projects and a strong résumé boost for an IT graduate seeking specialised tech roles.  
+**NAMTECH INDIA MET Fellowship – Fully Funded Two‑Year Master Program**  
+What happened: The NAMTECH INDIA MET Fellowship offers a fully funded, residential two‑year master’s program for 20 top B.Tech graduates from IITs, NITs, IIITDMs and BITs, focusing on high‑growth technology domains.  
+Why you should care: Though aimed at B.Tech graduates, diploma‑level students can use this as a benchmark for the skills and projects needed to qualify for elite, industry‑backed programs that can accelerate career growth in emerging tech sectors.  
 Impact: Medium  
-Source: Jagran Josh
+Source: namtech.ac  
 
 ## Events Near You
-No in‑person tech events were found for Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+**Vibrant Gujarat Start‑Up Summit – Oct 21‑22, 2026, Mahatma Mandir, Gandhinagar**  
+What happened: The Gujarat government is hosting a two‑day start‑up summit dedicated to emerging ventures, scheduled for 21 and 22 October 2026 at Mahatma Mandir in Gandhinagar.  
+Why you should care: The event offers networking with investors, mentorship sessions, and exposure to state‑level support schemes—valuable for a Diploma IT student seeking internships, project collaborations, or seed funding for tech ideas.  
+Impact: Medium  
+Source: Economic Times  
 
 ## Tools Worth Trying
-**Amazon Q Developer AI Coding Assistant Launches Free Tier for VS Code, JetBrains and More**  
-What happened: Amazon Q Developer, AWS’s AI‑powered coding assistant, is now offering a free tier that includes chat, autocomplete, code‑completion and built‑in security scanning across VS Code, JetBrains IDEs, Visual Studio and AWS Cloud9. No AWS account or credit card is required to access the free features.  
-Why you should care: The tool can accelerate coding assignments, help spot security flaws early, and integrate seamlessly with cloud‑native projects you may encounter in internships or campus labs, all at zero cost for a Diploma IT student in India.  
+**OpenAI Codex IDE Extension Launched for VS Code and Forks**  
+What happened: OpenAI released a new extension for its Codex AI model that integrates directly into popular IDEs such as VS Code, Cursor, and related forks, offering real‑time code generation, auto‑completion, and debugging assistance.  
+Why you should care: The tool can accelerate coding tasks, help you troubleshoot errors faster, and provide instant examples—beneficial for a Diploma IT student needing to produce projects and practice programming efficiently.  
 Impact: Medium  
-Source: aitoolspro.tech
+Source: StartupHub.ai  
 
 ## Tech Outside AI
-**Senate Passes Tougher AI Chip Export Controls, Raising Risks for Nvidia**  
-What happened: The U.S. Senate approved legislation tightening export restrictions on advanced AI processors and semiconductor manufacturing equipment to China, potentially limiting Nvidia’s and other vendors’ sales to the Chinese market.  
-Why you should care: Restrictions may affect the availability and pricing of high‑performance GPUs commonly used in Indian labs and student projects, making it harder to access cutting‑edge hardware for coursework or personal experimentation.  
-Impact: Medium.
+**Amazon invests up to $100 million with Lila Sciences to accelerate AI‑driven materials discovery**  
+What happened: Amazon announced a multi‑year partnership with Lila Sciences, committing up to $100 M to apply AI and robotics to discover new materials for data‑center cooling, aviation fuels, sustainable packaging and quantum‑computing components.  
+Why you should care: The initiative showcases practical AI applications beyond software, exposing students to cross‑domain AI projects and potential internship or research topics in AI‑enabled material science—areas increasingly valued by Indian tech recruiters.  
+Impact: Medium  
+Source: Facebook – BEAMSTART  
+
+**Nielsen’s AI division launches “Jascent Clip Stream” video‑intelligence platform in partnership with LG**  
+What happened: Nielsen’s AI unit released Jascent Clip Stream, a platform that uses AI to automatically tag, analyze and extract metadata from video content, and has partnered with LG to integrate the technology into LG’s streaming services.  
+Why you should care: Mastery of video‑analysis APIs and AI‑based metadata extraction is a growing skill set for IT graduates, opening pathways to roles in media tech, AI‑enhanced UX, and data engineering within Indian and global firms.  
+Impact: Medium  
+Source: Variety  
+
+**Microsoft unveils Maia 300 AI accelerator chip promising 40% greater token‑generation efficiency**  
+What happened: Microsoft announced its in‑house Maia 300 AI chip, claiming it can generate 40% more tokens using the same power as comparable GPU‑based solutions, with deployment slated for 2027.  
+Why you should care: Understanding emerging AI hardware helps IT students grasp future platform requirements and potential career opportunities in AI‑focused development and system integration.  
+Impact: Medium  
+Source: Ynetnews  
+
+**OpenAI releases custom inference processor “Jalapeño” built with Broadcom**  
+What happened: OpenAI introduced its first custom‑designed inference chip, Jalapeño, created in partnership with Broadcom to optimise the performance of OpenAI’s models.  
+Why you should care: Familiarity with bespoke AI chips highlights the shift toward specialised hardware, informing coursework on system architecture and preparing students for roles that involve deploying AI services on optimized platforms.  
+Impact: Medium  
+Source: TechCrunch
 
 ## My Action for Tomorrow
-Apply the Red Hat patch for the Keycloak vulnerability (CVE‑2026‑127227) and update any Ping Identity PingAM instances to the latest vendor‑released fix in your lab or internship environments.
+Install the OpenAI Codex IDE extension in your primary development environment and complete a short tutorial to evaluate its usefulness for your current coding assignments.
 
 ## If You Only Remember 3 Things
-- Critical vulnerabilities in Keycloak and Ping Identity are being exploited; patch immediately.  
-- India’s MeitY has released free, sovereign AI models usable for student projects.  
-- Security patches and new AI resources directly affect coursework, hackathon readiness, and internship performance.
+- Google’s Gemma 4 models are now open‑source, enabling free local AI experimentation.  
+- The DPDP Act deadline is fixed; understand its requirements to stay compliant in internships.  
+- OpenAI’s Codex extension can boost coding productivity in VS Code and its forks.
