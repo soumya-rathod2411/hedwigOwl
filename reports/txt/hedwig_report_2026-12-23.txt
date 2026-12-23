@@ -1,0 +1,108 @@
+Hedwig's 9 PM Intelligence Report - Wednesday, 23 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**India launches Semicon 2.0 with ₹1.275 trillion funding for chip ecosystem**  
+What happened: The Union cabinet approved “Semicon 2.0”, allocating INR 1.275 trillion (≈US$13.2 billion) to boost semiconductor design, fabrication, advanced packaging, equipment, materials, R&D and talent development across India.  
+Why you should care: The large funding pool will create new jobs, internships and training programmes in chip design and manufacturing, offering Diploma‑IT students practical exposure and potential entry‑level roles in a fast‑growing sector.  
+Impact: Medium  
+Source: India‑Briefing (30 Sep 2026)
+
+**GitHub launches three new programs—including Open Source Grants and Externships—for Indian students and developers**  
+What happened: GitHub announced three new initiatives at its Satellite India event, targeting students, developers, and startups. The programs include Open Source Grants to fund contributions, the GitHub Externship providing paid, remote work experience on open‑source projects, and a startup support scheme.  
+Why you should care: As a Diploma IT student, you can apply for grants to fund your projects, gain hands‑on experience and mentorship through the Externship, and access resources to turn a campus idea into a viable product.  
+Impact: Medium  
+Source: Best DevOps.
+
+**CERT‑In warns of multiple high‑risk vulnerabilities in Apple products**  
+What happened: India’s cybersecurity agency CERT‑In issued a high‑severity advisory covering iPhones, iPads, Macs, Apple TV, Apple Watch, Apple Vision Pro, Safari and Xcode, citing vulnerabilities that could allow remote code execution and data leakage.  
+Why you should care: As a Diploma IT student, you may develop iOS/macOS applications or use Apple devices for coursework; understanding these flaws is essential for secure coding practices and for protecting personal and academic data.  
+Impact: Medium  
+Source: The Tribune.
+
+## AI
+**OpenAI Codex Update Adds Multi‑Solution Generation for ChatGPT Plus Users**  
+What happened: OpenAI upgraded Codex, the AI coding assistant inside ChatGPT, to let users request several alternative code solutions for a single programming task, plus new keyboard shortcuts and longer session limits for paid users.  
+Why you should care: For a Diploma IT student, seeing multiple implementations of an algorithm helps compare approaches, understand trade‑offs, and accelerate learning without writing all code manually.  
+Impact: Medium  
+Source: OpenTools  
+
+**GitHub Copilot Introduces “Copilot Edits” and Agent Mode in VS Code**  
+What happened: GitHub released a major update to Copilot, now offering Copilot Edits that let developers select files and have the AI make inline changes across them, and an Agent mode where Copilot can iteratively refine its output to fulfill complex requests.  
+Why you should care: The features integrate directly with Visual Studio Code, the IDE most Indian IT programs use, enabling faster prototyping, automated refactoring, and practice with real‑world code bases—valuable for coursework and project work.  
+Impact: Medium  
+Source: Medium  
+
+## Developer World
+**Automating API Development with CI/CD: Tools and Practices**  
+What happened: A blog outlines how to use CI/CD platforms such as Jenkins, GitHub Actions, GitLab CI/CD, CircleCI, and Travis CI to automate building, testing, and deploying APIs.  
+Why you should care: Mastery of these tools lets a Diploma IT student streamline API projects, reduce manual errors, and gain skills that are in demand for backend and DevOps roles in Indian tech firms.  
+Impact: Medium  
+Source: Apyflux  
+
+**APIOps – GitOps‑style API Management on Azure**  
+What happened: Azure’s APIOps documentation introduces a GitOps approach to API lifecycle, placing Azure API Management configurations under version control and automating deployments via code changes.  
+Why you should care: Learning APIOps equips a Diploma IT student with modern, cloud‑native practices for managing APIs at scale, a valuable capability for enterprises adopting Azure services.  
+Impact: Medium  
+Source: Azure GitHub Pages  
+
+## Cybersecurity
+**CERT‑In warns of multiple high‑risk vulnerabilities in Apple products**  
+What happened: India’s cybersecurity agency CERT‑In issued a high‑severity advisory covering iPhones, iPads, Macs, Apple TV, Apple Watch, Apple Vision Pro, Safari and Xcode, citing vulnerabilities that could allow remote code execution and data leakage.  
+Why you should care: As a Diploma IT student, you may develop iOS/macOS applications or use Apple devices for coursework; understanding these flaws is essential for secure coding practices and for protecting personal and academic data.  
+Impact: Medium.  
+Source: The Tribune.  
+
+## India
+**India launches Semicon 2.0 with ₹1.275 trillion funding for chip ecosystem**  
+What happened: The Union cabinet approved “Semicon 2.0”, allocating INR 1.275 trillion (≈US$13.2 billion) to boost semiconductor design, fabrication, advanced packaging, equipment, materials, R&D and talent development across India. The scheme was announced on 15 July 2026.  
+Why you should care: The large funding pool will create new jobs, internships and training programmes in chip design and manufacturing, offering Diploma‑IT students practical exposure and potential entry‑level roles in a fast‑growing sector.  
+Impact: Medium  
+Source: India‑Briefing (30 Sep 2026)  
+
+## Learn
+No suitable learning resources were provided for this section.
+
+## Opportunities
+**GitHub launches three new programs—including Open Source Grants and Externships—for Indian students and developers**  
+What happened: GitHub announced three new initiatives at its Satellite India event, targeting students, developers, and startups. The programs include Open Source Grants to fund contributions, the GitHub Externship providing paid, remote work experience on open‑source projects, and a startup support scheme.  
+Why you should care: As a Diploma IT student, you can apply for grants to fund your projects, gain hands‑on experience and mentorship through the Externship, and access resources to turn a campus idea into a viable product.  
+Impact: Medium.  
+Source: Best DevOps.  
+
+## Events Near You
+No in‑person tech events were found for Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+
+## Tools Worth Trying
+**Best Free API Platforms – February 2026**  
+What happened: FitGap published a comparative guide evaluating 18 free API‑platform products, detailing features, limitations and suitability for different development needs.  
+Why you should care: Knowing which free API platforms offer the most capabilities helps you prototype and integrate services without incurring costs, a key advantage while building projects for coursework or internships.  
+Impact: Medium  
+Source: FitGap  
+
+**Getting Started with Gemini API – Google for Developers (YouTube)**  
+What happened: Google’s official channel released a step‑by‑step video tutorial showing how to obtain a Gemini API key, make test calls, and explore available endpoints.  
+Why you should care: Mastering the Gemini API equips you with hands‑on experience in AI‑driven services, a skill increasingly demanded in Indian IT roles and campus projects.  
+Impact: Medium  
+Source: Google for Developers (YouTube)  
+
+## Tech Outside AI
+**Arm releases its first in‑house chip, the Arm AGI CPU**  
+What happened: Arm announced the Arm AGI CPU, its first production silicon designed for AI inference workloads, marking a shift from a pure licensing model to manufacturing its own chips.  
+Why you should care: Understanding this new processor architecture helps Diploma IT students grasp emerging AI‑optimized hardware, which is increasingly relevant for software development, embedded systems, and future coursework on edge computing.  
+Impact: Medium.  
+Source: TechCrunch  
+
+**Supermicro partners with Arm to launch energy‑efficient rack‑scale AI servers**  
+What happened: Supermicro unveiled a new class of rack‑scale infrastructure that integrates Arm’s AGI CPU to deliver high performance with low power consumption for enterprise AI workloads.  
+Why you should care: The announcement highlights the growing adoption of Arm‑based servers, offering insight into hardware platforms you may encounter in labs or internships focused on cloud and AI services.  
+Impact: Medium.  
+Source: Financial Times
+
+## My Action for Tomorrow
+Register for the GitHub Externship program and begin preparing a concise project proposal that aligns with open‑source contribution guidelines.
+
+## If You Only Remember 3 Things
+- Semicon 2.0’s massive funding will generate industry‑linked opportunities in semiconductor design for students.  
+- GitHub’s new grants and externship open pathways to funded projects and paid remote experience.  
+- CERT‑In’s Apple vulnerability advisory highlights the need for secure coding practices on widely used devices.
