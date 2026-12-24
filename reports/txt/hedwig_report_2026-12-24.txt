@@ -1,0 +1,119 @@
+Hedwig's 9 PM Intelligence Report - Thursday, 24 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Google DeepMind launches Gemini 3.1 Pro Preview**  
+What happened: On 19 February 2026 Google released Gemini 3.1 Pro Preview, an upgraded large‑language model with stronger reasoning, multimodal understanding and “agentic” capabilities for building autonomous AI assistants.  
+Why you should care: The model is publicly accessible via Google Cloud, offering a free tier that Indian IT students can use for projects, labs, and portfolio work on chatbots, document analysis, or multimodal apps without needing expensive hardware.  
+Impact: Medium  
+Source: crescendo.ai  
+
+**Critical D‑Link DIR‑615 Router Vulnerability (CVE‑2026‑154160, CVSS 10)**  
+What happened: A critical remote‑code‑execution flaw was found in the D‑Link DIR‑615 router firmware (function FUN_0042cf54 in /sbin/httpd). Exploitation grants attackers full control of the device and the internal network.  
+Why you should care: Many student hostels and small offices use affordable D‑Link routers; knowing the patch status and mitigation steps (firmware update, disabling remote management) protects your personal devices and any campus networking labs you work with.  
+Impact: Medium  
+Source: blacknote-intelligence.com  
+
+**MeitY Launches Roadmap to Build India as a Global AI Talent and Innovation Hub**  
+What happened: MeitY announced a ₹10,371‑crore, five‑year roadmap under the IndiaAI Mission aimed at developing AI talent, research infrastructure, and trusted governance, with implementation through the Digital India Corporation.  
+Why you should care: The roadmap includes scholarship programs, skill‑development courses, and research grants that Diploma IT students can access to upskill in AI and secure funded projects or internships.  
+Impact: Medium  
+Source: The Policy Edge
+
+## AI
+**Google DeepMind launches Gemini 3.1 Pro Preview**  
+What happened: On 19 February 2026 Google released Gemini 3.1 Pro Preview, an upgraded large‑language model with stronger reasoning, multimodal understanding and “agentic” capabilities for building autonomous AI assistants.  
+Why you should care: The model is publicly accessible via Google Cloud, offering a free tier that Indian IT students can use for projects, labs, and portfolio work on chatbots, document analysis, or multimodal apps without needing expensive hardware.  
+Impact: Medium  
+Source: crescendo.ai  
+
+**NVIDIA unveils Open Agent Toolkit at GTC 2026**  
+What happened: At the GTC 2026 conference NVIDIA announced the Open Agent Toolkit, an open‑source runtime (OpenShell) with policy‑based security guardrails and the AI‑Q Blueprint for hybrid agentic search, plus the Nemotron 3 model family.  
+Why you should care: The toolkit integrates with popular IDEs and cloud platforms, enabling Indian Diploma IT students to prototype and test autonomous agents locally or on NVIDIA GPUs, gaining hands‑on experience with industry‑grade AI agent frameworks.  
+Impact: Medium  
+Source: tpsreport.news  
+
+## Developer World
+**OpenCode: Open‑Source AI Programming Agent Released on GitHub**  
+What happened: Anomalyco launched OpenCode, an open‑source AI‑driven programming agent that automates coding tasks and integrates with developers’ workflows.  
+Why you should care: As a Diploma IT student, you can study its codebase to learn how AI assists coding, contribute to the project, and potentially use it for class assignments or personal projects.  
+Impact: Low  
+Source: AIToolly  
+
+## Cybersecurity
+**Critical NemesIIS Vulnerability (CVE‑2026‑142748) Exploits ASP.NET on IIS**  
+What happened: Researchers disclosed a zero‑day flaw in Microsoft’s IIS web server that allows unauthenticated code execution on ASP.NET applications. The U.S. Department of Justice reported a breach that leveraged this vulnerability to steal database backups.  
+Why you should care: Most Indian colleges and small IT firms host web services on Windows Server/IIS; understanding this exploit helps you secure campus labs, internship projects, and any client sites you may support.  
+Impact: Medium  
+Source: atlabyte.com  
+
+**Critical D‑Link DIR‑615 Router Vulnerability (CVE‑2026‑154160, CVSS 10)**  
+What happened: A critical remote‑code‑execution flaw was found in the D‑Link DIR‑615 router firmware (function FUN_0042cf54 in /sbin/httpd). Exploitation grants attackers full control of the device and the internal network.  
+Why you should care: Many student hostels and small offices use affordable D‑Link routers; knowing the patch status and mitigation steps (firmware update, disabling remote management) protects your personal devices and any campus networking labs you work with.  
+Impact: Medium  
+Source: blacknote-intelligence.com  
+
+## India
+**MeitY Unveils India AI Governance Guidelines under IndiaAI Mission**  
+What happened: The Ministry of Electronics and Information Technology released a comprehensive framework outlining safe, inclusive, and responsible AI adoption across sectors. The guidelines align existing laws such as the IT Act, DPDPA, and IP statutes with AI applications.  
+Why you should care: Understanding these guidelines helps Diploma IT students anticipate compliance requirements for AI projects, internships, and future employment in Indian tech firms.  
+Impact: Medium  
+Source: MeitY – Digital India  
+
+**MeitY Launches Roadmap to Build India as a Global AI Talent and Innovation Hub**  
+What happened: MeitY announced a ₹10,371‑crore, five‑year roadmap under the IndiaAI Mission aimed at developing AI talent, research infrastructure, and trusted governance, with implementation through the Digital India Corporation.  
+Why you should care: The roadmap includes scholarship programs, skill‑development courses, and research grants that Diploma IT students can access to upskill in AI and secure funded projects or internships.  
+Impact: Medium  
+Source: The Policy Edge  
+
+## Learn
+**Harvard University – CS50’s Introduction to Computer Science**  
+What happened: Harvard’s CS50 course is offered online for free, with optional paid verified certificates; a free certificate is available after achieving 70% on problem sets and the final project.  
+Why you should care: Provides a solid foundation in programming, algorithms, and computer systems, recognized internationally and valuable for IT diploma students seeking strong fundamentals and resume credentials.  
+Impact: Medium  
+Source: learn.org  
+
+**NVIDIA Free Certificate Courses**  
+What happened: NVIDIA offers self‑paced, free online courses covering topics such as AI, data science, graphics, and accelerated computing, with certificates upon completion.  
+Why you should care: Aligns with industry‑relevant skills in emerging technologies, enhancing employability for Indian IT diploma graduates aiming for roles in AI, gaming, or cloud computing.  
+Impact: Medium  
+Source: NVIDIA Training  
+
+## Opportunities
+No opportunities items were provided.
+
+## Events Near You
+**GIFT City AI Summit – GIFT City, Gujarat**  
+What happened: The Gujarat AI Summit opened at GIFT City, focusing on artificial intelligence, digital infrastructure, and workforce preparation as part of the state’s pre‑Vibrant Gujarat 2027 agenda.  
+Why you should care: Attending provides exposure to emerging AI technologies, networking with industry leaders, and insight into Gujarat’s tech policy—valuable for a Diploma IT student looking to align skills with regional job opportunities.  
+Date/Time: (specific dates not provided in source)  
+Location: GIFT City, Gujarat  
+How to attend/register: Refer to the official summit website or the Just Ahmedabad announcement for registration details.  
+
+## Tools Worth Trying
+**Best Free AI Coding Assistants for Developers and Students**  
+What happened: A curated list highlights free AI coding assistants such as GitHub Copilot, Claude Code, Cursor, Codeium, Gemini Code Assist, and open‑source alternative Continue.dev, which can run local models via Ollama.  
+Why you should care: These tools can accelerate code writing, debugging, and learning for a Diploma IT student, offering free tiers and self‑hosted options that avoid vendor lock‑in and cost.  
+Impact: Low  
+Source: pranjulrathour.github.io  
+
+## Tech Outside AI
+**Nvidia AI Chip Lead Times Stretch, Potential Impact on GPU Availability**  
+What happened: Nvidia’s newest AI chips (B300, GB300, and workstation‑grade super‑chip sets) now have lead times of around 26 weeks, prompting the company to consider trimming shipments of the GeForce RTX 50 series and slowing the rollout of the upcoming RTX 60 series.  
+Why you should care: Extended lead times mean higher prices and limited stock for GPUs that many IT diploma projects rely on for development, testing, and learning about AI and graphics programming. Planning purchases early can avoid delays in coursework or internships that require GPU resources.  
+Impact: Medium  
+Source: AIBase  
+
+**Microsoft, Nvidia partner with Anthropic in multi‑billion AI deal**  
+What happened: Microsoft announced a strategic partnership with Nvidia and AI startup Anthropic, committing up to $30 billion in Azure compute and securing a 1 GW AI‑training capacity. The deal diversifies Microsoft’s AI portfolio beyond OpenAI.  
+Why you should care: Understanding major AI collaborations helps IT students anticipate emerging cloud services, GPU‑based workloads, and potential internship or certification pathways with Azure, Nvidia, or Anthropic technologies.  
+Impact: Medium.  
+Source: Yahoo Finance (CIO Dive)
+
+## My Action for Tomorrow
+Enroll in one of the free NVIDIA certification courses to gain documented skills in AI and accelerated computing.
+
+## If You Only Remember 3 Things
+- Gemini 3.1 Pro Preview is free on Google Cloud and ready for student projects.  
+- Patch or replace D‑Link DIR‑615 routers to prevent remote code execution.  
+- Apply for MeitY AI scholarships and skill‑development programs under the new ₹10,371‑crore roadmap.
