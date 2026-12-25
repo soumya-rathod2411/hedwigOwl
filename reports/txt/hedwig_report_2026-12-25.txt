@@ -1,0 +1,109 @@
+Hedwig's 9 PM Intelligence Report - Friday, 25 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**AI‑Powered Cyber Threats Dominate 2026 Landscape**  
+What happened: Recent industry reports highlight a surge in AI‑driven attacks, including generative‑model phishing, AI‑mutating malware, deep‑fake social engineering, automated vulnerability scanning and ransomware‑as‑a‑service.  
+Why you should care: Understanding these emerging techniques is essential for a Diploma IT student to focus studies on AI‑assisted security tools, secure coding practices, and incident response strategies that address dynamic threats.  
+Impact: Medium.  
+Source: Fortinet.  
+
+**India’s Digital Personal Data Protection Act (DPDP) 2023 and Rules 2025 mandate “reasonable security safeguards”, breach notification to the Data Protection Board and affected individuals, and penalties up to ₹250 crore for non‑compliance.**  
+What happened: The DPDP Act and the accompanying 2025 Rules now apply to every business handling digital personal data in India, imposing strict security, reporting and accountability obligations.  
+Why you should care: As a Diploma IT student entering the Indian tech workforce, you will need to design, develop, and maintain systems that meet these safeguards and be prepared to handle breach reporting in any future role.  
+Impact: Medium.  
+Source: Hackers4U  
+
+**Free Microsoft Certification Path with Exam Voucher (2026)** – Worth doing  
+What happened: A platform is offering self‑paced training covering AI, Azure, security and business solutions, plus a free exam voucher to obtain a Microsoft certification.  
+Why you should care: Microsoft certifications are widely recognized in Indian IT job markets; gaining one at no cost can strengthen your résumé and improve employability after a diploma.  
+Impact: Medium.  
+What to do: Register for the free training program and schedule the exam using the provided voucher.  
+Source: YouTube – “100% FREE Microsoft Certification Path 2026 | Free Exam Voucher”
+
+## AI
+**Google’s Gemini App for macOS Nears Launch**  
+What happened: Google is preparing to release a dedicated Gemini AI app for macOS, marking the first consumer product from its partnership with Apple.  
+Why you should care: Access to a powerful generative‑AI assistant on a Mac can aid coursework, coding projects and rapid prototyping for a Diploma IT student using Apple hardware.  
+Impact: Low.  
+Source: KMJ  
+
+## Developer World
+**MongoDB Database Tools 100.5.4 Released**  
+What happened: MongoDB announced version 100.5.4 of its Database Tools, adding fixes, support for new platforms (Debian 11, Ubuntu 22.04, RHEL 8.3) and updating the Go driver to 1.10.0.  
+Why you should care: The tools are used for importing, exporting, and managing MongoDB data; the new platform support aligns with common Linux environments used in Indian IT labs and internships.  
+Impact: Low  
+Source: MongoDB Community Hub  
+
+## Cybersecurity
+**AI‑Powered Cyber Threats Dominate 2026 Landscape**  
+What happened: Recent industry reports highlight a surge in AI‑driven attacks, including generative‑model phishing, AI‑mutating malware, and deep‑fake social engineering, as well as automated vulnerability scanning and ransomware‑as‑a‑service.  
+Why you should care: Understanding these emerging techniques is essential for a Diploma IT student to focus studies on AI‑assisted security tools, secure coding practices, and incident response strategies that address dynamic threats.  
+Impact: Medium.  
+Source: Fortinet.  
+
+## India
+**India’s Digital Personal Data Protection Act (DPDP) 2023 and Rules 2025 mandate “reasonable security safeguards”, breach notification to the Data Protection Board and affected individuals, and penalties up to ₹250 crore for non‑compliance.**  
+What happened: The DPDP Act and the accompanying 2025 Rules now apply to every business handling digital personal data in India, imposing strict security, reporting and accountability obligations.  
+Why you should care: As a Diploma IT student entering the Indian tech workforce, you will need to design, develop, and maintain systems that meet these safeguards and be prepared to handle breach reporting in any future role.  
+Impact: Medium.  
+Source: Hackers4U  
+
+**CERT‑In directive (2022) requires all entities to report cyber incidents within 6 hours and maintain detailed logs of security events.**  
+What happened: The Indian Computer Emergency Response Team (CERT‑In) issued a mandatory direction that any cyber incident must be reported to the agency within six hours of detection, and organizations must keep comprehensive incident logs.  
+Why you should care: Understanding this reporting timeline and log‑keeping practice is essential for internships or jobs in IT support, network administration, and software development, where compliance with national incident‑response standards is often required.  
+Impact: Low.  
+Source: GyanDesk  
+
+## Learn
+**Free Microsoft Certification Path with Exam Voucher (2026)** – Worth doing  
+What happened: A platform is offering self‑paced training covering AI, Azure, security and business solutions, plus a free exam voucher to obtain a Microsoft certification.  
+Why you should care: Microsoft certifications are widely recognized in Indian IT job markets; gaining one at no cost can strengthen your résumé and improve employability after a diploma.  
+Impact: Medium  
+Source: YouTube – “100% FREE Microsoft Certification Path 2026 | Free Exam Voucher”
+
+**Harvard CS50 Introduction to Artificial Intelligence (Free Certificate)** – Worth doing  
+What happened: Harvard’s CS50 AI course, teaching AI fundamentals with Python, is available online for free and includes a certificate upon completion.  
+Why you should care: The course provides a solid foundation in AI concepts and programming, valuable for diploma students aiming to enter software development or data science roles.  
+Impact: Medium  
+Source: YouTube – “Harvard CS50 AI for Free: How to Earn the Free Certificate (Student Guide)”
+
+## Opportunities
+**PG Scholarship for SC/ST Students for Pursuing Professional Courses (PGSPROF)**  
+What happened: The Indian government announced a scholarship for SC/ST candidates who have completed a graduate degree and are enrolling in full‑time postgraduate professional programmes at recognized universities. The scheme sets an upper age limit of 45 for men and 50 for women.  
+Why you should care: As a Diploma IT student planning to upgrade to a postgraduate degree in fields like Computer Science or Information Technology, this scholarship can substantially reduce tuition costs if you belong to the SC/ST category.  
+Impact: Medium  
+Source: India Science, Technology & Innovation – ISTI Portal  
+
+**Corporate Research Fellowships for Indian Students**  
+What happened: Several tech companies are offering research fellowships covering areas such as machine learning, natural language processing, computer vision, quantum computing, algorithms, privacy and security, and human‑computer interaction. These fellowships target Indian students enrolled in PhD programmes, but many also accept final‑year undergraduates or master’s students for short‑term research projects.  
+Why you should care: Participation can provide hands‑on experience with cutting‑edge technologies, mentorship from industry experts, and potential pathways to internships or full‑time roles in leading tech firms—valuable for a Diploma IT graduate seeking practical exposure.  
+Impact: Medium  
+Source: KGC – Employer‑Sponsored Scholarships and Corporate Fellowships for Indian Students  
+
+## Events Near You
+No in‑person tech events, conferences, meetups, exhibitions, or summits were found scheduled in Gandhinagar, Ahmedabad, or GIFT City, Gujarat for the relevant timeframe.
+
+## Tools Worth Trying
+No candidate tools meeting the criteria were provided.
+
+## Tech Outside AI
+**AMD Announces Instinct MI325X AI Accelerator, Plans MI350 Series for 2025**  
+What happened: AMD unveiled its new Instinct MI325X accelerator, slated for release in Q4 2024, and previewed the upcoming MI350 series based on the CDNA4 architecture for launch next year.  
+Why you should care: Understanding the specifications of cutting‑edge GPUs (HBM3E memory, high bandwidth) helps you evaluate hardware requirements for AI projects and prepares you for future job roles in data‑center or AI development that may use such accelerators.  
+Impact: Medium  
+Source: Tom's Hardware  
+
+**Microsoft Introduces Maia 200 AI Inference Accelerator**  
+What happened: Microsoft released the Maia 200 accelerator, built on TSMC’s 3‑nm process, featuring FP8/FP4 tensor cores, 216 GB HBM3e memory delivering 7 TB/s bandwidth, and 272 MB on‑chip SRAM, with an accompanying SDK preview for Azure integration.  
+Why you should care: The Maia 200’s architecture and SDK provide a practical platform for learning AI inference optimization on specialized hardware, valuable for coursework or projects that target cloud‑based AI services.  
+Impact: Medium  
+Source: Embedded.com
+
+## My Action for Tomorrow
+Enroll in the free Microsoft certification program and begin the first training module.
+
+## If You Only Remember 3 Things
+- AI‑driven cyber attacks are rising; prioritize learning AI‑assisted security defenses.  
+- The DPDP Act and 2025 Rules enforce strict data‑protection duties and breach reporting in India.  
+- A free Microsoft certification can boost employability; act now to claim the voucher.
