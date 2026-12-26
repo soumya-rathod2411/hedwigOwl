@@ -1,0 +1,124 @@
+Hedwig's 9 PM Intelligence Report - Saturday, 26 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Google Gemini Code Assist introduces Agent Mode and IDE enhancements**  
+What happened: In June 2025 Google released Gemini Code Assist’s Agent Mode, an AI pair‑programmer that can analyze an entire codebase and automatically implement new features, plus tighter IDE integration for contextual control and faster chat responses.  
+Why you should care: The tool can accelerate project work for diploma‑level programming assignments and internships, allowing you to prototype features faster and learn best‑practice code structures without extensive manual searching.  
+Impact: Medium  
+Source: blog.google  
+
+**CERT‑In Issues Critical‑Severity Advisories for SAP and Oracle Products**  
+What happened: On 17‑18 December 2026 CERT‑In released advisories CIAD‑2026‑0065 and CIAD‑2026‑0066 highlighting critical flaws in multiple SAP ERP modules and 22 Oracle product families, urging immediate application of vendor patches released 2 December 2026.  
+Why you should care: Enterprises and campus labs in India frequently run SAP and Oracle software; unpatched systems expose student projects and internships to data breaches and downtime. Prompt patching safeguards hands‑on labs and aligns with industry best practices expected by future employers.  
+Impact: Medium  
+Source: affixcenter.com  
+
+**Arm Announces Cortex‑A320 + Ethos‑U85 Edge‑AI Platform for IoT**  
+What happened: Arm unveiled the Armv9 edge‑AI platform, pairing the new Cortex‑A320 application CPU with the Ethos‑U85 neural‑processing unit. The platform is a reference design for chipmakers to integrate into SoCs, targeting on‑device AI models with over a billion parameters.  
+Why you should care: Understanding this architecture helps Diploma IT students grasp modern edge‑computing hardware trends, useful for projects, internships, or future job roles in IoT and AI hardware development in India.  
+Impact: Medium  
+Source: sekin.in.
+
+## AI
+**Google Gemini Code Assist introduces Agent Mode and IDE enhancements**  
+What happened: In June 2025 Google released Gemini Code Assist’s Agent Mode, an AI pair‑programmer that can analyze an entire codebase and automatically implement new features, plus tighter IDE integration for contextual control and faster chat responses.  
+Why you should care: The tool can accelerate project work for diploma‑level programming assignments and internships, allowing you to prototype features faster and learn best‑practice code structures without extensive manual searching.  
+Impact: Medium  
+Source: blog.google  
+
+**Google’s Jules AI Coding Assistant adds persistent memory and file selector**  
+What happened: An upcoming update adds repository‑specific persistent memory and a file selector, enabling Jules to retain context across sessions and accurately reference files during coding assistance.  
+Why you should care: Persistent memory reduces repeated prompt work, making Jules a more reliable tutor for learning new languages or frameworks common in Indian IT curricula and campus projects.  
+Impact: Medium  
+Source: opentools.ai  
+
+## Developer World
+**Zeabur launches AI‑powered DevOps platform for unified app deployment**  
+What happened: Zeabur introduced an AI‑driven service that lets users deploy front‑end frameworks (e.g., Next.js), back‑ends (e.g., Python FastAPI) and databases (PostgreSQL, Redis) within a single project, reducing the need to manage multiple providers.  
+Why you should care: The platform offers a framework‑agnostic, one‑stop deployment solution that can simplify lab projects and internships for Diploma IT students in India, allowing faster prototyping without juggling Vercel, Netlify, or separate DB hosts.  
+Impact: Medium.  
+Source: skywork.ai  
+
+## Cybersecurity
+**CERT‑In Issues Critical‑Severity Advisories for SAP and Oracle Products**  
+What happened: On 17‑18 December 2026 CERT‑In released advisories CIAD‑2026‑0065 and CIAD‑2026‑0066 highlighting critical flaws in multiple SAP ERP modules and 22 Oracle product families, urging immediate application of vendor patches released 2 December 2026.  
+Why you should care: Enterprises and campus labs in India frequently run SAP and Oracle software; unpatched systems expose student projects and internships to data breaches and downtime. Prompt patching safeguards hands‑on labs and aligns with industry best practices expected by future employers.  
+Impact: Medium  
+Source: affixcenter.com  
+
+**CERT‑In Mandates 12‑Hour Patch Window for Internet‑Exposed Systems**  
+What happened: On 26 May 2026 CERT‑In issued new guidelines requiring organizations to apply patches for critical vulnerabilities on internet‑facing assets within 12 hours of disclosure, citing rapid AI‑driven exploitation.  
+Why you should care: As a Diploma IT student you will likely manage or access cloud services, web servers, or IoT devices; adhering to the 12‑hour rule will prevent compromise of student projects and demonstrate compliance awareness valued by recruiters.  
+Impact: Medium  
+Source: thecybersignal.com  
+
+## India
+**Govt Rolls Out Rs. 203 Crore TDIP Scheme to Boost 6G Innovation**  
+What happened: The Ministry of Communications launched a revised Technology Development and Investment Promotion (TDIP) scheme with a Rs 203 crore outlay for 2026‑31 to strengthen India’s role in global telecom standard‑setting and accelerate indigenous 6G research.  
+Why you should care: As a Diploma IT student, early exposure to 6G concepts and potential funding avenues can guide project choices, internships, or startup ideas in emerging telecom technologies.  
+Impact: Medium  
+Source: IBEF  
+
+**India Picks 19 Fund Managers Under RDI Scheme, Commits ₹7,131 Crore**  
+What happened: The government approved 19 fund managers under the ₹1 lakh crore Research, Development and Innovation (RDI) scheme, earmarking ₹7,131 crore to fund high‑risk tech research and attract private investment.  
+Why you should care: The RDI scheme will fund deep‑tech projects and startups, creating internship, research assistant, and funding opportunities for students aiming to work on cutting‑edge IT and software innovations.  
+Impact: Medium  
+Source: CIOL  
+
+## Learn
+**Harvard University – CS50’s Introduction to Programming with Python (CS50P) now available free online**  
+What happened: Harvard’s CS50P course, a beginner‑friendly Python programming curriculum, has been released for free on the university’s edX platform and on YouTube in multiple regional languages.  
+Why you should care: The syllabus covers fundamentals of Python, data structures, debugging, and basic software development practices, aligning with the core topics of an Indian Diploma in IT and providing a recognized credential from a world‑class institution.  
+Impact: Medium  
+Source: YouTube – Mana AI Telugu  
+
+**MIT OpenCourseWare – Free “Introduction to Computer Science and Programming” (6.0001) video series**  
+What happened: MIT’s foundational CS course 6.0001, covering Python programming, algorithms, and problem‑solving, is freely accessible via MIT OpenCourseWare and linked YouTube channels.  
+Why you should care: The course offers rigorous, university‑level instruction that complements diploma coursework, helping you build a solid programming base and prepare for technical interviews or higher studies.  
+Impact: Medium  
+Source: YouTube – Huzzatul Islam Taha  
+
+## Opportunities
+**MLH Fellowship – 12‑week Open‑Source Engineering Program**  
+What happened: Major League Hacking (MLH) runs a 12‑week fellowship each season (Fall, Spring, Summer) where students join a pod to contribute to open‑source projects for partner companies, receiving a stipend and mentorship.  
+Why you should care: Offers hands‑on software development experience, a stipend, and a résumé‑boosting credential that aligns with diploma‑level IT curricula.  
+Impact: Medium  
+Source: codecompasss.github.io  
+
+## Events Near You
+No in‑person tech events were found for Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+
+## Tools Worth Trying
+**Top 10 Free API Platforms for Developers in 2026**  
+What happened: A blog post released a curated list of ten free API services covering categories such as weather, AI, news, and data visualization, all usable without credit‑card sign‑up or enterprise contracts.  
+Why you should care: Access to free, well‑documented APIs lets a Diploma IT student quickly prototype class projects, build portfolio apps, and practice integration skills without incurring costs.  
+Impact: Medium  
+Source: Hanzla Baig Blog  
+
+**Claude Certified Developer Foundations (CCDV‑F) Certification Course**  
+What happened: freeCodeCamp.org announced a certification program that prepares learners for Anthropic’s Claude Certified Developer – Foundations exam, covering prompt engineering, API usage, and AI‑driven application development.  
+Why you should care: Earning this certification demonstrates competency in using a leading LLM platform, a skill increasingly demanded in Indian tech internships and entry‑level dev roles.  
+Impact: Medium  
+Source: freeCodeCamp.org  
+
+## Tech Outside AI
+**Arm Announces Cortex‑A320 + Ethos‑U85 Edge‑AI Platform for IoT**  
+What happened: Arm unveiled the Armv9 edge‑AI platform, pairing the new Cortex‑A320 application CPU with the Ethos‑U85 neural‑processing unit. The platform is a reference design for chipmakers to integrate into SoCs, targeting on‑device AI models with over a billion parameters.  
+Why you should care: Understanding this architecture helps Diploma IT students grasp modern edge‑computing hardware trends, useful for projects, internships, or future job roles in IoT and AI hardware development in India.  
+Impact: Medium.  
+Source: sekin.in.  
+
+**Global Semiconductor Market Expected to Reach $1 Trillion by 2030**  
+What happened: The SEMI report projects the worldwide semiconductor industry to surpass $1 trillion in revenue by 2030, driven by rising demand in AI, automotive and IoT sectors and increased R&D and advanced manufacturing investments.  
+Why you should care: The rapid growth signals strong job prospects and a need for skilled technicians and engineers, making semiconductor fundamentals a priority area for IT diplomas and future employment.  
+Impact: Medium  
+Source: electronicsera.in
+
+## My Action for Tomorrow
+Set up a test environment using Google Gemini Code Assist’s Agent Mode to prototype a small feature in your current assignment, documenting any time saved versus manual coding.
+
+## If You Only Remember 3 Things
+- Gemini Code Assist’s Agent Mode can auto‑implement features across a codebase, speeding up assignments.  
+- CERT‑In’s December 2026 advisories demand immediate patching of SAP and Oracle systems used in labs.  
+- Arm’s new Cortex‑A320/Ethos‑U85 edge‑AI platform defines emerging hardware trends relevant to IoT projects.
