@@ -1,0 +1,104 @@
+Hedwig's 9 PM Intelligence Report - Sunday, 27 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Critical client‑side vulnerability discovered in libssh2 (CVE‑2026‑55200)**  
+What happened: A severe vulnerability in the widely used libssh2 library was disclosed, with a publicly available proof‑of‑concept exploit that could allow remote code execution on any application using the library.  
+Why you should care: Many open‑source networking and IoT projects taught in Indian IT diploma programs rely on libssh2; understanding and patching this flaw is essential for secure coding practices and exam projects.  
+Impact: Medium  
+Source: Virusis Blog  
+
+**GitHub Copilot Free Tier Now Available in VS Code**  
+What happened: Microsoft has made GitHub Copilot free for VS Code users, offering 2,000 code completions and 50 chat messages each month. The AI reads the entire file for context, delivering more natural suggestions for scaffolding, boilerplate, and unit tests.  
+Why you should care: As a Diploma IT student, you can accelerate coding assignments and practice writing clean code without any cost, while staying within the tools (VS Code) you already use.  
+Impact: Medium  
+Source: dev.to  
+
+**CODERAVE 2.0 – National‑Level Student Hackathon 2027**  
+What happened: A nationwide hackathon inviting student innovators, programmers and developers to build real‑world technology solutions, scheduled for 2027.  
+Why you should care: Participation offers exposure to large‑scale project development, networking with industry mentors, and a platform to showcase skills to potential recruiters—valuable for a Diploma IT student aiming to strengthen a portfolio.  
+Impact: Medium  
+Source: Instagram – Internship Connect India
+
+## AI
+**Qwen4-35B-A3B Harness Adapter Improves Agentic Coding Efficiency**  
+What happened: Hugging Face released the Qwen4-35B-A3B Harness Adapter, a plugin that enhances the coding capabilities of the Qwen4-35B model by enabling more efficient tool‑use and code generation.  
+Why you should care: The adapter can be integrated into common Python IDEs or cloud notebooks, giving Diploma‑level IT students a free, high‑performance coding assistant for assignments, projects, and learning new programming languages without needing expensive hardware.  
+Impact: Low  
+Source: Hugging Face (via AI‑NEWS)
+
+## Developer World
+No items.
+
+## Cybersecurity
+**Critical client‑side vulnerability discovered in libssh2 (CVE‑2026‑55200)**  
+What happened: A severe vulnerability in the widely used libssh2 library was disclosed, with a publicly available proof‑of‑concept exploit that could allow remote code execution on any application using the library.  
+Why you should care: Many open‑source networking and IoT projects taught in Indian IT diploma programs rely on libssh2; understanding and patching this flaw is essential for secure coding practices and exam projects.  
+Impact: Medium  
+Source: Virusis Blog
+
+## India
+No items.
+
+## Learn
+**Free “Yuva AI for All” online course by NIELIT** – Worth doing  
+What happened: The National Institute of Electronics & Information Technology (NIELIT), a government body, launched “Yuva AI for All,” a completely free, self‑paced online course covering AI fundamentals and practical tools.  
+Why you should care: The diploma curriculum includes AI basics; completing this accredited government course adds a recognized certificate to your resume without any cost.  
+
+**Alison free online certifications** – Maybe  
+What happened: Alison offers a wide range of free, self‑paced courses—including IT fundamentals, programming, networking, and cybersecurity—created by industry experts, with optional paid certificates.  
+Why you should care: These courses align with core subjects of a Diploma in IT and provide additional skills and a certificate that can be added to job applications or internships.  
+
+## Opportunities
+**CODERAVE 2.0 – National‑Level Student Hackathon 2027**  
+What happened: A nationwide hackathon inviting student innovators, programmers and developers to build real‑world technology solutions, scheduled for 2027.  
+Why you should care: Participation offers exposure to large‑scale project development, networking with industry mentors, and a platform to showcase skills to potential recruiters—valuable for a Diploma IT student aiming to strengthen a portfolio.  
+Impact: Medium  
+Source: Instagram – Internship Connect India  
+
+**StoxraHack 2026 – India’s Student FinTech & AI Trading Hackathon**  
+What happened: A fintech‑focused hackathon hosted by IIMT University, offering free entry, certificates, and internship opportunities with Stoxra for participants who demonstrate innovation, technical implementation, and business potential.  
+Why you should care: The event provides hands‑on experience with financial technology and AI trading tools, plus a direct pathway to internships, aligning with the practical skill requirements of a Diploma IT curriculum.  
+Impact: Medium  
+Source: Unstop.com
+
+## Events Near You
+**Claude Code Build Day – 6 Dec 2026, GIFT City, Gandhinagar**  
+What happened: A free, one‑day tech gathering organized by Claude Community Events and Mehul Patel, scheduled for 3 PM–9 PM on 6 December 2026 at Gujarat International Finance Tec‑City.  
+Why you should care: Provides a local platform for hands‑on coding sessions, networking with peers and industry contacts, and exposure to emerging development tools—valuable for a Diploma IT student seeking practical experience and mentorship.  
+Impact: Low  
+Source: ahmedabad2go.in
+
+## Tools Worth Trying
+**GitHub Copilot Free Tier Now Available in VS Code**  
+What happened: Microsoft has made GitHub Copilot free for VS Code users, offering 2,000 code completions and 50 chat messages each month. The AI reads the entire file for context, delivering more natural suggestions for scaffolding, boilerplate, and unit tests.  
+Why you should care: As a Diploma IT student, you can accelerate coding assignments and practice writing clean code without any cost, while staying within the tools (VS Code) you already use.  
+Impact: Medium  
+Source: dev.to  
+
+**Google Gemini 4 Hydrogen AI Coding Model – Free API for VS Code**  
+What happened: Google released Gemini 4 Hydrogen, an AI coding model with a free API key that can be integrated directly into VS Code for code completions and suggestions.  
+Why you should care: Gives students access to a cutting‑edge, cloud‑based AI coder at no cost, useful for learning new languages and experimenting with AI‑assisted development.  
+Impact: Medium  
+Source: YouTube (HMA WebCode)
+
+## Tech Outside AI
+**Nvidia unveils H100 GPU to boost AI computing**  
+What happened: Nvidia announced its new H100 graphics processing unit, built on a 4‑nm process, promising significantly higher speeds for AI algorithms.  
+Why you should care: Understanding the capabilities of cutting‑edge GPUs is essential for IT diploma projects involving machine learning, edge AI, or hardware‑accelerated software development.  
+Impact: Medium  
+Source: Economic Times  
+
+**Microsoft Azure adds Anthropic Claude models alongside OpenAI GPT**  
+What happened: Microsoft announced that Anthropic’s Claude family of large language models is now available on Azure, making Azure the only cloud platform that offers both Anthropic and OpenAI generative AI services.  
+Why you should care: Access to multiple leading LLM providers on a single cloud platform lets you experiment with different model capabilities for projects, coursework, or internships without needing separate accounts or infrastructure.  
+Impact: Medium  
+Source: YouTube (AI Pulse)
+
+## My Action for Tomorrow
+Update all libssh2 dependencies in your current projects to the latest patched version and verify the fix with the provided CVE advisory.
+
+## If You Only Remember 3 Things
+- Patch libssh2 immediately to avoid remote code execution risks in coursework projects.  
+- Leverage the free GitHub Copilot tier in VS Code to speed up coding and learn best practices.  
+- Consider registering for CODERAVE 2.0 to gain project experience and industry visibility.

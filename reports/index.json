@@ -509,5 +509,12 @@
     "txt": "hedwig_report_2026-12-26.txt",
     "generated_at": "2026-12-26T22:23:51.984833+05:30",
     "preview": "Google Gemini Code Assist introduces Agent Mode and IDE enhancements**"
+  },
+  {
+    "date": "2026-12-27",
+    "pdf": "hedwig_report_2026-12-27.pdf",
+    "txt": "hedwig_report_2026-12-27.txt",
+    "generated_at": "2026-12-27T22:54:58.839822+05:30",
+    "preview": "Critical client\u2011side vulnerability discovered in libssh2 (CVE\u20112026\u201155200)**"
   }
 ]
