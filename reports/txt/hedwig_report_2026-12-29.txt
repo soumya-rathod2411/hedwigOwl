@@ -1,0 +1,89 @@
+Hedwig's 9 PM Intelligence Report - Tuesday, 29 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**After White House announcement, top tech companies form AI partnership**  
+What happened: Anthropic, Google, Microsoft and OpenAI announced the Frontier Model Forum, an industry group aimed at developing safe and responsible frontier AI models.  
+Why you should care: Understanding the direction of AI governance and the major players’ collaboration helps inform your learning focus and future job opportunities in AI development.  
+Impact: Medium  
+Source: IAPP  
+
+**MongoDB Database Tools 100.13.0 Released**  
+What happened: MongoDB announced version 100.13.0 of its Database Tools, adding support for Server 8.2.0 and fixing security vulnerabilities; the `mongorestore` autoIndexId option is now ignored for 8.2.0+.  
+Why you should care: The tools are essential for backing up and restoring data in MongoDB projects, a common requirement in IT diploma curricula and internship tasks; the update ensures compatibility with the latest server version and improves security.  
+Impact: Medium  
+Source: MongoDB Community Hub  
+
+**ASUS Announces UGen300 USB AI Accelerator**  
+What happened: ASUS released the UGen300, a USB‑C AI accelerator featuring a Hailo‑10H processor delivering 40 TOPS for running large language and vision models on edge devices.  
+Why you should care: The plug‑and‑play device enables a diploma‑level IT student to experiment with generative AI locally on a laptop or desktop without needing a dedicated GPU, supporting frameworks such as TensorFlow and PyTorch on Windows, Linux and Android.  
+Impact: Medium  
+Source: ASUS Pressroom
+
+## AI
+- **After White House announcement, top tech companies form AI partnership**  
+  What happened: Anthropic, Google, Microsoft and OpenAI announced the Frontier Model Forum, an industry group aimed at developing safe and responsible frontier AI models.  
+  Why you should care: Understanding the direction of AI governance and the major players’ collaboration helps inform your learning focus and future job opportunities in AI development.  
+  Impact: Medium  
+  Source: IAPP  
+
+## Developer World
+- **MongoDB Database Tools 100.13.0 Released**  
+  What happened: MongoDB announced version 100.13.0 of its Database Tools, adding support for Server 8.2.0 and fixing security vulnerabilities; the `mongorestore` autoIndexId option is now ignored for 8.2.0+.  
+  Why you should care: The tools are essential for backing up and restoring data in MongoDB projects, a common requirement in IT diploma curricula and internship tasks; the update ensures compatibility with the latest server version and improves security.  
+  Impact: Medium  
+  Source: MongoDB Community Hub  
+
+- **Toolclove Highlights 8 New Developer Tools (Nov 2026)**  
+  What happened: Toolclove published a roundup of eight recently launched developer tools targeting SQL databases, server management, and bug reporting, including a schema‑change preview client and an AI‑assisted bug recorder.  
+  Why you should care: Familiarity with these utilities can streamline database development, debugging, and documentation work that you’ll encounter in coursework and junior‑level developer roles.  
+  Impact: Medium  
+  Source: Toolclove Blog  
+
+## Cybersecurity
+- **Top Cybersecurity Trends for 2026 and Beyond – AI Integration**  
+  What happened: A 2024 blog post outlines that both attackers and defenders are increasingly using artificial intelligence and machine learning to automate phishing, evade defenses, detect anomalies, predict threats, and automate incident response.  
+  Why you should care: Understanding AI‑driven attack methods and defensive tools is essential for a Diploma IT student to stay current with industry‑standard security practices and to be marketable for entry‑level security roles in India.  
+  Impact: Medium.  
+  Source: Atlassystems Blog.
+
+## India
+No candidate items fit this section.
+
+## Learn
+- **Google Cloud Machine Learning and Artificial Intelligence Learning Path – Free AI Certification** – eWeek reports that Google Cloud offers a free, structured learning path covering generative AI, ML workflows, model deployment and related tools for beginners to advanced users. (Worth doing)  
+- **Microsoft Learn – 100% Free Courses with Certificates (AI, Python, Power BI, Cloud)** – Highlighted by a YouTube channel, these courses provide free certifications in AI fundamentals, Python, Power BI, and Azure cloud services. (Maybe)
+
+## Opportunities
+No candidate items fit this section.
+
+## Events Near You
+No in‑person tech events were found in Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+
+## Tools Worth Trying
+- **VS Code + Live Share Extension**  
+  What happened: Visual Studio Code, a free open‑source IDE, added the Live Share extension that enables real‑time collaborative coding, debugging, and sharing of terminals and servers with peers.  
+  Why you should care: Enables diploma‑level IT students in India to work together on lab projects, pair‑program with classmates or mentors, and get instant feedback without needing physical proximity.  
+  Impact: Medium  
+  Source: flatlogic.com  
+
+## Tech Outside AI
+- **ASUS Announces UGen300 USB AI Accelerator**  
+  What happened: ASUS released the UGen300, a USB‑C AI accelerator featuring a Hailo‑10H processor delivering 40 TOPS for running large language and vision models on edge devices.  
+  Why you should care: The plug‑and‑play device enables a diploma‑level IT student to experiment with generative AI locally on a laptop or desktop without needing a dedicated GPU, supporting frameworks such as TensorFlow and PyTorch on Windows, Linux and Android.  
+  Impact: Medium  
+  Source: ASUS Pressroom  
+
+- **Meta and IBM launch AI Alliance to foster Big Tech dialogues**  
+  What happened: Meta Platforms and IBM launched an AI Alliance that brings together over 50 corporations, startups, and universities to promote an open model of AI development.  
+  Why you should care: Participation in such alliances signals growing demand for AI skills and may lead to internship or collaborative project opportunities for students.  
+  Impact: Medium  
+  Source: Yahoo Finance
+
+## My Action for Tomorrow
+Download and install the latest MongoDB Database Tools 100.13.0 on your development workstation to ensure compatibility with upcoming server versions used in coursework.
+
+## If You Only Remember 3 Things
+- Major AI firms are consolidating governance efforts via the Frontier Model Forum.  
+- MongoDB’s toolset update adds Server 8.2.0 support and patches security issues.  
+- ASUS’s UGen300 offers affordable edge AI acceleration for student projects.
