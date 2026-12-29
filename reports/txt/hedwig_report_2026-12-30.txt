@@ -1,0 +1,102 @@
+Hedwig's 9 PM Intelligence Report - Wednesday, 30 December 2026
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**Windows Security Risk Exploited in India – CERT‑In Urges Emergency Patch**  
+What happened: CERT‑In issued a high‑severity advisory (CIAD‑2025‑0043) warning that a critical flaw in Microsoft Windows is being actively exploited in India, and recommends immediate patching.  
+Why you should care: Diploma IT labs and coursework often run on Windows; an unpatched system can lead to data loss, credential theft, and interruption of studies.  
+Impact: Medium  
+What to do: Apply the latest Windows security updates on all devices used for coursework without delay.  
+Source: Mashable; India TV News  
+
+**Android Vulnerability – CERT‑In Advises Immediate Update**  
+What happened: CERT‑In released an advisory flagging a serious remote‑code‑execution vulnerability in Android, urging users to install security patches dated 5 January 2026 or later.  
+Why you should care: Many students develop and test mobile applications; an unpatched phone can expose personal data and compromise development tools.  
+Impact: Medium  
+What to do: Update all Android devices to the January 2026 security patch or later before continuing any development work.  
+Source: Mashable; India TV News  
+
+**Free “Elements of AI” course – University of Helsinki & MinnaLearn**  
+What happened: A free online introductory AI course, “Elements of AI,” was launched by the University of Helsinki and MinnaLearn, requiring no prior coding or mathematics.  
+Why you should care: Provides a structured, beginner‑friendly foundation in AI concepts that aligns with many Diploma IT curricula and enhances employability in AI‑related roles.  
+Impact: Medium  
+Source: YouTube – Hired Before Lunch
+
+## AI
+**Ponytail AI Coding Assistant Review Highlights Minimal Coding for Faster Task Completion**  
+What happened: A short video review showcases Ponytail, an AI‑powered coding assistant that claims to reduce code volume by up to 53 % and streamline development tasks.  
+Why you should care: Diploma IT students can use Ponytail to accelerate learning of programming concepts, produce cleaner code faster, and free time for deeper study or project work.  
+Impact: Low  
+Source: AI by Arjun Dayaveer (YouTube)
+
+## Developer World
+No relevant items.
+
+## Cybersecurity
+**Windows Security Risk Exploited in India – CERT‑In Urges Emergency Patch**  
+What happened: CERT‑In issued a high‑severity advisory (CIAD‑2025‑0043) warning that a critical flaw in Microsoft Windows is being actively exploited in India, and recommends immediate patching.  
+Why you should care: As a Diploma IT student, many labs and coursework rely on Windows environments; unpatched systems risk data loss, credential theft, and interruption of studies.  
+Impact: Medium  
+
+**Android Vulnerability – CERT‑In Advises Immediate Update**  
+What happened: CERT‑In released an advisory flagging a serious remote‑code‑execution vulnerability in Android, urging users to install security patches dated 5 January 2026 or later.  
+Why you should care: Mobile development and testing are common in IT curricula; using an unpatched device can expose personal data and compromise development tools.  
+Impact: Medium  
+
+Source: Mashable; India TV News
+
+## India
+No relevant items.
+
+## Learn
+**Free “Elements of AI” course – University of Helsinki & MinnaLearn**  
+What happened: A free online introductory AI course, “Elements of AI,” was launched by the University of Helsinki and MinnaLearn, requiring no prior coding or mathematics.  
+Why you should care: Provides a structured, beginner‑friendly foundation in AI concepts that aligns with many Diploma IT curricula and enhances employability in AI‑related roles.  
+Impact: Medium  
+Source: YouTube – Hired Before Lunch  
+
+**Curated list of free developer learning platforms**  
+What happened: A short video outlines a set of free learning resources for developers, including freeCodeCamp, MDN Web Docs, and various university‑level courses.  
+Why you should care: Consolidates reputable, no‑cost platforms where a Diploma IT student can practice programming, web development, and other core IT skills without spending on paid courses.  
+Impact: Medium  
+Source: YouTube – Deal Stacks
+
+## Opportunities
+**FOSSEE Summer Fellowship**  
+What happened: The FOSSEE Summer Fellowship offers Indian university students a stipend to work on open‑source projects developed by the FOSSEE community during the summer months.  
+Why you should care: Provides practical experience in open‑source development, a stipend, and a credential that strengthens a Diploma IT résumé.  
+Impact: Medium  
+Source: lets-code.co.in  
+
+**JGEC Winter of Code**  
+What happened: The JGEC Winter of Code is an open‑source coding program running in the winter months, offering certificates and swag to participants who contribute to various projects.  
+Why you should care: Open to all students, it gives hands‑on coding experience, recognition, and networking opportunities valuable for a Diploma IT student.  
+Impact: Medium  
+Source: lets-code.co.in
+
+## Events Near You
+No in‑person tech events found in Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+
+## Tools Worth Trying
+No relevant items.
+
+## Tech Outside AI
+**Arm Unveils World’s First Armv9 Edge AI Platform Featuring Cortex‑A320 and Ethos‑U85 NPU**  
+What happened: Arm announced the Armv9 edge AI platform, incorporating the new Cortex‑A320 CPU and Ethos‑U85 neural‑processing unit, capable of running AI models exceeding one billion parameters on‑device.  
+Why you should care: The platform sets a new performance‑per‑watt benchmark for IoT and edge devices, aligning with the hardware knowledge required for modern IT curricula and future‑proofing project work.  
+Impact: Medium  
+Source: Arm Newsroom  
+
+**Amlogic Launches C305X2 and A123X 6nm Edge AI SoCs Built on Cortex‑A320**  
+What happened: Amlogic introduced two 6 nm SoCs, the C305X2 and A123X, both powered by the ultra‑efficient Cortex‑A320 CPU, targeting the expanding edge‑AI ecosystem.  
+Why you should care: These SoCs provide affordable, low‑power hardware options for student labs and prototype development, enabling hands‑on experience with cutting‑edge AI acceleration.  
+Impact: Medium  
+Source: Amlogic Partner News
+
+## My Action for Tomorrow
+Update Windows and Android devices used for coursework to the latest security patches released in January 2026.
+
+## If You Only Remember 3 Things
+- Apply critical Windows and Android security updates immediately to protect lab environments.  
+- Leverage the free “Elements of AI” course to build foundational AI knowledge.  
+- Monitor CERT‑In advisories for ongoing security requirements.
