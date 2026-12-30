@@ -2,101 +2,107 @@ Hedwig's 9 PM Intelligence Report - Wednesday, 30 December 2026
 ============================================================
 
 ## 3 Things I Absolutely Should Know Today
-**Windows Security Risk Exploited in India – CERT‑In Urges Emergency Patch**  
-What happened: CERT‑In issued a high‑severity advisory (CIAD‑2025‑0043) warning that a critical flaw in Microsoft Windows is being actively exploited in India, and recommends immediate patching.  
-Why you should care: Diploma IT labs and coursework often run on Windows; an unpatched system can lead to data loss, credential theft, and interruption of studies.  
-Impact: Medium  
-What to do: Apply the latest Windows security updates on all devices used for coursework without delay.  
-Source: Mashable; India TV News  
+**Google launches Gemini 4 Hydrogen, a fast agentic model priced at $1.50 / $7.50 per 1M tokens**  
+What happened: Google released Gemini 4 Hydrogen on 12 Nov 2026, positioning it as a rapid‑execution, agentic AI model for diverse workflows and offering a flat token‑pricing scheme of $1.50 per 1 M input tokens and $7.50 per 1 M output tokens.  
+Why you should care: The low cost and ready‑to‑use API make it practical for diploma‑level projects, prototypes, and campus hackathons where budget constraints limit access to high‑end models.  
+Impact: Low  
+Source: theagenticweekly.com  
 
-**Android Vulnerability – CERT‑In Advises Immediate Update**  
-What happened: CERT‑In released an advisory flagging a serious remote‑code‑execution vulnerability in Android, urging users to install security patches dated 5 January 2026 or later.  
-Why you should care: Many students develop and test mobile applications; an unpatched phone can expose personal data and compromise development tools.  
+**jcode: New Programming Agent Framework Hits GitHub Trending**  
+What happened: The open‑source “jcode” framework entered GitHub’s Trending list on May 1, 2026, indicating rapid community adoption and a stable release cycle.  
+Why you should care: As a Diploma IT student, learning a modern programming‑agent framework can deepen your understanding of AI‑assisted coding, a skill increasingly demanded in Indian software firms and startups.  
 Impact: Medium  
-What to do: Update all Android devices to the January 2026 security patch or later before continuing any development work.  
-Source: Mashable; India TV News  
+Source: AIToolly  
 
-**Free “Elements of AI” course – University of Helsinki & MinnaLearn**  
-What happened: A free online introductory AI course, “Elements of AI,” was launched by the University of Helsinki and MinnaLearn, requiring no prior coding or mathematics.  
-Why you should care: Provides a structured, beginner‑friendly foundation in AI concepts that aligns with many Diploma IT curricula and enhances employability in AI‑related roles.  
+**GitHub Copilot expands free tier for students**  
+What happened: GitHub Copilot now offers a free tier that provides 2,000 code completions per month without requiring a credit card, and integrates directly with VS Code, JetBrains IDEs, Visual Studio and Neovim.  
+Why you should care: As a Diploma IT student you can use Copilot to accelerate coding assignments and learn best practices, all at no cost and with tools you likely already use.  
 Impact: Medium  
-Source: YouTube – Hired Before Lunch
+Source: rohantechofficial.com
 
 ## AI
-**Ponytail AI Coding Assistant Review Highlights Minimal Coding for Faster Task Completion**  
-What happened: A short video review showcases Ponytail, an AI‑powered coding assistant that claims to reduce code volume by up to 53 % and streamline development tasks.  
-Why you should care: Diploma IT students can use Ponytail to accelerate learning of programming concepts, produce cleaner code faster, and free time for deeper study or project work.  
+**Google launches Gemini 4 Hydrogen, a fast agentic model priced at $1.50 / $7.50 per 1M tokens**  
+What happened: Google released Gemini 4 Hydrogen on 12 Nov 2026, positioning it as a rapid‑execution, agentic AI model for diverse workflows and offering a flat token‑pricing scheme of $1.50 per 1 M input tokens and $7.50 per 1 M output tokens.  
+Why you should care: The low cost and ready‑to‑use API make it practical for diploma‑level projects, prototypes, and campus hackathons where budget constraints limit access to high‑end models.  
 Impact: Low  
-Source: AI by Arjun Dayaveer (YouTube)
+Source: theagenticweekly.com  
 
 ## Developer World
-No relevant items.
+**jcode: New Programming Agent Framework Hits GitHub Trending**  
+What happened: The open‑source “jcode” framework entered GitHub’s Trending list on May 1, 2026, indicating rapid community adoption and a stable release cycle.  
+Why you should care: As a Diploma IT student, learning a modern programming‑agent framework can deepen your understanding of AI‑assisted coding, a skill increasingly demanded in Indian software firms and startups.  
+Impact: Medium  
+Source: AIToolly  
+
+**FastAPI: High‑Performance Python Web Framework Gains Momentum**  
+What happened: FastAPI is highlighted among the top trending open‑source projects, praised for its asynchronous design, built‑in data validation, and fast performance on top of Starlette.  
+Why you should care: Mastering FastAPI equips you to build scalable APIs for web and mobile apps—core competencies for entry‑level developer roles and freelance projects in India’s growing tech ecosystem.  
+Impact: Medium  
+Source: ByteGoblin.io  
 
 ## Cybersecurity
-**Windows Security Risk Exploited in India – CERT‑In Urges Emergency Patch**  
-What happened: CERT‑In issued a high‑severity advisory (CIAD‑2025‑0043) warning that a critical flaw in Microsoft Windows is being actively exploited in India, and recommends immediate patching.  
-Why you should care: As a Diploma IT student, many labs and coursework rely on Windows environments; unpatched systems risk data loss, credential theft, and interruption of studies.  
+**Trend Micro Discloses Data Breach Exploiting CVE‑2026‑142748 in Microsoft IIS**  
+What happened: Trend Micro reported that attackers leveraged a critical flaw in Microsoft’s IIS web server (CVE‑2026‑142748) to compromise its systems, prompting an immediate advisory for password changes and phishing vigilance.  
+Why you should care: Understanding real‑world exploitation of server vulnerabilities helps Diploma IT students grasp incident response, patch management, and the importance of credential hygiene—key concepts for cybersecurity roles.  
 Impact: Medium  
+Source: LinkedIn (Rod Trent)  
 
-**Android Vulnerability – CERT‑In Advises Immediate Update**  
-What happened: CERT‑In released an advisory flagging a serious remote‑code‑execution vulnerability in Android, urging users to install security patches dated 5 January 2026 or later.  
-Why you should care: Mobile development and testing are common in IT curricula; using an unpatched device can expose personal data and compromise development tools.  
+**British Tax Agency Data Breach Affects 8.5 Million Individuals**  
+What happened: A major data breach at the UK’s tax authority exposed personal and financial details of approximately 8.5 million people, linked to previously known vulnerabilities (CVE‑2017‑10271, CVE‑2020‑2555).  
+Why you should care: The incident underscores the ongoing risk of unpatched vulnerabilities in enterprise systems and the need for robust security practices, offering a case study for students on vulnerability management and data protection.  
 Impact: Medium  
-
-Source: Mashable; India TV News
+Source: VYPR Vulnerability Intelligence  
 
 ## India
-No relevant items.
+No items.
 
 ## Learn
-**Free “Elements of AI” course – University of Helsinki & MinnaLearn**  
-What happened: A free online introductory AI course, “Elements of AI,” was launched by the University of Helsinki and MinnaLearn, requiring no prior coding or mathematics.  
-Why you should care: Provides a structured, beginner‑friendly foundation in AI concepts that aligns with many Diploma IT curricula and enhances employability in AI‑related roles.  
+**Harvard CS50 – Introduction to Computer Science (edX)**  
+What happened: Harvard’s CS50 course is offered free on edX, covering fundamentals of programming, algorithms, data structures, and web development, with optional paid verified certificate.  
+Why you should care: Provides a comprehensive, industry‑recognized foundation for any IT diploma student, aligning with core curriculum and enhancing employability.  
 Impact: Medium  
-Source: YouTube – Hired Before Lunch  
+Source: certififree.com  
 
-**Curated list of free developer learning platforms**  
-What happened: A short video outlines a set of free learning resources for developers, including freeCodeCamp, MDN Web Docs, and various university‑level courses.  
-Why you should care: Consolidates reputable, no‑cost platforms where a Diploma IT student can practice programming, web development, and other core IT skills without spending on paid courses.  
+**Govt of India – YUVA AI for All (Free AI Course with Certificate)**  
+What happened: The Ministry of Education launched the YUVA AI for All program, a free online AI course delivering video lessons, quizzes, and a government‑issued certificate upon completion.  
+Why you should care: Offers a cost‑free, nationally recognized credential in artificial intelligence, a high‑growth field, directly supporting skill development for Indian IT students.  
 Impact: Medium  
-Source: YouTube – Deal Stacks
+Source: YouTube – Azhar Ships  
 
 ## Opportunities
-**FOSSEE Summer Fellowship**  
-What happened: The FOSSEE Summer Fellowship offers Indian university students a stipend to work on open‑source projects developed by the FOSSEE community during the summer months.  
-Why you should care: Provides practical experience in open‑source development, a stipend, and a credential that strengthens a Diploma IT résumé.  
+**Tata Technologies InnoVent Hackathon 2026**  
+What happened: Tata Technologies announced its InnoVent Hackathon 2026, a national‑level competition offering a cash prize pool of up to ₹3 lakh and paid internship opportunities for winning teams.  
+Why you should care: Participating gives Diploma IT students hands‑on experience solving real‑world problems, exposure to a leading Indian tech firm, and a chance to earn both money and a paid internship that can boost your resume.  
 Impact: Medium  
-Source: lets-code.co.in  
-
-**JGEC Winter of Code**  
-What happened: The JGEC Winter of Code is an open‑source coding program running in the winter months, offering certificates and swag to participants who contribute to various projects.  
-Why you should care: Open to all students, it gives hands‑on coding experience, recognition, and networking opportunities valuable for a Diploma IT student.  
-Impact: Medium  
-Source: lets-code.co.in
+Source: collegementor.com  
 
 ## Events Near You
-No in‑person tech events found in Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
+No events found in Gandhinagar, Ahmedabad, or GIFT City, Gujarat.
 
 ## Tools Worth Trying
-No relevant items.
+**GitHub Copilot expands free tier for students**  
+What happened: GitHub Copilot now offers a free tier that provides 2,000 code completions per month without requiring a credit card, and integrates directly with VS Code, JetBrains IDEs, Visual Studio and Neovim.  
+Why you should care: As a Diploma IT student you can use Copilot to accelerate coding assignments and learn best practices, all at no cost and with tools you likely already use.  
+Impact: Medium  
+Source: rohantechofficial.com  
+
+**JetBrains AI coding assistant adds local model support**  
+What happened: JetBrains AI, built into IntelliJ IDEA, PyCharm and Rider, now supports running AI models locally, keeping all source code on the developer’s machine while still offering cloud‑model options.  
+Why you should care: If you work on confidential projects or prefer not to upload code to external servers, you can leverage AI assistance directly inside the JetBrains IDEs you may use for coursework.  
+Impact: Medium  
+Source: ailabaustralia.com  
 
 ## Tech Outside AI
-**Arm Unveils World’s First Armv9 Edge AI Platform Featuring Cortex‑A320 and Ethos‑U85 NPU**  
-What happened: Arm announced the Armv9 edge AI platform, incorporating the new Cortex‑A320 CPU and Ethos‑U85 neural‑processing unit, capable of running AI models exceeding one billion parameters on‑device.  
-Why you should care: The platform sets a new performance‑per‑watt benchmark for IoT and edge devices, aligning with the hardware knowledge required for modern IT curricula and future‑proofing project work.  
+**TSMC AI Chip Demand Surges Amid Global Semiconductor Tightening**  
+What happened: TSMC reported a sharp increase in orders for AI-optimized chips, citing heightened demand from major cloud providers and AI startups worldwide. The surge comes as U.S. export controls on chip technology face growing opposition from allied nations.  
+Why you should care: Understanding the market dynamics of AI chip production helps IT diploma students grasp emerging hardware trends, informs curriculum relevance, and highlights potential career paths in semiconductor design and manufacturing.  
 Impact: Medium  
-Source: Arm Newsroom  
-
-**Amlogic Launches C305X2 and A123X 6nm Edge AI SoCs Built on Cortex‑A320**  
-What happened: Amlogic introduced two 6 nm SoCs, the C305X2 and A123X, both powered by the ultra‑efficient Cortex‑A320 CPU, targeting the expanding edge‑AI ecosystem.  
-Why you should care: These SoCs provide affordable, low‑power hardware options for student labs and prototype development, enabling hands‑on experience with cutting‑edge AI acceleration.  
-Impact: Medium  
-Source: Amlogic Partner News
+Source: YouTube (TSMC AI chip demand surges)
 
 ## My Action for Tomorrow
-Update Windows and Android devices used for coursework to the latest security patches released in January 2026.
+Enroll in the “Govt of India – YUVA AI for All” free AI course and begin the first module.
 
 ## If You Only Remember 3 Things
-- Apply critical Windows and Android security updates immediately to protect lab environments.  
-- Leverage the free “Elements of AI” course to build foundational AI knowledge.  
-- Monitor CERT‑In advisories for ongoing security requirements.
+- Gemini 4 Hydrogen offers a budget‑friendly, fast AI model for student projects.  
+- The trending “jcode” framework is a valuable tool for learning AI‑assisted programming.  
+- GitHub Copilot’s expanded free tier gives unlimited access to AI code suggestions without cost.
