@@ -1,0 +1,100 @@
+Hedwig's 9 PM Intelligence Report - Friday, 01 January 2027
+============================================================
+
+## 3 Things I Absolutely Should Know Today
+**NVIDIA and Palantir Forge AI Alliance Launches Integrated Operational AI Stack**  
+What happened: NVIDIA and Palantir announced a partnership to deliver an integrated operational AI stack that includes specialized agents and automation tools for turning enterprise data into real‑time decision intelligence.  
+Why you should care: Understanding the architecture and tools of this stack gives Diploma IT students practical insight into cutting‑edge AI deployment models used by large enterprises, which is valuable for coursework, projects, and future job interviews.  
+Impact: Medium  
+Source: Tech Buzz  
+
+**CERT‑In 6‑Hour Incident Reporting Directive**  
+What happened: The Indian Computer Emergency Response Team (CERT‑In) mandates that organizations must report cyber incidents to the agency within six hours of detection, as stipulated in its 2022 directions.  
+Why you should care: Diploma IT students entering the Indian IT job market must understand this reporting requirement to ensure compliance in internships or entry‑level roles, and to be prepared for incident response responsibilities.  
+Impact: Medium  
+Source: Legal 500.  
+
+**Digital India Fellowship – Ministry of Electronics and IT (MeitY)**  
+What happened: The flagship Digital India Fellowship program places tech‑savvy students in government departments to work on public infrastructure projects such as UPI, DigiLocker, and AI‑driven governance tools, offering a monthly stipend and a structured two‑year term.  
+Why you should care: Provides hands‑on experience with large‑scale national digital initiatives, enhances your résumé with government‑grade projects, and offers a stable stipend while you complete your diploma.  
+Impact: Medium  
+Source: Student Tech Project Hub
+
+## AI
+**NVIDIA and Palantir Forge AI Alliance Launches Integrated Operational AI Stack**  
+What happened: NVIDIA and Palantir announced a partnership to deliver an integrated operational AI stack that includes specialized agents and automation tools for turning enterprise data into real‑time decision intelligence.  
+Why you should care: Understanding the architecture and tools of this stack gives Diploma IT students practical insight into cutting‑edge AI deployment models used by large enterprises, which is valuable for coursework, projects, and future job interviews.  
+Impact: Medium  
+Source: Tech Buzz
+
+## Developer World
+**Microsoft launches Visual Studio Team Edition for Database Professionals**  
+What happened: Microsoft announced a new role‑based edition of Visual Studio aimed at database developers and administrators, slated to ship before year‑end.  
+Why you should care: The tool integrates database development with application code, enabling smoother collaboration and version control—key skills for IT diploma students handling full‑stack projects.  
+Impact: Medium  
+Source: Computerwoche
+
+## Cybersecurity
+No relevant items for this section.
+
+## India
+**CERT‑In 6‑Hour Incident Reporting Directive**  
+What happened: The Indian Computer Emergency Response Team (CERT‑In) mandates that organizations must report cyber incidents to the agency within six hours of detection, as stipulated in its 2022 directions.  
+Why you should care: Diploma IT students entering the Indian IT job market must understand this reporting requirement to ensure compliance in internships or entry‑level roles, and to be prepared for incident response responsibilities.  
+Impact: Medium  
+Source: Legal 500.
+
+## Learn
+**ISC2 AI Security Certification Full Course (2026) – 9+ Hours on YouTube** – *Worth doing*  
+What happened: A free, publicly available video course walks through the ISC2 AI Security exam syllabus, includes 404 practice questions, two mock exams and detailed explanations.  
+Why you should care: The ISC2 AI Security credential is gaining recognition in Indian enterprises adopting AI‑driven security solutions; completing the course can boost your resume for entry‑level security roles without tuition cost.  
+Impact: Medium  
+Source: Cert Espresso (YouTube)
+
+**5 Free AI Engineering Certifications – 2027 Roadmap (YouTube)** – *Worth doing*  
+What happened: A tutorial outlines five no‑cost certification programs covering Python, machine learning fundamentals, and applied AI, with links to enrollment and study resources.  
+Why you should care: These certifications provide concrete proof of AI skills that many Indian IT firms now list in job descriptions for junior developer and data analyst positions, helping you meet industry expectations while studying for your diploma.  
+Impact: Medium  
+Source: Tech with Praise James – AI Educator (YouTube)
+
+## Opportunities
+**Digital India Fellowship – Ministry of Electronics and IT (MeitY)**  
+What happened: The flagship Digital India Fellowship program places tech‑savvy students in government departments to work on public infrastructure projects such as UPI, DigiLocker, and AI‑driven governance tools, offering a monthly stipend and a structured two‑year term.  
+Why you should care: Provides hands‑on experience with large‑scale national digital initiatives, enhances your résumé with government‑grade projects, and offers a stable stipend while you complete your diploma.  
+Impact: Medium  
+Source: Student Tech Project Hub
+
+**Tech for India Fellowship 2026**  
+What happened: A two‑year fellowship for graduate‑level students offering a monthly stipend of ₹25,344 to work on technology projects across India; applications close on 8 February 2026.  
+Why you should care: Grants financial support and practical exposure to industry‑relevant tech work, valuable for building skills and network before entering the job market.  
+Impact: Medium  
+Source: Quick Jankari
+
+## Events Near You
+**Startup Conclave 2026 – Gandhinagar**  
+What happened: A multi‑day startup conference will be held at Mahatma Mandir in Gandhinagar, running through Friday 11 December 2026.  
+Why you should care: The event offers networking with entrepreneurs, exposure to emerging tech trends, and potential internship or project opportunities for IT diploma students.  
+Impact: Medium  
+Source: ahmedabad2go.in
+
+## Tools Worth Trying
+**FocBuddy – All‑in‑One Developer Productivity Browser Extension**  
+What happened: A new browser extension called FocBuddy was released, consolidating tools such as GitHub, Jira, Postman, and code editors into a single workspace for developers.  
+Why you should care: Diploma IT students can streamline project work, reduce context‑switching, and keep all development resources organized without extra installations, helping them meet coursework deadlines more efficiently.  
+Impact: Low  
+Source: Shekhar Saxena (YouTube)
+
+## Tech Outside AI
+**NVIDIA and Palantir Forge AI Alliance Launches Integrated Operational AI Stack**  
+What happened: NVIDIA and Palantir announced a partnership to deliver an integrated operational AI stack that includes specialized agents and automation tools for turning enterprise data into real‑time decision intelligence.  
+Why you should care: Understanding the architecture and tools of this stack gives Diploma IT students practical insight into cutting‑edge AI deployment models used by large enterprises, which is valuable for coursework, projects, and future job interviews.  
+Impact: Medium  
+Source: Tech Buzz
+
+## My Action for Tomorrow
+Register for the Digital India Fellowship portal and begin preparing the required application documents.
+
+## If You Only Remember 3 Things
+- NVIDIA‑Palantir AI stack offers a real‑world model of enterprise AI integration to study.  
+- CERT‑In requires incident reports within six hours; know the process for future roles.  
+- The Digital India Fellowship provides funded, hands‑on experience on national tech projects.

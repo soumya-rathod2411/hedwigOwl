@@ -530,5 +530,12 @@
     "txt": "hedwig_report_2026-12-30.txt",
     "generated_at": "2026-12-30T23:59:46.522471+05:30",
     "preview": "Google launches Gemini\u202f4\u202fHydrogen, a fast agentic model priced at $1.50\u202f/\u202f$7.50 per\u202f1M tokens**"
+  },
+  {
+    "date": "2027-01-01",
+    "pdf": "hedwig_report_2027-01-01.pdf",
+    "txt": "hedwig_report_2027-01-01.txt",
+    "generated_at": "2027-01-01T00:19:20.266032+05:30",
+    "preview": "NVIDIA and Palantir Forge AI Alliance Launches Integrated Operational AI Stack**"
   }
 ]
