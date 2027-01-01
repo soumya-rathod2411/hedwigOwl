@@ -35,6 +35,16 @@ IST = ZoneInfo("Asia/Kolkata")
 def now_ist():
     return datetime.now(IST)
 
+# GitHub often starts the "evening" run hours late, so it can finish after
+# midnight IST. The report belongs to the evening it was meant for, so the
+# report's date is counted from 6 AM to 6 AM: anything generated before 6 AM
+# IST is filed under the PREVIOUS day. Without this, a late run took the next
+# day's date, left the earlier date empty, and could overwrite another report.
+REPORT_DAY_CUTOFF_HOURS = 6
+
+def report_day():
+    return (datetime.now(IST) - timedelta(hours=REPORT_DAY_CUTOFF_HOURS)).date()
+
 # Windows' default terminal encoding (cp1252) can't display many Unicode
 # characters -- like the Rupee sign, curly quotes, em-dashes -- that a
 # report can easily contain. Forcing UTF-8 here means print() never
@@ -135,7 +145,7 @@ def build_pdf(report_text, pdf_path):
 
     elements = [
         Paragraph("Hedwig's 9 PM Intelligence Report", title_style),
-        Paragraph(now_ist().strftime("%A, %d %B %Y"), subtitle_style),
+        Paragraph(report_day().strftime("%A, %d %B %Y"), subtitle_style),
     ]
 
     for raw_line in report_text.split("\n"):
@@ -510,10 +520,10 @@ else:
 report_text = f"{top_section.strip()}\n\n{body_text}\n\n{bottom_sections.strip()}".strip()
 
 # --- Save the report: .txt as a plain backup, .pdf as the real deliverable ---
-today = now_ist().strftime("%Y-%m-%d")
+today = report_day().strftime("%Y-%m-%d")
 report_filename = os.path.join(TXT_FOLDER, f"hedwig_report_{today}.txt")
 with open(report_filename, "w", encoding="utf-8") as f:
-    f.write(f"Hedwig's 9 PM Intelligence Report - {now_ist().strftime('%A, %d %B %Y')}\n")
+    f.write(f"Hedwig's 9 PM Intelligence Report - {report_day().strftime('%A, %d %B %Y')}\n")
     f.write("=" * 60 + "\n\n")
     f.write(report_text)
 print(f"Report saved to: {report_filename}")
